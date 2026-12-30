@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ĐỀ 04 — HSG HÓA 12 NGHỆ AN - Bài giảng</title>
+<style>:root{--m:#7C2D12}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{--n:#1C7378;margin:0;background:color-mix(in srgb,var(--m) 13%,#fff);color:#1E1A1B;font:17px/1.65 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+body.luyen-tap{--n:#2C5D96}body.lam-bai{--n:#BA3A2C}body.trinh-chieu{--n:#8D3567}
+.khung{max-width:900px;margin:0 auto;padding:0 14px}
+.dau{position:sticky;top:0;z-index:20;background:var(--n);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.dau .khung{display:flex;align-items:center;gap:10px;min-height:54px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.dau h1{font-size:1.02rem;margin:0;flex:1 1 12em;line-height:1.3}
+.ve{color:#fff;text-decoration:none;font-size:1.4rem;padding:2px 8px}
+#cong-cu{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #E0A100;outline-offset:1px}
+#cong-cu button{background:rgba(255,255,255,.17);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:8px;padding:4px 11px;font-size:.88rem;min-height:34px}
+#cong-cu button[aria-pressed=true]{background:#fff;color:var(--n)}
+.dongho{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.15rem}
+.phan{font-size:1.05rem;margin:26px 0 8px;color:var(--n)}
+.cau{background:#fff;border:1px solid color-mix(in srgb,var(--m) 40%,#ddd);border-radius:14px;padding:12px 16px 14px;margin:12px 0;scroll-margin-top:80px}
+.cau header{display:flex;gap:10px;align-items:center;margin-bottom:4px}
+.so{font-weight:700;color:var(--n)}
+.muc{font-size:.76rem;border-radius:20px;padding:1px 10px;background:#eef;color:#334}
+.mN{background:#E3F4E6;color:#1D5A2A}.mH{background:#E3EEFB;color:#1E4B7E}.mV{background:#FDF0D8;color:#7A4B00}.mC{background:#FBE3E0;color:#8E261B}
+.hinh{display:block;text-align:center;margin:10px 0;overflow-x:auto}
+.hinh svg,.hinh img{max-width:100%;height:auto;display:inline-block;vertical-align:middle}
+.p .hinh{margin:0}
+.kem{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.kem>div:last-child{max-width:min(360px,44vw)}
+.giua{text-align:center}.cuon{display:block;overflow-x:auto;margin:10px 0}
+.bang{border-collapse:collapse;margin:0 auto}.bang td{border:1px solid #9aa;padding:4px 10px;text-align:center}
+.rieng{list-style:none}
+.pa{display:grid;gap:8px;margin-top:10px}.cot4{grid-template-columns:repeat(4,1fr)}.cot2{grid-template-columns:1fr 1fr}
+.p{display:flex;gap:10px;align-items:center;text-align:left;background:#fff;color:inherit;border:1.5px solid #c9d3d6;border-radius:10px;padding:8px 12px;min-height:46px;min-width:0}
+.p>span{min-width:0;overflow-x:auto;overflow-y:hidden;flex:1}
+.p>b{flex:none;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#eef2f3;font-size:.88rem}
+.p.chon,.nut2 .chon{border-color:var(--n);background:color-mix(in srgb,var(--n) 12%,#fff)}.p.chon>b{background:var(--n);color:#fff}
+.dung{border-color:#217A3A!important;background:#E4F5E8!important;color:#124a22!important}.sai{border-color:#B3261E!important;background:#FBE5E3!important;color:#7c1711!important}
+.y{display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid #e3e8ea;padding:8px 0}.y>span:first-child{min-width:0;overflow-x:auto;overflow-y:hidden}
+.nut2{display:flex;gap:6px;flex:none}.nut2 button{border:1.5px solid #c9d3d6;background:#fff;color:inherit;border-radius:8px;min-width:58px;min-height:40px}
+.ngan{margin-top:10px}.ngan input{width:9em;font-size:1.1rem;padding:6px 10px;border:1.5px solid #9fb0b4;border-radius:8px;text-align:center}
+.tl{width:100%;margin-top:10px;border:1.5px solid #9fb0b4;border-radius:8px;padding:8px}
+.cc{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.cc button,.nutto{border:1.5px solid var(--n);color:var(--n);background:#fff;border-radius:8px;padding:5px 13px;font-size:.92rem;min-height:38px}
+.cc .kt,.nutto{background:var(--n);color:#fff}
+.bao{margin:8px 0 0;font-weight:600}.bao:empty{display:none}
+.lg{margin-top:10px;padding:10px 14px;border-radius:10px;background:#F6F8F2;border:1px solid #d9e0cc;overflow-x:auto}
+.loi-hinh{color:#B3261E}
+mjx-container[display=true]{overflow-x:auto;overflow-y:hidden;max-width:100%}
+.bangso{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}.bangso button{min-width:40px;height:38px;border-radius:8px;border:1.5px solid #c9d3d6;background:#fff;color:inherit}.bangso .day{background:color-mix(in srgb,var(--n) 18%,#fff);border-color:var(--n)}.bangso .nay{outline:3px solid var(--n);outline-offset:1px}
+.bangso i{font-style:normal;align-self:center;font-weight:700;color:var(--n);margin:0 2px 0 6px}
+.dieu{display:flex;justify-content:space-between;gap:10px;margin:14px 0}
+.the{background:#fff;border-radius:14px;padding:18px;margin:18px 0;border:1px solid #d5dfe1}.the h2{margin-top:0}.the label{display:block;margin:10px 0;font-weight:600}.the input{display:block;width:100%;padding:9px 12px;border:1.5px solid #9fb0b4;border-radius:8px;font-weight:400;margin-top:4px}
+.diem{font-size:2rem;font-weight:800;color:var(--n);margin:.2em 0}
+footer{text-align:center;color:#566;font-size:.9rem;padding:20px 14px 34px}
+/* trình chiếu */
+body.trinh-chieu{--co:1.5;overflow:hidden;background:#fff}
+.trinh-chieu footer,.trinh-chieu .phan{display:none}
+.trinh-chieu #than{max-width:none;padding:0 3vw;height:calc(100dvh - 60px);overflow:auto;position:relative}
+.trinh-chieu .dau .khung{max-width:none}
+.trinh-chieu .cau{display:none;border:0;border-radius:0;font-size:calc(17px*var(--co));padding:12px 0 70px;max-width:1500px;margin:0 auto}
+.trinh-chieu .cau.nay{display:block}
+.trinh-chieu .cc button,.trinh-chieu .muc{font-size:1rem}
+.trinh-chieu .cc{position:relative;z-index:6}
+.trinh-chieu .p>b{width:1.7em;height:1.7em}
+#ve{position:absolute;left:0;top:0;z-index:5;pointer-events:none;touch-action:none}#ve.bat{pointer-events:auto;cursor:crosshair}
+@media(max-width:640px){body{font-size:16px}.cot4{grid-template-columns:1fr 1fr}.cot2{grid-template-columns:1fr}.kem{grid-template-columns:1fr}.kem>div:last-child{max-width:100%}.y{flex-wrap:wrap}.cau{padding:10px 12px}.trinh-chieu .cau{font-size:calc(12.5px*var(--co))}}
+@media print{.dau,.cc,footer,.bangso,.dieu{display:none}.cau{break-inside:avoid;border:0}}
+</style>
+<script>
+window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],
+macros:{heva:['\\left\\{\\begin{aligned}#1\\end{aligned}\\right.',1],hoac:['\\left[\\begin{aligned}#1\\end{aligned}\\right.',1],vv:['\\overrightarrow{#1}',1],vec:['\\overrightarrow{#1}',1],wideparen:['\\overset{\\frown}{#1}',1],parallelogram:'\\unicode{x25B1}'}},
+chtml:{mtextInheritFont:true},options:{ignoreHtmlClass:'khong-toan',enableMenu:true}};
+</script>
+<script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
+</head>
+<body class="bai-giang">
+<header class="dau"><div class="khung"><a class="ve" href="../index.html" aria-label="Về danh sách đề">←</a><h1>ĐỀ 04 — HSG HÓA 12 NGHỆ AN</h1><div id="cong-cu"></div></div></header>
+<main class="khung" id="than">
+<h2 class="phan">PHẦN I. Trắc nghiệm nhiều lựa chọn</h2>
+<section class="cau" id="c1" data-n="1" data-loai="mc" data-da="D"><header><span class="so">Câu 1</span></header><div class="de">Vitamin A là một chất dinh dưỡng thiết yếu cho con người, trong thực phẩm có nguồn gốc động vật, dạng chính của vitamin A là retinol có màu vàng, hòa tan trong dầu ăn, cần thiết cho thị lực và phát triển xương. Retinol có công thức cấu tạo thu gọn:<br><div class="giua">
+<span class="hinh"><img alt="Hình trong đề" src="" data-anh="be999c42e20d"></span>
+</div><br>Công thức phân tử của retinol là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>C₁₉H₃₀O.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>C₂₀H₃₂O.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>C₁₉H₂₈O.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>C₂₀H₃₀O.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Vitamin A là một chất dinh dưỡng thiết yếu cho con người, trong thực phẩm có nguồn gốc động vật, dạng chính của vitamin A là retinol có màu vàng, hòa tan trong dầu ăn, cần thiết cho thị lực và phát triển xương. Retinol có công thức cấu tạo thu gọn:
+
+\begin{center}
+\includegraphics{anh/de04-1.png}
+\end{center}
+
+Công thức phân tử của retinol là
+\choice{C₁₉H₃₀O.}{C₂₀H₃₂O.}{C₁₉H₂₈O.}{\True C₂₀H₃₀O.}
+\loigiai{Đếm số nguyên tử carbon trong khung retinol (vòng cyclohexene, các nhánh methyl và mạch polyene chứa nhóm –CH₂OH) được 20 C; phân tử có 5 liên kết đôi C=C và 1 vòng nên số H là 2 × 20 + 2 - 2 × 6 = 30. Công thức phân tử là C₂₀H₃₀O.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Đếm số nguyên tử carbon trong khung retinol (vòng cyclohexene, các nhánh methyl và mạch polyene chứa nhóm –CH₂OH) được 20 C; phân tử có 5 liên kết đôi C=C và 1 vòng nên số H là 2 × 20 + 2 - 2 × 6 = 30. Công thức phân tử là C₂₀H₃₀O.</div></section>
+<section class="cau" id="c2" data-n="2" data-loai="mc" data-da="B"><header><span class="so">Câu 2</span></header><div class="de">Cho cân bằng hóa học: X(g) ⇌ 2Y(g)     ΔᵣH°₂₉₈ &gt; 0<br>Khi thay đổi các yếu tố:<br>(a) Nén hỗn hợp; (b) Đun nóng; (c) Tăng nồng độ X; (d) Giảm nồng độ Y; (e) Thêm chất xúc tác.<br>Có bao nhiêu yếu tố làm cân bằng dịch chuyển theo chiều thuận?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>2.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>3.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>5.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>4.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho cân bằng hóa học: X(g) ⇌ 2Y(g)     ΔᵣH°₂₉₈ &gt; 0
+
+Khi thay đổi các yếu tố:
+
+(a) Nén hỗn hợp; (b) Đun nóng; (c) Tăng nồng độ X; (d) Giảm nồng độ Y; (e) Thêm chất xúc tác.
+
+Có bao nhiêu yếu tố làm cân bằng dịch chuyển theo chiều thuận?
+\choice{2.}{\True 3.}{5.}{4.}
+\loigiai{Phản ứng thu nhiệt và tăng số mol khí. Đun nóng (b), tăng nồng độ X (c), giảm nồng độ Y (d) làm cân bằng chuyển dịch theo chiều thuận. Nén hỗn hợp làm chuyển dịch theo chiều nghịch, xúc tác không làm chuyển dịch cân bằng. Có 3 yếu tố.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Phản ứng thu nhiệt và tăng số mol khí. Đun nóng (b), tăng nồng độ X (c), giảm nồng độ Y (d) làm cân bằng chuyển dịch theo chiều thuận. Nén hỗn hợp làm chuyển dịch theo chiều nghịch, xúc tác không làm chuyển dịch cân bằng. Có 3 yếu tố.</div></section>
+<section class="cau" id="c3" data-n="3" data-loai="mc" data-da="C"><header><span class="so">Câu 3</span></header><div class="de">Tiến hành thí nghiệm nhận biết ion ammonium trong phân đạm như sau:<br>Bước 1: Cho khoảng 1 gam phân bón potassium nitrate vào ống nghiệm (1) và khoảng 1 gam phân bón ammonium chloride vào ống nghiệm (2).<br>Bước 2: Thêm vào mỗi ống nghiệm khoảng 3 mL nước cất, lắc đều cho tan hết.<br>Bước 3: Nhỏ 1 mL dung dịch NaOH 20% vào mỗi ống nghiệm, đun nóng nhẹ trên đèn cồn.<br>Bước 4: Đưa 2 mẩu giấy quỳ tím ẩm vào miệng mỗi ống nghiệm.<br>Hiện tượng quan sát được là</div><div class="pa cot1" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>giấy quỳ tím ở ống nghiệm (1) chuyển sang màu đỏ, ở ống nghiệm (2) không đổi màu.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>giấy quỳ tím ở ống nghiệm (1) chuyển sang màu xanh, ở ống nghiệm (2) không đổi màu.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>giấy quỳ tím ở ống nghiệm (1) không đổi màu, ở ống nghiệm (2) chuyển sang màu xanh.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>giấy quỳ tím ở ống nghiệm (1) không đổi màu, ở ống nghiệm (2) chuyển sang màu đỏ.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Tiến hành thí nghiệm nhận biết ion ammonium trong phân đạm như sau:
+
+Bước 1: Cho khoảng 1 gam phân bón potassium nitrate vào ống nghiệm (1) và khoảng 1 gam phân bón ammonium chloride vào ống nghiệm (2).
+
+Bước 2: Thêm vào mỗi ống nghiệm khoảng 3 mL nước cất, lắc đều cho tan hết.
+
+Bước 3: Nhỏ 1 mL dung dịch NaOH 20\% vào mỗi ống nghiệm, đun nóng nhẹ trên đèn cồn.
+
+Bước 4: Đưa 2 mẩu giấy quỳ tím ẩm vào miệng mỗi ống nghiệm.
+
+Hiện tượng quan sát được là
+\choice{giấy quỳ tím ở ống nghiệm (1) chuyển sang màu đỏ, ở ống nghiệm (2) không đổi màu.}{giấy quỳ tím ở ống nghiệm (1) chuyển sang màu xanh, ở ống nghiệm (2) không đổi màu.}{\True giấy quỳ tím ở ống nghiệm (1) không đổi màu, ở ống nghiệm (2) chuyển sang màu xanh.}{giấy quỳ tím ở ống nghiệm (1) không đổi màu, ở ống nghiệm (2) chuyển sang màu đỏ.}
+\loigiai{Ống (2) chứa NH₄Cl: NH₄Cl + NaOH —(t°)→ NaCl + NH₃↑ + H₂O; khí NH₃ làm giấy quỳ tím ẩm chuyển xanh. Ống (1) chứa KNO₃ không sinh khí base nên quỳ không đổi màu.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Ống (2) chứa NH₄Cl: NH₄Cl + NaOH —(t°)→ NaCl + NH₃↑ + H₂O; khí NH₃ làm giấy quỳ tím ẩm chuyển xanh. Ống (1) chứa KNO₃ không sinh khí base nên quỳ không đổi màu.</div></section>
+<section class="cau" id="c4" data-n="4" data-loai="mc" data-da="D"><header><span class="so">Câu 4</span></header><div class="de">Khí Y làm đục nước vôi trong, làm mất màu dung dịch nước bromine và được dùng làm chất tẩy trắng bột gỗ trong công nghiệp giấy, khử màu trong sản xuất đường, chống nấm mốc cho sản phẩm mây tre đan. Khí Y là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>O₃.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>NH₃.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>CO₂.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>SO₂.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Khí Y làm đục nước vôi trong, làm mất màu dung dịch nước bromine và được dùng làm chất tẩy trắng bột gỗ trong công nghiệp giấy, khử màu trong sản xuất đường, chống nấm mốc cho sản phẩm mây tre đan. Khí Y là
+\choice{O₃.}{NH₃.}{CO₂.}{\True SO₂.}
+\loigiai{SO₂ làm đục nước vôi trong do tạo CaSO₃, có tính khử nên làm mất màu nước bromine và được dùng tẩy trắng, khử màu, chống nấm mốc.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> SO₂ làm đục nước vôi trong do tạo CaSO₃, có tính khử nên làm mất màu nước bromine và được dùng tẩy trắng, khử màu, chống nấm mốc.</div></section>
+<section class="cau" id="c5" data-n="5" data-loai="mc" data-da="A"><header><span class="so">Câu 5</span></header><div class="de">Tiến hành 2 thí nghiệm sau:<br>Thí nghiệm 1: Khi hòa tan đạm urea vào nước thấy nhiệt độ của hỗn hợp giảm.<br>Thí nghiệm 2: Khi hòa tan calcium oxide vào nước thấy nhiệt độ của hỗn hợp tăng.<br>Phát biểu nào sau đây đúng?</div><div class="pa cot1" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>Thí nghiệm 1 xảy ra phản ứng thu nhiệt, thí nghiệm 2 xảy ra phản ứng tỏa nhiệt.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>Thí nghiệm 1 và thí nghiệm 2 đều xảy ra phản ứng thu nhiệt.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>Thí nghiệm 1 và thí nghiệm 2 đều xảy ra phản ứng tỏa nhiệt.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>Thí nghiệm 1 xảy ra phản ứng tỏa nhiệt, thí nghiệm 2 xảy ra phản ứng thu nhiệt.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Tiến hành 2 thí nghiệm sau:
+
+Thí nghiệm 1: Khi hòa tan đạm urea vào nước thấy nhiệt độ của hỗn hợp giảm.
+
+Thí nghiệm 2: Khi hòa tan calcium oxide vào nước thấy nhiệt độ của hỗn hợp tăng.
+
+Phát biểu nào sau đây đúng?
+\choice{\True Thí nghiệm 1 xảy ra phản ứng thu nhiệt, thí nghiệm 2 xảy ra phản ứng tỏa nhiệt.}{Thí nghiệm 1 và thí nghiệm 2 đều xảy ra phản ứng thu nhiệt.}{Thí nghiệm 1 và thí nghiệm 2 đều xảy ra phản ứng tỏa nhiệt.}{Thí nghiệm 1 xảy ra phản ứng tỏa nhiệt, thí nghiệm 2 xảy ra phản ứng thu nhiệt.}
+\loigiai{Hòa tan urea thu nhiệt nên nhiệt độ giảm; CaO + H₂O → Ca(OH)₂ tỏa nhiệt nên nhiệt độ tăng.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Hòa tan urea thu nhiệt nên nhiệt độ giảm; CaO + H₂O → Ca(OH)₂ tỏa nhiệt nên nhiệt độ tăng.</div></section>
+<section class="cau" id="c6" data-n="6" data-loai="mc" data-da="C"><header><span class="so">Câu 6</span></header><div class="de">Nghiên cứu động học của thủy phân methyl acetate ở 25 °C trong môi trường HCl 0,05 M:<br>CH₃COOCH₃ + H₂O ⇌ CH₃COOH + CH₃OH.<br>Cứ sau t (phút), trích 20 mL hỗn hợp rồi tiến hành chuẩn độ lượng acid trong hỗn hợp bằng dung dịch chuẩn NaOH (nồng độ cố định) với chỉ thị phenolphthalein. Thể tích dung dịch NaOH (mL) cần dùng như sau:<br><div class="giua">
+<span class="cuon"><table class="bang"><tr><td>t (phút)</td><td>0</td><td>20</td></tr><tr><td>V dung dịch NaOH (mL)</td><td>10,25</td><td>12,75</td></tr></table></span>
+</div><br>Tốc độ trung bình của phản ứng trong khoảng thời gian từ 0 đến 20 phút là a mol.L⁻¹.min⁻¹. Giá trị của a là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>3,1.10⁻³.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>2,56.10⁻².</span></button><button type="button" class="p" data-k="C"><b>C</b><span>6,1.10⁻⁴.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>1,22.10⁻⁵.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Nghiên cứu động học của thủy phân methyl acetate ở 25 °C trong môi trường HCl 0,05 M:
+
+CH₃COOCH₃ + H₂O ⇌ CH₃COOH + CH₃OH.
+
+Cứ sau t (phút), trích 20 mL hỗn hợp rồi tiến hành chuẩn độ lượng acid trong hỗn hợp bằng dung dịch chuẩn NaOH (nồng độ cố định) với chỉ thị phenolphthalein. Thể tích dung dịch NaOH (mL) cần dùng như sau:
+
+\begin{center}
+\begin{tabular}{|l|c|c|}
+\hline
+t (phút) &amp; 0 &amp; 20 \\
+\hline
+V dung dịch NaOH (mL) &amp; 10,25 &amp; 12,75 \\
+\hline
+\end{tabular}
+\end{center}
+
+Tốc độ trung bình của phản ứng trong khoảng thời gian từ 0 đến 20 phút là a mol.L⁻¹.min⁻¹. Giá trị của a là
+\choice{3,1.10⁻³.}{2,56.10⁻².}{\True 6,1.10⁻⁴.}{1,22.10⁻⁵.}
+\loigiai{Ở t = 0, lượng acid trong 20 mL mẫu là HCl: 0,020 × 0,05 = 0,0010 mol, tương ứng 10,25 mL dung dịch NaOH. Sau 20 phút thể tích NaOH tăng 2,50 mL nên lượng CH₃COOH tạo thành là 0,0010 × 2,50/10,25 ≈ 2,44.10⁻⁴ mol trong 0,020 L. Tốc độ trung bình là (2,44.10⁻⁴/0,020)/20 ≈ 6,1.10⁻⁴ mol.L⁻¹.min⁻¹.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Ở t = 0, lượng acid trong 20 mL mẫu là HCl: 0,020 × 0,05 = 0,0010 mol, tương ứng 10,25 mL dung dịch NaOH. Sau 20 phút thể tích NaOH tăng 2,50 mL nên lượng CH₃COOH tạo thành là 0,0010 × 2,50/10,25 ≈ 2,44.10⁻⁴ mol trong 0,020 L. Tốc độ trung bình là (2,44.10⁻⁴/0,020)/20 ≈ 6,1.10⁻⁴ mol.L⁻¹.min⁻¹.</div></section>
+<section class="cau" id="c7" data-n="7" data-loai="mc" data-da="A"><header><span class="so">Câu 7</span></header><div class="de">Tiến hành thí nghiệm theo các bước sau:<br>Bước 1: Cho vào hai ống nghiệm (1) và (2) mỗi ống khoảng 1,0 mL ethyl acetate.<br>Bước 2: Thêm khoảng 2 mL dung dịch H₂SO₄ 20% vào ống nghiệm (1) và khoảng 2 mL dung dịch NaOH 30% vào ống nghiệm (2).<br>Bước 3: Đun cách thủy ống nghiệm (1) và (2) trong cốc thủy tinh ở nhiệt độ 60–70 °C trong khoảng 10 phút.<br>Cho các phát biểu sau:<br>(a) Kết thúc thí nghiệm, trong cả 2 ống nghiệm đều có acetic acid.<br>(b) Kết thúc thí nghiệm, trong ống nghiệm (1) thể tích lớp chất lỏng phía trên giảm.<br>(c) Kết thúc thí nghiệm, trong ống nghiệm (2) tạo thành hỗn hợp đồng nhất.<br>(d) Kết thúc thí nghiệm, trong cả 2 ống nghiệm đều có ethyl alcohol.<br>Số phát biểu đúng là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>3.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>2.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>1.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>4.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Tiến hành thí nghiệm theo các bước sau:
+
+Bước 1: Cho vào hai ống nghiệm (1) và (2) mỗi ống khoảng 1,0 mL ethyl acetate.
+
+Bước 2: Thêm khoảng 2 mL dung dịch H₂SO₄ 20\% vào ống nghiệm (1) và khoảng 2 mL dung dịch NaOH 30\% vào ống nghiệm (2).
+
+Bước 3: Đun cách thủy ống nghiệm (1) và (2) trong cốc thủy tinh ở nhiệt độ 60–70 °C trong khoảng 10 phút.
+
+Cho các phát biểu sau:
+
+(a) Kết thúc thí nghiệm, trong cả 2 ống nghiệm đều có acetic acid.
+
+(b) Kết thúc thí nghiệm, trong ống nghiệm (1) thể tích lớp chất lỏng phía trên giảm.
+
+(c) Kết thúc thí nghiệm, trong ống nghiệm (2) tạo thành hỗn hợp đồng nhất.
+
+(d) Kết thúc thí nghiệm, trong cả 2 ống nghiệm đều có ethyl alcohol.
+
+Số phát biểu đúng là
+\choice{\True 3.}{2.}{1.}{4.}
+\loigiai{Ống (1) thủy phân acid tạo CH₃COOH và C₂H₅OH, lớp ester phía trên giảm. Ống (2) xà phòng hóa tạo CH₃COONa và C₂H₅OH, hỗn hợp đồng nhất, không còn acetic acid tự do. Vậy (b), (c), (d) đúng, (a) sai.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Ống (1) thủy phân acid tạo CH₃COOH và C₂H₅OH, lớp ester phía trên giảm. Ống (2) xà phòng hóa tạo CH₃COONa và C₂H₅OH, hỗn hợp đồng nhất, không còn acetic acid tự do. Vậy (b), (c), (d) đúng, (a) sai.</div></section>
+<section class="cau" id="c8" data-n="8" data-loai="mc" data-da="A"><header><span class="so">Câu 8</span></header><div class="de">Tiến hành thí nghiệm sau:<br>Bước 1: Cho khoảng 2 mL dung dịch AgNO₃ 1% vào ống nghiệm, thêm từ từ dung dịch ammonia 5%, lắc đều đến khi kết tủa tan hết. Dung dịch thu được là thuốc thử Tollens.<br>Bước 2: Thêm vào ống nghiệm khoảng 2 mL dung dịch glucose 2%, lắc đều. Sau đó ngâm ống nghiệm vào cốc thủy tinh chứa nước nóng trong vài phút.<br>Nhận định nào sau đây về thí nghiệm trên là đúng?</div><div class="pa cot1" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>Thí nghiệm trên chứng minh glucose có tính chất aldehyde.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>Thí nghiệm trên chứng minh glucose có khả năng lên men.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>Thí nghiệm trên chứng minh glucose có tính oxi hóa.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>Thí nghiệm trên chứng minh glucose có tính chất polyalcohol.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Tiến hành thí nghiệm sau:
+
+Bước 1: Cho khoảng 2 mL dung dịch AgNO₃ 1\% vào ống nghiệm, thêm từ từ dung dịch ammonia 5\%, lắc đều đến khi kết tủa tan hết. Dung dịch thu được là thuốc thử Tollens.
+
+Bước 2: Thêm vào ống nghiệm khoảng 2 mL dung dịch glucose 2\%, lắc đều. Sau đó ngâm ống nghiệm vào cốc thủy tinh chứa nước nóng trong vài phút.
+
+Nhận định nào sau đây về thí nghiệm trên là đúng?
+\choice{\True Thí nghiệm trên chứng minh glucose có tính chất aldehyde.}{Thí nghiệm trên chứng minh glucose có khả năng lên men.}{Thí nghiệm trên chứng minh glucose có tính oxi hóa.}{Thí nghiệm trên chứng minh glucose có tính chất polyalcohol.}
+\loigiai{Glucose khử thuốc thử Tollens tạo lớp bạc, chứng tỏ glucose có nhóm aldehyde và có tính khử.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Glucose khử thuốc thử Tollens tạo lớp bạc, chứng tỏ glucose có nhóm aldehyde và có tính khử.</div></section>
+<section class="cau" id="c9" data-n="9" data-loai="mc" data-da="C"><header><span class="so">Câu 9</span></header><div class="de">Hydrogen halide của nguyên tố X được sử dụng làm nguyên liệu trong sản xuất teflon. X là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>iodine.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>bromine.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>fluorine.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>chlorine.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Hydrogen halide của nguyên tố X được sử dụng làm nguyên liệu trong sản xuất teflon. X là
+\choice{iodine.}{bromine.}{\True fluorine.}{chlorine.}
+\loigiai{Teflon được sản xuất từ tetrafluoroethylene, nguyên liệu liên quan là hydrogen fluoride HF, vậy X là fluorine.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Teflon được sản xuất từ tetrafluoroethylene, nguyên liệu liên quan là hydrogen fluoride HF, vậy X là fluorine.</div></section>
+<section class="cau" id="c10" data-n="10" data-loai="mc" data-da="B"><header><span class="so">Câu 10</span></header><div class="de">Cho sơ đồ xen phủ orbital:<br><div class="giua">
+<span class="hinh"><img alt="Hình trong đề" src="" data-anh="13629e6351e8"></span>
+</div><br>Sơ đồ này mô tả sự tạo thành liên kết trong phân tử nào sau đây?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>HCl.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>OF₂.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>NH₃.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>H₂.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho sơ đồ xen phủ orbital:
+
+\begin{center}
+\includegraphics{anh/de04-2.png}
+\end{center}
+
+Sơ đồ này mô tả sự tạo thành liên kết trong phân tử nào sau đây?
+\choice{HCl.}{\True OF₂.}{NH₃.}{H₂.}
+\loigiai{Sơ đồ là xen phủ trục p-p tạo liên kết σ. Trong OF₂, liên kết O-F tạo thành do xen phủ orbital p của O với orbital p của F. HCl và NH₃ là xen phủ s-p, H₂ là s-s.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Sơ đồ là xen phủ trục p-p tạo liên kết σ. Trong OF₂, liên kết O-F tạo thành do xen phủ orbital p của O với orbital p của F. HCl và NH₃ là xen phủ s-p, H₂ là s-s.</div></section>
+<section class="cau" id="c11" data-n="11" data-loai="mc" data-da="C"><header><span class="so">Câu 11</span></header><div class="de">Hợp chất hữu cơ X mạch hở có công thức phân tử là C₃H₆O. X có phản ứng iodoform. Cho các phát biểu sau về X:<br>(a) Phổ MS của X xuất hiện peak có giá trị m/z lớn nhất là 58.<br>(b) X thuộc loại hợp chất carbonyl.<br>(c) X có phản ứng với thuốc thử Tollens.<br>(d) X có 2 đồng phân cấu tạo thỏa mãn.<br>Số phát biểu đúng là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>4.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>3.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>2.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>1.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Hợp chất hữu cơ X mạch hở có công thức phân tử là C₃H₆O. X có phản ứng iodoform. Cho các phát biểu sau về X:
+
+(a) Phổ MS của X xuất hiện peak có giá trị m/z lớn nhất là 58.
+
+(b) X thuộc loại hợp chất carbonyl.
+
+(c) X có phản ứng với thuốc thử Tollens.
+
+(d) X có 2 đồng phân cấu tạo thỏa mãn.
+
+Số phát biểu đúng là
+\choice{4.}{3.}{\True 2.}{1.}
+\loigiai{X mạch hở C₃H₆O có phản ứng iodoform nên X là acetone CH₃COCH₃. Phân tử khối 58 nên (a) đúng; X là ketone, hợp chất carbonyl nên (b) đúng; ketone không tráng bạc nên (c) sai; chỉ có một cấu tạo thỏa mãn nên (d) sai.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> X mạch hở C₃H₆O có phản ứng iodoform nên X là acetone CH₃COCH₃. Phân tử khối 58 nên (a) đúng; X là ketone, hợp chất carbonyl nên (b) đúng; ketone không tráng bạc nên (c) sai; chỉ có một cấu tạo thỏa mãn nên (d) sai.</div></section>
+<section class="cau" id="c12" data-n="12" data-loai="mc" data-da="A"><header><span class="so">Câu 12</span></header><div class="de">Ester C₂H₅COOC₂H₅ có mùi thơm của dứa chín, tên gọi ester là</div><div class="pa cot2" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>ethyl propionate.</span></button><button type="button" class="p" data-k="B"><b>B</b><span>ethyl acetate.</span></button><button type="button" class="p" data-k="C"><b>C</b><span>ethyl formate.</span></button><button type="button" class="p" data-k="D"><b>D</b><span>ethyl acrylate.</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Ester C₂H₅COOC₂H₅ có mùi thơm của dứa chín, tên gọi ester là
+\choice{\True ethyl propionate.}{ethyl acetate.}{ethyl formate.}{ethyl acrylate.}
+\loigiai{C₂H₅COOC₂H₅ là ester của propanoic acid với ethanol, tên gọi ethyl propionate.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> C₂H₅COOC₂H₅ là ester của propanoic acid với ethanol, tên gọi ethyl propionate.</div></section>
+<h2 class="phan">PHẦN II. Trắc nghiệm đúng/sai</h2>
+<section class="cau" id="c13" data-n="13" data-loai="tf" data-da="SDDS"><header><span class="so">Câu 1</span></header><div class="de">Động cơ diesel phát thải các oxide của nitrogen (NOₓ), chủ yếu gồm NO và một lượng nhỏ NO₂. Các khí này gây ô nhiễm không khí, góp phần hình thành hiện tượng mưa acid và khói mù quang hóa làm ảnh hưởng xấu đến sức khỏe con người. Để hạn chế phát thải NOₓ, nhiều động cơ diesel hiện đại được trang bị hệ thống khử NOₓ có xúc tác chọn lọc (SCR - Selective Catalytic Reduction), sử dụng dung dịch AdBlue.<br>AdBlue là dung dịch chứa 32,5% khối lượng (NH₂)₂CO hòa tan trong nước. Khi được phun vào dòng khí thải nóng, (NH₂)₂CO chuyển hóa hoàn toàn tạo thành NH₃. Quá trình này được biểu diễn bằng phương trình:<br>(NH₂)₂CO + H₂O → 2NH₃ + CO₂<br>Trong hệ thống SCR, NH₃ phản ứng với NOₓ trên chất xúc tác theo các phản ứng:<br>(1) Fast-SCR: NO + NO₂ + 2NH₃ → 2N₂ + 3H₂O<br>(2) Standard-SCR: 4NO + 4NH₃ + O₂ → 4N₂ + 6H₂O<br>Trong quy trình này, quá trình fast-SCR xảy ra hoàn toàn sau đó mới xảy ra standard-SCR (không xét phản ứng phụ).<br>Một động cơ diesel phát thải trung bình 15,90 gam NO và 1,656 gam NO₂ mỗi phút. Hệ thống SCR loại bỏ hoàn toàn lượng NO₂ và 90% lượng NO phát thải. Biết 96% lượng NH₃ tạo thành từ (NH₂)₂CO tham gia phản ứng khử NOₓ; phần còn lại thoát ra theo khí thải.</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Trong mỗi phút, khí thải sau khi xử lí thoát ra chứa 0,74 gam nguyên tố N (ở dạng hợp chất) (làm tròn kết quả đến hàng phần trăm).</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Trong quy trình xử lí NOₓ bằng hệ thống SCR nói trên, NO₂ là chất hết trước.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Lượng dung dịch AdBlue tối thiểu cần phun vào dòng khí thải trong mỗi phút là 49,33 gam (làm tròn kết quả đến hàng phần trăm).</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Nếu tổng nồng độ NOₓ không đổi, nhưng tỉ lệ nồng độ giữa NO và NO₂ tăng thì làm tăng tốc độ xử lí NOₓ của công nghệ SCR.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Động cơ diesel phát thải các oxide của nitrogen (NOₓ), chủ yếu gồm NO và một lượng nhỏ NO₂. Các khí này gây ô nhiễm không khí, góp phần hình thành hiện tượng mưa acid và khói mù quang hóa làm ảnh hưởng xấu đến sức khỏe con người. Để hạn chế phát thải NOₓ, nhiều động cơ diesel hiện đại được trang bị hệ thống khử NOₓ có xúc tác chọn lọc (SCR - Selective Catalytic Reduction), sử dụng dung dịch AdBlue.
+
+AdBlue là dung dịch chứa 32,5\% khối lượng (NH₂)₂CO hòa tan trong nước. Khi được phun vào dòng khí thải nóng, (NH₂)₂CO chuyển hóa hoàn toàn tạo thành NH₃. Quá trình này được biểu diễn bằng phương trình:
+
+(NH₂)₂CO + H₂O → 2NH₃ + CO₂
+
+Trong hệ thống SCR, NH₃ phản ứng với NOₓ trên chất xúc tác theo các phản ứng:
+
+(1) Fast-SCR: NO + NO₂ + 2NH₃ → 2N₂ + 3H₂O
+
+(2) Standard-SCR: 4NO + 4NH₃ + O₂ → 4N₂ + 6H₂O
+
+Trong quy trình này, quá trình fast-SCR xảy ra hoàn toàn sau đó mới xảy ra standard-SCR (không xét phản ứng phụ).
+
+Một động cơ diesel phát thải trung bình 15,90 gam NO và 1,656 gam NO₂ mỗi phút. Hệ thống SCR loại bỏ hoàn toàn lượng NO₂ và 90\% lượng NO phát thải. Biết 96\% lượng NH₃ tạo thành từ (NH₂)₂CO tham gia phản ứng khử NOₓ; phần còn lại thoát ra theo khí thải.
+\choiceTF{Trong mỗi phút, khí thải sau khi xử lí thoát ra chứa 0,74 gam nguyên tố N (ở dạng hợp chất) (làm tròn kết quả đến hàng phần trăm).}{\True Trong quy trình xử lí NOₓ bằng hệ thống SCR nói trên, NO₂ là chất hết trước.}{\True Lượng dung dịch AdBlue tối thiểu cần phun vào dòng khí thải trong mỗi phút là 49,33 gam (làm tròn kết quả đến hàng phần trăm).}{Nếu tổng nồng độ NOₓ không đổi, nhưng tỉ lệ nồng độ giữa NO và NO₂ tăng thì làm tăng tốc độ xử lí NOₓ của công nghệ SCR.}
+\loigiai{Mỗi phút có 0,53 mol NO và 0,036 mol NO₂. Fast-SCR tiêu thụ 0,036 mol NO, 0,036 mol NO₂ và 0,072 mol NH₃; standard-SCR cần khử thêm 0,53 × 90\% - 0,036 = 0,441 mol NO, tiêu thụ 0,441 mol NH₃. Tổng NH₃ phản ứng là 0,513 mol, lượng NH₃ tạo thành là 0,513/0,96 = 0,534375 mol, cần 0,2671875 mol urea, tức 16,03 g urea hay 16,03/0,325 ≈ 49,33 g AdBlue, c) đúng. NO₂ bị loại bỏ hoàn toàn ở fast-SCR nên b) đúng. Khí thải còn 0,053 mol NO và 0,021375 mol NH₃ chưa phản ứng, chứa (0,053 + 0,021375) × 14 ≈ 1,04 g N ở dạng hợp chất, a) sai. Fast-SCR nhanh nhất khi NO : NO₂ gần 1 : 1; tăng tỉ lệ NO/NO₂ làm giảm phần fast-SCR, d) sai.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Mỗi phút có 0,53 mol NO và 0,036 mol NO₂. Fast-SCR tiêu thụ 0,036 mol NO, 0,036 mol NO₂ và 0,072 mol NH₃; standard-SCR cần khử thêm 0,53 × 90% - 0,036 = 0,441 mol NO, tiêu thụ 0,441 mol NH₃. Tổng NH₃ phản ứng là 0,513 mol, lượng NH₃ tạo thành là 0,513/0,96 = 0,534375 mol, cần 0,2671875 mol urea, tức 16,03 g urea hay 16,03/0,325 ≈ 49,33 g AdBlue, c) đúng. NO₂ bị loại bỏ hoàn toàn ở fast-SCR nên b) đúng. Khí thải còn 0,053 mol NO và 0,021375 mol NH₃ chưa phản ứng, chứa (0,053 + 0,021375) × 14 ≈ 1,04 g N ở dạng hợp chất, a) sai. Fast-SCR nhanh nhất khi NO : NO₂ gần 1 : 1; tăng tỉ lệ NO/NO₂ làm giảm phần fast-SCR, d) sai.</div></section>
+<section class="cau" id="c14" data-n="14" data-loai="tf" data-da="SDDD"><header><span class="so">Câu 2</span></header><div class="de">Để tách các nhóm sắc tố trong lá cây, một nhóm học sinh tiến hành thí nghiệm theo quy trình sau:<br>Bước 1: Lá tươi đã loại bỏ cuống và gân chính được cắt nhỏ, nghiền với một lượng nhỏ acetone, sau đó bổ sung thêm acetone, khuấy đều rồi lọc để thu dung dịch màu xanh lục. Cho dung dịch này vào phễu chiết.<br>Bước 2: Thêm một lượng benzene bằng thể tích dung dịch trên vào phễu chiết, lắc đều rồi để yên. Sau vài phút thu được hai lớp chất lỏng: lớp dưới màu vàng chứa chủ yếu carotenoid, lớp trên màu xanh chứa chủ yếu chlorophyll.<br>Biết rằng: Trong điều kiện thí nghiệm, acetone và benzene không trộn lẫn vào nhau, khối lượng riêng của benzene lớn hơn khối lượng riêng của acetone.</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Phương pháp tách được thực hiện ở bước 1 và bước 2 đều là phương pháp chiết lỏng - lỏng.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Từ kết quả thí nghiệm có thể kết luận độ tan của carotenoid trong benzene lớn hơn trong acetone.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Mục đích của việc nghiền nhỏ lá là làm tăng diện tích tiếp xúc giữa lá và dung môi, giúp quá trình chiết diễn ra hiệu quả hơn.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Chỉ dựa vào màu của hai lớp dung dịch sau khi chiết chưa đủ cơ sở để kết luận mỗi lớp chỉ chứa duy nhất một loại sắc tố.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Để tách các nhóm sắc tố trong lá cây, một nhóm học sinh tiến hành thí nghiệm theo quy trình sau:
+
+Bước 1: Lá tươi đã loại bỏ cuống và gân chính được cắt nhỏ, nghiền với một lượng nhỏ acetone, sau đó bổ sung thêm acetone, khuấy đều rồi lọc để thu dung dịch màu xanh lục. Cho dung dịch này vào phễu chiết.
+
+Bước 2: Thêm một lượng benzene bằng thể tích dung dịch trên vào phễu chiết, lắc đều rồi để yên. Sau vài phút thu được hai lớp chất lỏng: lớp dưới màu vàng chứa chủ yếu carotenoid, lớp trên màu xanh chứa chủ yếu chlorophyll.
+
+Biết rằng: Trong điều kiện thí nghiệm, acetone và benzene không trộn lẫn vào nhau, khối lượng riêng của benzene lớn hơn khối lượng riêng của acetone.
+\choiceTF{Phương pháp tách được thực hiện ở bước 1 và bước 2 đều là phương pháp chiết lỏng - lỏng.}{\True Từ kết quả thí nghiệm có thể kết luận độ tan của carotenoid trong benzene lớn hơn trong acetone.}{\True Mục đích của việc nghiền nhỏ lá là làm tăng diện tích tiếp xúc giữa lá và dung môi, giúp quá trình chiết diễn ra hiệu quả hơn.}{\True Chỉ dựa vào màu của hai lớp dung dịch sau khi chiết chưa đủ cơ sở để kết luận mỗi lớp chỉ chứa duy nhất một loại sắc tố.}
+\loigiai{a) Sai: bước 1 là chiết rắn-lỏng (nghiền lá với acetone rồi lọc), bước 2 mới là chiết lỏng-lỏng. Benzene nặng hơn nên ở lớp dưới chứa chủ yếu carotenoid, chứng tỏ carotenoid tan tốt hơn trong benzene, b) đúng. c), d) đúng.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> a) Sai: bước 1 là chiết rắn-lỏng (nghiền lá với acetone rồi lọc), bước 2 mới là chiết lỏng-lỏng. Benzene nặng hơn nên ở lớp dưới chứa chủ yếu carotenoid, chứng tỏ carotenoid tan tốt hơn trong benzene, b) đúng. c), d) đúng.</div></section>
+<section class="cau" id="c15" data-n="15" data-loai="tf" data-da="SDSD"><header><span class="so">Câu 3</span></header><div class="de">Isoamyl acetate (d = 0,876 g/mL) có mùi chuối chín nên được dùng làm hương liệu nhân tạo. Trong ngành sơn, isoamyl acetate được dùng làm dung môi vecni, dung môi sơn mài,... Isoamyl acetate được điều chế bằng cách đun nóng hỗn hợp isoamyl alcohol (d = 0,810 g/mL) và acetic acid (d = 1,049 g/mL) với dung dịch H₂SO₄ đậm đặc.<br>Bước 1: Cho vào bình cầu 50,0 mL isoamyl alcohol, 30,0 mL acetic acid và 10,0 mL H₂SO₄ đậm đặc, cho thêm vào bình vài viên đá bọt. Lắp ống sinh hàn hồi lưu thẳng đứng vào miệng bình cầu và đun nóng bình cầu trong 1 giờ. Để nguội hỗn hợp đến nhiệt độ thường.<br>Bước 2: Thêm từ từ dung dịch NaHCO₃ 10% vào hỗn hợp sau phản ứng đến khi không còn khí thoát ra rồi thêm tiếp 20 mL dung dịch NaCl bão hòa.<br>Bước 3: Cho toàn bộ hỗn hợp vào phễu chiết, lắc đều rồi để yên khoảng 15 phút. Chiết lấy phần chất lỏng phía trên, làm khan, được 42,3 mL isoamyl acetate.</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Nếu thay dung dịch NaHCO₃ bằng dung dịch NaOH dư thì không làm thay đổi kết quả của thí nghiệm.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Mục đích của việc lắp ống sinh hàn hồi lưu là để hạn chế sự thất thoát của nguyên liệu và sản phẩm.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Ở bước 3, phần chất lỏng phía dưới phễu chiết chỉ gồm các chất vô cơ.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Trong thí nghiệm trên, hiệu suất điều chế isoamyl acetate đạt 62%. (làm tròn kết quả đến hàng đơn vị)</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Isoamyl acetate (d = 0,876 g/mL) có mùi chuối chín nên được dùng làm hương liệu nhân tạo. Trong ngành sơn, isoamyl acetate được dùng làm dung môi vecni, dung môi sơn mài,... Isoamyl acetate được điều chế bằng cách đun nóng hỗn hợp isoamyl alcohol (d = 0,810 g/mL) và acetic acid (d = 1,049 g/mL) với dung dịch H₂SO₄ đậm đặc.
+
+Bước 1: Cho vào bình cầu 50,0 mL isoamyl alcohol, 30,0 mL acetic acid và 10,0 mL H₂SO₄ đậm đặc, cho thêm vào bình vài viên đá bọt. Lắp ống sinh hàn hồi lưu thẳng đứng vào miệng bình cầu và đun nóng bình cầu trong 1 giờ. Để nguội hỗn hợp đến nhiệt độ thường.
+
+Bước 2: Thêm từ từ dung dịch NaHCO₃ 10\% vào hỗn hợp sau phản ứng đến khi không còn khí thoát ra rồi thêm tiếp 20 mL dung dịch NaCl bão hòa.
+
+Bước 3: Cho toàn bộ hỗn hợp vào phễu chiết, lắc đều rồi để yên khoảng 15 phút. Chiết lấy phần chất lỏng phía trên, làm khan, được 42,3 mL isoamyl acetate.
+\choiceTF{Nếu thay dung dịch NaHCO₃ bằng dung dịch NaOH dư thì không làm thay đổi kết quả của thí nghiệm.}{\True Mục đích của việc lắp ống sinh hàn hồi lưu là để hạn chế sự thất thoát của nguyên liệu và sản phẩm.}{Ở bước 3, phần chất lỏng phía dưới phễu chiết chỉ gồm các chất vô cơ.}{\True Trong thí nghiệm trên, hiệu suất điều chế isoamyl acetate đạt 62\%. (làm tròn kết quả đến hàng đơn vị)}
+\loigiai{a) Sai: NaOH dư xà phòng hóa isoamyl acetate làm giảm lượng sản phẩm. b) Đúng. c) Sai: pha nước phía dưới còn chứa một phần chất hữu cơ tan như isoamyl alcohol, acetic acid/acetate. d) Isoamyl alcohol: 50,0 × 0,810 = 40,5 g, tức 0,460 mol; acetic acid: 30,0 × 1,049 = 31,47 g, tức 0,525 mol, nên alcohol là chất giới hạn. Sản phẩm lí thuyết là 0,460 × 130 ≈ 59,8 g; thực tế thu 42,3 × 0,876 ≈ 37,1 g, hiệu suất khoảng 62\%.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> a) Sai: NaOH dư xà phòng hóa isoamyl acetate làm giảm lượng sản phẩm. b) Đúng. c) Sai: pha nước phía dưới còn chứa một phần chất hữu cơ tan như isoamyl alcohol, acetic acid/acetate. d) Isoamyl alcohol: 50,0 × 0,810 = 40,5 g, tức 0,460 mol; acetic acid: 30,0 × 1,049 = 31,47 g, tức 0,525 mol, nên alcohol là chất giới hạn. Sản phẩm lí thuyết là 0,460 × 130 ≈ 59,8 g; thực tế thu 42,3 × 0,876 ≈ 37,1 g, hiệu suất khoảng 62%.</div></section>
+<section class="cau" id="c16" data-n="16" data-loai="tf" data-da="SDSD"><header><span class="so">Câu 4</span></header><div class="de">Một nhóm học sinh đưa ra giả thuyết: “Bằng phương pháp chuẩn độ ngược có thể xác định được hàm lượng CaCO₃ trong mẫu chất rắn với sai số không quá 10%”.<br>Để kiểm tra giả thuyết của mình, nhóm học sinh trên tiến hành xác định hàm lượng CaCO₃ trong mẫu thuốc Tums (một loại thuốc giúp giảm bớt acid dạ dày). Mỗi viên thuốc Tums nặng 1,30 gam, chứa 68% CaCO₃ (đã được kiểm nghiệm chính xác), các thành phần khác của thuốc không tác dụng với acid, base.<br>Các bước tiến hành như sau:<br>Bước 1: Lấy 1 viên thuốc Tums nghiền mịn, cho vào bình tam giác. Dùng pipette hút chính xác 50,0 mL dung dịch HCl 0,50 M cho vào bình và lắc đều rồi đun nhẹ đến khi không còn bọt khí thoát ra. Để nguội dung dịch đến nhiệt độ thường, cho toàn bộ dung dịch thu được vào bình định mức 250 mL rồi thêm nước cất đến vạch định mức thu được dung dịch X.<br>Bước 2: Rửa sạch burette bằng nước cất và tráng lại 2–3 lần bằng dung dịch chuẩn NaOH. Nạp dung dịch chuẩn NaOH vào burette. Mở khóa burette đến khi dung dịch chảy ra đều rồi điều chỉnh dung dịch trong burette về mức 0.<br>Bước 3: Dùng pipette hút 50,0 mL dung dịch X cho vào bình tam giác, thêm 3 giọt phenolphthalein. Nhỏ từ từ dung dịch chuẩn NaOH từ burette vào bình tam giác đồng thời lắc đều bình. Khi dung dịch vừa xuất hiện màu hồng nhạt bền trong khoảng 30 giây thì dừng chuẩn độ. Lặp lại thí nghiệm 3 lần, thể tích trung bình của dung dịch NaOH 0,1 M cần dùng là 18,40 mL.</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Ở bước 3, trước khi lấy dung dịch X cho vào bình tam giác, nếu tráng bình bằng dung dịch X thì tăng độ chính xác của phép chuẩn độ.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Ở bước 2, nếu không tráng burette bằng dung dịch chuẩn NaOH thì hàm lượng CaCO₃ xác định được bằng phương pháp này có xu hướng mắc sai số âm (kết quả thu được bé hơn kết quả thực tế).</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Kết quả của thí nghiệm phù hợp với giả thuyết của nhóm học sinh.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Ở bước 1, việc đun nhẹ bình tam giác làm cho CaCO₃ phản ứng nhanh hơn và đuổi khí carbon dioxide ra khỏi dung dịch.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Một nhóm học sinh đưa ra giả thuyết: “Bằng phương pháp chuẩn độ ngược có thể xác định được hàm lượng CaCO₃ trong mẫu chất rắn với sai số không quá 10\%”.
+
+Để kiểm tra giả thuyết của mình, nhóm học sinh trên tiến hành xác định hàm lượng CaCO₃ trong mẫu thuốc Tums (một loại thuốc giúp giảm bớt acid dạ dày). Mỗi viên thuốc Tums nặng 1,30 gam, chứa 68\% CaCO₃ (đã được kiểm nghiệm chính xác), các thành phần khác của thuốc không tác dụng với acid, base.
+
+Các bước tiến hành như sau:
+
+Bước 1: Lấy 1 viên thuốc Tums nghiền mịn, cho vào bình tam giác. Dùng pipette hút chính xác 50,0 mL dung dịch HCl 0,50 M cho vào bình và lắc đều rồi đun nhẹ đến khi không còn bọt khí thoát ra. Để nguội dung dịch đến nhiệt độ thường, cho toàn bộ dung dịch thu được vào bình định mức 250 mL rồi thêm nước cất đến vạch định mức thu được dung dịch X.
+
+Bước 2: Rửa sạch burette bằng nước cất và tráng lại 2–3 lần bằng dung dịch chuẩn NaOH. Nạp dung dịch chuẩn NaOH vào burette. Mở khóa burette đến khi dung dịch chảy ra đều rồi điều chỉnh dung dịch trong burette về mức 0.
+
+Bước 3: Dùng pipette hút 50,0 mL dung dịch X cho vào bình tam giác, thêm 3 giọt phenolphthalein. Nhỏ từ từ dung dịch chuẩn NaOH từ burette vào bình tam giác đồng thời lắc đều bình. Khi dung dịch vừa xuất hiện màu hồng nhạt bền trong khoảng 30 giây thì dừng chuẩn độ. Lặp lại thí nghiệm 3 lần, thể tích trung bình của dung dịch NaOH 0,1 M cần dùng là 18,40 mL.
+\choiceTF{Ở bước 3, trước khi lấy dung dịch X cho vào bình tam giác, nếu tráng bình bằng dung dịch X thì tăng độ chính xác của phép chuẩn độ.}{\True Ở bước 2, nếu không tráng burette bằng dung dịch chuẩn NaOH thì hàm lượng CaCO₃ xác định được bằng phương pháp này có xu hướng mắc sai số âm (kết quả thu được bé hơn kết quả thực tế).}{Kết quả của thí nghiệm phù hợp với giả thuyết của nhóm học sinh.}{\True Ở bước 1, việc đun nhẹ bình tam giác làm cho CaCO₃ phản ứng nhanh hơn và đuổi khí carbon dioxide ra khỏi dung dịch.}
+\loigiai{a) Sai: tráng bình tam giác bằng dung dịch X làm tăng lượng HCl dư trong bình, gây sai số. b) Đúng: nước còn trong burette làm loãng NaOH, thể tích chuẩn độ lớn hơn, lượng HCl dư tính được lớn hơn nên CaCO₃ tính được nhỏ hơn thực tế. c) HCl ban đầu 0,025 mol; HCl dư theo chuẩn độ là 0,01840 × 0,1 × 5 = 0,0092 mol; CaCO₃ xác định được là (0,025 - 0,0092)/2 = 0,0079 mol, tức 0,79 g, chiếm 0,79/1,30 × 100\% ≈ 60,8\%, sai số so với 68\% khoảng 10,6\% &gt; 10\%, nên c) sai. d) Đúng.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> a) Sai: tráng bình tam giác bằng dung dịch X làm tăng lượng HCl dư trong bình, gây sai số. b) Đúng: nước còn trong burette làm loãng NaOH, thể tích chuẩn độ lớn hơn, lượng HCl dư tính được lớn hơn nên CaCO₃ tính được nhỏ hơn thực tế. c) HCl ban đầu 0,025 mol; HCl dư theo chuẩn độ là 0,01840 × 0,1 × 5 = 0,0092 mol; CaCO₃ xác định được là (0,025 - 0,0092)/2 = 0,0079 mol, tức 0,79 g, chiếm 0,79/1,30 × 100% ≈ 60,8%, sai số so với 68% khoảng 10,6% &gt; 10%, nên c) sai. d) Đúng.</div></section>
+<h2 class="phan">PHẦN III. Trả lời ngắn</h2>
+<section class="cau" id="c17" data-n="17" data-loai="sa" data-da="17,5"><header><span class="so">Câu 1</span></header><div class="de">LPG (Liquefied Petroleum Gas) là nhiên liệu hóa lỏng dùng phổ biến trong gia đình, có thành phần giả sử gồm 40% C₃H₈ và 60% C₄H₁₀ theo thể tích. Biogas là khí sinh học thu được từ quá trình phân hủy kị khí các chất hữu cơ, có thành phần giả sử gồm 70% CH₄ và 30% CO₂ theo thể tích.<br>Cho năng lượng liên kết trung bình:<br><div class="giua">
+<span class="cuon"><table class="bang"><tr><td>Liên kết</td><td>C–H</td><td>C–C</td><td>O=O</td><td>C=O</td><td>O–H</td></tr><tr><td>$E_b$ (kJ/mol)</td><td>413</td><td>348</td><td>498</td><td>805</td><td>464</td></tr></table></span>
+</div><br>Nếu biogas và LPG được đốt cháy hoàn toàn để cung cấp cùng một lượng năng lượng, biogas gây phát thải nhiều CO₂ hơn LPG là a%. Giá trị của a là bao nhiêu? (không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả phép tính cuối cùng đến hàng phần mười)</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 1"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="LPG (Liquefied Petroleum Gas) là nhiên liệu hóa lỏng dùng phổ biến trong gia đình, có thành phần giả sử gồm 40\% C₃H₈ và 60\% C₄H₁₀ theo thể tích. Biogas là khí sinh học thu được từ quá trình phân hủy kị khí các chất hữu cơ, có thành phần giả sử gồm 70\% CH₄ và 30\% CO₂ theo thể tích.
+
+Cho năng lượng liên kết trung bình:
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Liên kết &amp; C–H &amp; C–C &amp; O=O &amp; C=O &amp; O–H \\
+\hline
+$E_b$ (kJ/mol) &amp; 413 &amp; 348 &amp; 498 &amp; 805 &amp; 464 \\
+\hline
+\end{tabular}
+\end{center}
+
+Nếu biogas và LPG được đốt cháy hoàn toàn để cung cấp cùng một lượng năng lượng, biogas gây phát thải nhiều CO₂ hơn LPG là a\%. Giá trị của a là bao nhiêu? (không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả phép tính cuối cùng đến hàng phần mười)
+\shortans{$17{,}5$}
+\loigiai{Theo năng lượng liên kết, nhiệt đốt cháy 1 mol CH₄, C₃H₈, C₄H₁₀ lần lượt tỏa khoảng 818, 2 052 và 2 669 kJ. Một mol LPG tỏa 0,40 × 2 052 + 0,60 × 2 669 = 2 422,2 kJ và tạo 0,40 × 3 + 0,60 × 4 = 3,6 mol CO₂. Một mol biogas tỏa 0,70 × 818 = 572,6 kJ và thải 0,70 + 0,30 = 1,0 mol CO₂ (kể cả CO₂ sẵn có). Tỉ lệ CO₂ trên cùng năng lượng của biogas so với LPG là (1,0/572,6)/(3,6/2 422,2) ≈ 1,175, tức biogas phát thải nhiều hơn khoảng 17,5\%.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Theo năng lượng liên kết, nhiệt đốt cháy 1 mol CH₄, C₃H₈, C₄H₁₀ lần lượt tỏa khoảng 818, 2 052 và 2 669 kJ. Một mol LPG tỏa 0,40 × 2 052 + 0,60 × 2 669 = 2 422,2 kJ và tạo 0,40 × 3 + 0,60 × 4 = 3,6 mol CO₂. Một mol biogas tỏa 0,70 × 818 = 572,6 kJ và thải 0,70 + 0,30 = 1,0 mol CO₂ (kể cả CO₂ sẵn có). Tỉ lệ CO₂ trên cùng năng lượng của biogas so với LPG là (1,0/572,6)/(3,6/2 422,2) ≈ 1,175, tức biogas phát thải nhiều hơn khoảng 17,5%.</div></section>
+<section class="cau" id="c18" data-n="18" data-loai="sa" data-da="3,81"><header><span class="so">Câu 2</span></header><div class="de">Một nhà máy sản xuất nitric acid theo quy trình Ostwald như sau:<br>Giai đoạn 1: Hỗn hợp khí ammonia và không khí (trong đó NH₃ chiếm 10% về thể tích) được dẫn vào tháp phản ứng chứa xúc tác Rh-Pt, ở 850 °C. Khi đó NH₃ bị oxi hóa hoàn toàn theo các phương trình hóa học:<br>4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(g)    (1)<br>4NH₃(g) + 3O₂(g) → 2N₂(g) + 6H₂O(g)    (2)<br>Trong đó phần trăm NH₃ bị oxi hóa thành NO theo phản ứng (1) là 92%.<br>Giai đoạn 2: Hỗn hợp khí thu được sau giai đoạn 1 được đưa về 50 °C, sau đó tiếp tục oxi hóa hoàn toàn NO thành NO₂ theo phương trình hóa học:<br>2NO(g) + O₂ → 2NO₂(g)    (3)<br>Sau giai đoạn 2, nước được ngưng tụ hết và tách ra khỏi hệ thống, oxygen còn lại trong hỗn hợp khí chiếm x% về thể tích. Coi giai đoạn 2 chỉ xảy ra phản ứng (3) và các khí hòa tan trong nước không đáng kể.<br>Giai đoạn 3: Dẫn hỗn hợp khí sau giai đoạn 2 và bổ sung không khí vào tháp hấp thụ, sau đó phun nước ngược chiều để chuyển hóa hết NO₂ thành HNO₃.<br>Biết không khí chứa 21% O₂ và 79% N₂ về thể tích. Giá trị của x là bao nhiêu? (không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả phép tính cuối cùng đến hàng phần trăm).</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 2"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Một nhà máy sản xuất nitric acid theo quy trình Ostwald như sau:
+
+Giai đoạn 1: Hỗn hợp khí ammonia và không khí (trong đó NH₃ chiếm 10\% về thể tích) được dẫn vào tháp phản ứng chứa xúc tác Rh-Pt, ở 850 °C. Khi đó NH₃ bị oxi hóa hoàn toàn theo các phương trình hóa học:
+
+4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(g)    (1)
+
+4NH₃(g) + 3O₂(g) → 2N₂(g) + 6H₂O(g)    (2)
+
+Trong đó phần trăm NH₃ bị oxi hóa thành NO theo phản ứng (1) là 92\%.
+
+Giai đoạn 2: Hỗn hợp khí thu được sau giai đoạn 1 được đưa về 50 °C, sau đó tiếp tục oxi hóa hoàn toàn NO thành NO₂ theo phương trình hóa học:
+
+2NO(g) + O₂ → 2NO₂(g)    (3)
+
+Sau giai đoạn 2, nước được ngưng tụ hết và tách ra khỏi hệ thống, oxygen còn lại trong hỗn hợp khí chiếm x\% về thể tích. Coi giai đoạn 2 chỉ xảy ra phản ứng (3) và các khí hòa tan trong nước không đáng kể.
+
+Giai đoạn 3: Dẫn hỗn hợp khí sau giai đoạn 2 và bổ sung không khí vào tháp hấp thụ, sau đó phun nước ngược chiều để chuyển hóa hết NO₂ thành HNO₃.
+
+Biết không khí chứa 21\% O₂ và 79\% N₂ về thể tích. Giá trị của x là bao nhiêu? (không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả phép tính cuối cùng đến hàng phần trăm).
+\shortans{$3{,}81$}
+\loigiai{Lấy 100 mol hỗn hợp đầu: 10 mol NH₃, 18,9 mol O₂, 71,1 mol N₂. Phản ứng (1) với 9,2 mol NH₃ tiêu thụ 11,5 mol O₂, tạo 9,2 mol NO; phản ứng (2) với 0,8 mol NH₃ tiêu thụ 0,6 mol O₂, tạo 0,4 mol N₂. O₂ còn 7,8 mol. Giai đoạn 2 oxi hóa 9,2 mol NO tiêu thụ 4,6 mol O₂, tạo 9,2 mol NO₂; O₂ còn 3,2 mol. Sau khi tách nước, hỗn hợp gồm 71,5 mol N₂, 9,2 mol NO₂, 3,2 mol O₂, tổng 83,9 mol. x = 3,2/83,9 × 100\% ≈ 3,81\%.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Lấy 100 mol hỗn hợp đầu: 10 mol NH₃, 18,9 mol O₂, 71,1 mol N₂. Phản ứng (1) với 9,2 mol NH₃ tiêu thụ 11,5 mol O₂, tạo 9,2 mol NO; phản ứng (2) với 0,8 mol NH₃ tiêu thụ 0,6 mol O₂, tạo 0,4 mol N₂. O₂ còn 7,8 mol. Giai đoạn 2 oxi hóa 9,2 mol NO tiêu thụ 4,6 mol O₂, tạo 9,2 mol NO₂; O₂ còn 3,2 mol. Sau khi tách nước, hỗn hợp gồm 71,5 mol N₂, 9,2 mol NO₂, 3,2 mol O₂, tổng 83,9 mol. x = 3,2/83,9 × 100% ≈ 3,81%.</div></section>
+<h2 class="phan">PHẦN IV. Tự luận</h2>
+<section class="cau" id="c19" data-n="19" data-loai="tl" data-da=""><header><span class="so">Câu 1</span></header><div class="de"><b>Câu 1. (3,0 điểm)</b><br>1.1. Cho số hiệu nguyên tử các nguyên tố H, C, S lần lượt là 1, 6, 16.<br>a) Viết công thức cấu tạo của phân tử CH₄, H₂S.<br>b) Viết công thức theo mô hình VSEPR và dự đoán dạng hình học các phân tử CH₄, H₂S.<br>1.2. Khi đốt cháy 1 mol C₂H₅OH(l) bằng O₂(g) tạo ra CO₂(g) và H₂O(l) đồng thời giải phóng ra nhiệt lượng là 1365 kJ.<br>a) Viết phương trình nhiệt hóa học của phản ứng.<br>b) Hãy xác định nhiệt tạo thành chuẩn của C₂H₅OH(l). Biết nhiệt tạo thành chuẩn của CO₂(g) và H₂O(l) lần lượt là −393,5 (kJ/mol) và −285,8 (kJ/mol).<br>1.3. Trong bình kín dung tích 1 lít, xảy ra phản ứng thuận nghịch sau:<br>2NO₂(g) + Cl₂(g) ⇌ 2NOCl(g) + O₂(g)<br>Ban đầu trong bình chỉ có 2,00 mol NO₂ và 1,00 mol Cl₂. Tốc độ phản ứng thuận và phản ứng nghịch được biểu diễn bởi các công thức: $v_t$ = 0,5.[NO₂]².[Cl₂];  $v_n$ = 4.[NOCl]².[O₂]<br>a) Tính giá trị hằng số cân bằng $K_C$ của phản ứng.<br>b) Tính nồng độ mol của các chất khi phản ứng đạt trạng thái cân bằng.<br>c) Khi hệ đang ở trạng thái cân bằng, nếu thêm vào hệ 1 mol NO₂ và 1 mol O₂ thì cân bằng chuyển dịch như thế nào? Vì sao?</div><textarea class="tl" rows="4" placeholder="Bài làm (tự luận, thầy cô chấm)"></textarea><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="\textbf{Câu 1. (3,0 điểm)}
+
+1.1. Cho số hiệu nguyên tử các nguyên tố H, C, S lần lượt là 1, 6, 16.
+
+a) Viết công thức cấu tạo của phân tử CH₄, H₂S.
+
+b) Viết công thức theo mô hình VSEPR và dự đoán dạng hình học các phân tử CH₄, H₂S.
+
+1.2. Khi đốt cháy 1 mol C₂H₅OH(l) bằng O₂(g) tạo ra CO₂(g) và H₂O(l) đồng thời giải phóng ra nhiệt lượng là 1365 kJ.
+
+a) Viết phương trình nhiệt hóa học của phản ứng.
+
+b) Hãy xác định nhiệt tạo thành chuẩn của C₂H₅OH(l). Biết nhiệt tạo thành chuẩn của CO₂(g) và H₂O(l) lần lượt là −393,5 (kJ/mol) và −285,8 (kJ/mol).
+
+1.3. Trong bình kín dung tích 1 lít, xảy ra phản ứng thuận nghịch sau:
+
+2NO₂(g) + Cl₂(g) ⇌ 2NOCl(g) + O₂(g)
+
+Ban đầu trong bình chỉ có 2,00 mol NO₂ và 1,00 mol Cl₂. Tốc độ phản ứng thuận và phản ứng nghịch được biểu diễn bởi các công thức: $v_t$ = 0,5.[NO₂]².[Cl₂];  $v_n$ = 4.[NOCl]².[O₂]
+
+a) Tính giá trị hằng số cân bằng $K_C$ của phản ứng.
+
+b) Tính nồng độ mol của các chất khi phản ứng đạt trạng thái cân bằng.
+
+c) Khi hệ đang ở trạng thái cân bằng, nếu thêm vào hệ 1 mol NO₂ và 1 mol O₂ thì cân bằng chuyển dịch như thế nào? Vì sao?
+\loigiai{1.1. a) CH₄: nguyên tử C ở trung tâm liên kết đơn với 4 nguyên tử H. H₂S: nguyên tử S liên kết đơn với 2 nguyên tử H và còn 2 cặp electron chưa liên kết. b) CH₄ thuộc dạng AX₄, hình tứ diện đều, góc H-C-H khoảng 109,5°. H₂S thuộc dạng AX₂E₂, hình gấp khúc (chữ V), góc H-S-H nhỏ hơn 109,5° (khoảng 92°).
+
+1.2. a) C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l), ΔrH° = -1365 kJ/mol. b) ΔrH° = 2ΔfH°(CO₂) + 3ΔfH°(H₂O) - ΔfH°(C₂H₅OH) nên ΔfH°(C₂H₅OH) = 2 × (-393,5) + 3 × (-285,8) + 1365 = -279,4 kJ/mol.
+
+1.3. a) Tại cân bằng $v_t$ = $v_n$ nên $K_C$ = [NOCl]²[O₂]/([NO₂]²[Cl₂]) = 0,5/4 = 0,125. b) Đặt x là nồng độ Cl₂ đã phản ứng: [NO₂] = 2 - 2x, [Cl₂] = 1 - x, [NOCl] = 2x, [O₂] = x (mol/L). $K_C$ = x³/(1 - x)³ = 0,125 nên x/(1 - x) = 0,5, x = 1/3. Nồng độ cân bằng: [NO₂] = 1,33 M, [Cl₂] = 0,67 M, [NOCl] = 0,67 M, [O₂] = 0,33 M. c) Sau khi thêm, [NO₂] = 7/3 M, [O₂] = 4/3 M, thương phản ứng Q = (2/3)² × (4/3)/((7/3)² × (2/3)) ≈ 0,163 &gt; $K_C$ = 0,125 nên cân bằng chuyển dịch theo chiều nghịch.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> 1.1. a) CH₄: nguyên tử C ở trung tâm liên kết đơn với 4 nguyên tử H. H₂S: nguyên tử S liên kết đơn với 2 nguyên tử H và còn 2 cặp electron chưa liên kết. b) CH₄ thuộc dạng AX₄, hình tứ diện đều, góc H-C-H khoảng 109,5°. H₂S thuộc dạng AX₂E₂, hình gấp khúc (chữ V), góc H-S-H nhỏ hơn 109,5° (khoảng 92°).<br>1.2. a) C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l), ΔrH° = -1365 kJ/mol. b) ΔrH° = 2ΔfH°(CO₂) + 3ΔfH°(H₂O) - ΔfH°(C₂H₅OH) nên ΔfH°(C₂H₅OH) = 2 × (-393,5) + 3 × (-285,8) + 1365 = -279,4 kJ/mol.<br>1.3. a) Tại cân bằng $v_t$ = $v_n$ nên $K_C$ = [NOCl]²[O₂]/([NO₂]²[Cl₂]) = 0,5/4 = 0,125. b) Đặt x là nồng độ Cl₂ đã phản ứng: [NO₂] = 2 - 2x, [Cl₂] = 1 - x, [NOCl] = 2x, [O₂] = x (mol/L). $K_C$ = x³/(1 - x)³ = 0,125 nên x/(1 - x) = 0,5, x = 1/3. Nồng độ cân bằng: [NO₂] = 1,33 M, [Cl₂] = 0,67 M, [NOCl] = 0,67 M, [O₂] = 0,33 M. c) Sau khi thêm, [NO₂] = 7/3 M, [O₂] = 4/3 M, thương phản ứng Q = (2/3)² × (4/3)/((7/3)² × (2/3)) ≈ 0,163 &gt; $K_C$ = 0,125 nên cân bằng chuyển dịch theo chiều nghịch.</div></section>
+<section class="cau" id="c20" data-n="20" data-loai="tl" data-da=""><header><span class="so">Câu 2</span></header><div class="de"><b>Câu 2. (2,5 điểm)</b><br>2.1. Viết phương trình hóa học của phản ứng xảy ra trong các trường hợp sau:<br>a) Khí carbonic tác dụng với nước Javel (chứa NaClO).<br>b) Thuốc muối Nabica (chứa NaHCO₃) tác dụng với dung dịch hydrochloric acid.<br>c) Dung dịch hydrochloric acid đặc tác dụng với manganese dioxide.<br>d) Khí chlorine tác dụng với dung dịch sodium bromide.<br>2.2. Một nhà máy lọc dầu có lưu lượng khí thải là 150000 m³/h, chứa hydrogen sulfide với nồng độ 744 ppmv (nồng độ phần triệu theo thể tích). Nhà máy này sử dụng quy trình Claus để thu hồi sulfur từ khí thải. Quy trình này vận hành theo 2 giai đoạn:<br>Giai đoạn 1: 1/3 lượng khí thải được trộn với không khí vừa đủ ở điều kiện thích hợp, khi đó 96% hydrogen sulfide chuyển hóa thành sulfur dioxide, 4% còn lại chuyển hóa thành sulfur.<br>Giai đoạn 2: 2/3 lượng khí thải còn lại sẽ tác dụng với sulfur dioxide tạo ra ở trên để tạo thành sulfur.<br>Biết các phản ứng xảy ra hoàn toàn.<br>a) Viết phương trình hóa học của các phản ứng xảy ra.<br>b) Tính lưu lượng không khí (m³/h) cần cung cấp cho giai đoạn 1.<br>c) Tính khối lượng (kg) sulfur được thu hồi sau 1 giờ vận hành.<br>2.3. Nước Javel là dung dịch chứa hỗn hợp muối NaCl và NaClO (sodium hypochlorite). Muối NaClO có tính oxi hóa mạnh, do vậy nước Javel có khả năng tẩy màu và sát trùng, được dùng để tẩy trắng vải, sợi, giấy… Để xác định nồng độ hypochlorite trong nước Javel, người ta tiến hành như sau:<br>Bước 1: Pha loãng 5,0 mL dung dịch Javel với nước được 100 mL dung dịch X.<br>Bước 2: Lấy 10,0 mL dung dịch X cho vào bình tam giác, thêm tiếp 10,0 mL dung dịch CH₃COOH 20%, 10,0 mL dung dịch KI 2,0 M, vài giọt hồ tinh bột và lắc đều. Khi đó xảy ra phản ứng:<br>ClO⁻ + 2I⁻ + 2H⁺ → I₂ + Cl⁻ + H₂O<br>Bước 3: Tiến hành chuẩn độ dung dịch trong bình tam giác bằng dung dịch Na₂S₂O₃ theo phương trình:<br>I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻<br>đến khi dung dịch vừa mất màu hoàn toàn thì ngừng chuẩn độ. Lặp lại thí nghiệm 3 lần, thể tích trung bình của dung dịch Na₂S₂O₃ 0,1 M cần dùng là 10,75 mL.<br>a) Xác định nồng độ mol của NaClO trong mẫu nước Javel trên.<br>b) Vì sao nếu thời gian chuẩn độ quá lâu thì O₂ trong không khí có thể làm sai lệch kết quả của phép phân tích?</div><textarea class="tl" rows="4" placeholder="Bài làm (tự luận, thầy cô chấm)"></textarea><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="\textbf{Câu 2. (2,5 điểm)}
+
+2.1. Viết phương trình hóa học của phản ứng xảy ra trong các trường hợp sau:
+
+a) Khí carbonic tác dụng với nước Javel (chứa NaClO).
+
+b) Thuốc muối Nabica (chứa NaHCO₃) tác dụng với dung dịch hydrochloric acid.
+
+c) Dung dịch hydrochloric acid đặc tác dụng với manganese dioxide.
+
+d) Khí chlorine tác dụng với dung dịch sodium bromide.
+
+2.2. Một nhà máy lọc dầu có lưu lượng khí thải là 150000 m³/h, chứa hydrogen sulfide với nồng độ 744 ppmv (nồng độ phần triệu theo thể tích). Nhà máy này sử dụng quy trình Claus để thu hồi sulfur từ khí thải. Quy trình này vận hành theo 2 giai đoạn:
+
+Giai đoạn 1: 1/3 lượng khí thải được trộn với không khí vừa đủ ở điều kiện thích hợp, khi đó 96\% hydrogen sulfide chuyển hóa thành sulfur dioxide, 4\% còn lại chuyển hóa thành sulfur.
+
+Giai đoạn 2: 2/3 lượng khí thải còn lại sẽ tác dụng với sulfur dioxide tạo ra ở trên để tạo thành sulfur.
+
+Biết các phản ứng xảy ra hoàn toàn.
+
+a) Viết phương trình hóa học của các phản ứng xảy ra.
+
+b) Tính lưu lượng không khí (m³/h) cần cung cấp cho giai đoạn 1.
+
+c) Tính khối lượng (kg) sulfur được thu hồi sau 1 giờ vận hành.
+
+2.3. Nước Javel là dung dịch chứa hỗn hợp muối NaCl và NaClO (sodium hypochlorite). Muối NaClO có tính oxi hóa mạnh, do vậy nước Javel có khả năng tẩy màu và sát trùng, được dùng để tẩy trắng vải, sợi, giấy… Để xác định nồng độ hypochlorite trong nước Javel, người ta tiến hành như sau:
+
+Bước 1: Pha loãng 5,0 mL dung dịch Javel với nước được 100 mL dung dịch X.
+
+Bước 2: Lấy 10,0 mL dung dịch X cho vào bình tam giác, thêm tiếp 10,0 mL dung dịch CH₃COOH 20\%, 10,0 mL dung dịch KI 2,0 M, vài giọt hồ tinh bột và lắc đều. Khi đó xảy ra phản ứng:
+
+ClO⁻ + 2I⁻ + 2H⁺ → I₂ + Cl⁻ + H₂O
+
+Bước 3: Tiến hành chuẩn độ dung dịch trong bình tam giác bằng dung dịch Na₂S₂O₃ theo phương trình:
+
+I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻
+
+đến khi dung dịch vừa mất màu hoàn toàn thì ngừng chuẩn độ. Lặp lại thí nghiệm 3 lần, thể tích trung bình của dung dịch Na₂S₂O₃ 0,1 M cần dùng là 10,75 mL.
+
+a) Xác định nồng độ mol của NaClO trong mẫu nước Javel trên.
+
+b) Vì sao nếu thời gian chuẩn độ quá lâu thì O₂ trong không khí có thể làm sai lệch kết quả của phép phân tích?
+\loigiai{2.1. a) CO₂ + NaClO + H₂O → NaHCO₃ + HClO. b) NaHCO₃ + HCl → NaCl + CO₂↑ + H₂O. c) MnO₂ + 4HCl đặc —(t°)→ MnCl₂ + Cl₂↑ + 2H₂O. d) Cl₂ + 2NaBr → 2NaCl + Br₂.
+
+2.2. a) Giai đoạn 1: 2H₂S + 3O₂ → 2SO₂ + 2H₂O và 2H₂S + O₂ → 2S + 2H₂O. Giai đoạn 2: 2H₂S + SO₂ → 3S + 2H₂O. b) Lưu lượng H₂S là 150000 × 744.10⁻⁶ = 111,6 m³/h; giai đoạn 1 xử lí 37,2 m³/h H₂S. Thể tích O₂ cần là 37,2 × (0,96 × 3/2 + 0,04 × 1/2) = 54,312 m³/h, tương ứng lưu lượng không khí 54,312/0,21 ≈ 259 m³/h. c) Toàn bộ sulfur trong H₂S được thu hồi: nS = 111 600/24,79 ≈ 4 502 mol, khối lượng khoảng 144 kg sau 1 giờ.
+
+2.3. a) nNa₂S₂O₃ = 0,01075 × 0,1 = 0,001075 mol nên nI₂ = nClO⁻ trong 10,0 mL dung dịch X là 0,0005375 mol. Nồng độ dung dịch X là 0,05375 M; mẫu Javel ban đầu được pha loãng 20 lần nên nồng độ NaClO là 1,075 M. b) Trong môi trường acid, O₂ không khí oxi hóa I⁻ thành I₂: 4I⁻ + O₂ + 4H⁺ → 2I₂ + 2H₂O, làm tăng lượng I₂ và thể tích Na₂S₂O₃ tiêu tốn, gây sai số dương.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> 2.1. a) CO₂ + NaClO + H₂O → NaHCO₃ + HClO. b) NaHCO₃ + HCl → NaCl + CO₂↑ + H₂O. c) MnO₂ + 4HCl đặc —(t°)→ MnCl₂ + Cl₂↑ + 2H₂O. d) Cl₂ + 2NaBr → 2NaCl + Br₂.<br>2.2. a) Giai đoạn 1: 2H₂S + 3O₂ → 2SO₂ + 2H₂O và 2H₂S + O₂ → 2S + 2H₂O. Giai đoạn 2: 2H₂S + SO₂ → 3S + 2H₂O. b) Lưu lượng H₂S là 150000 × 744.10⁻⁶ = 111,6 m³/h; giai đoạn 1 xử lí 37,2 m³/h H₂S. Thể tích O₂ cần là 37,2 × (0,96 × 3/2 + 0,04 × 1/2) = 54,312 m³/h, tương ứng lưu lượng không khí 54,312/0,21 ≈ 259 m³/h. c) Toàn bộ sulfur trong H₂S được thu hồi: nS = 111 600/24,79 ≈ 4 502 mol, khối lượng khoảng 144 kg sau 1 giờ.<br>2.3. a) nNa₂S₂O₃ = 0,01075 × 0,1 = 0,001075 mol nên nI₂ = nClO⁻ trong 10,0 mL dung dịch X là 0,0005375 mol. Nồng độ dung dịch X là 0,05375 M; mẫu Javel ban đầu được pha loãng 20 lần nên nồng độ NaClO là 1,075 M. b) Trong môi trường acid, O₂ không khí oxi hóa I⁻ thành I₂: 4I⁻ + O₂ + 4H⁺ → 2I₂ + 2H₂O, làm tăng lượng I₂ và thể tích Na₂S₂O₃ tiêu tốn, gây sai số dương.</div></section>
+<section class="cau" id="c21" data-n="21" data-loai="tl" data-da=""><header><span class="so">Câu 3</span></header><div class="de"><b>Câu 3. (4,0 điểm)</b><br>3.1. Curcumin được tách ra từ củ nghệ bằng phương pháp chiết và kết tinh là curcumin thô. Trong curcumin thô chứa ba loại curcuminoid (khung cấu tạo như hình dưới): curcumin (CUR; M = 368 amu), demethoxycurcumin (DMC; M = 338 amu) và bisdemethoxycurcumin (BDMC; M = 308 amu).<br><div class="giua">
+<span class="hinh"><img alt="Hình trong đề" src="" data-anh="4e930ec286f3"></span>
+</div><br>a) Biết R₁, R₂ có thể là: -H, -OH, -OCH₃. Xác định các nhóm R₁, R₂ trong CUR.<br>b) Từ curcumin thô có thể tách riêng 3 loại trên bằng phương pháp sắc kí cột với pha tĩnh là silica gel và pha động là hỗn hợp chloroform và methanol. Sơ đồ tách ba loại curcuminoid từ một mẫu curcumin thô được cho dưới đây:<br><div class="giua">
+<span class="hinh"><img alt="Hình trong đề" src="" data-anh="eae34e73a1e3"></span>
+</div><br>So sánh độ hấp phụ bởi pha tĩnh và khả năng tan trong hỗn hợp chloroform và methanol của CUR, DMC, BDMC.<br>3.2. Hợp chất hữu cơ X (chỉ chứa một loại nhóm chức) và dạng muối của nó tồn tại phổ biến trong nhiều loài thực vật dùng làm thực phẩm cho con người. X có thành phần phần trăm khối lượng nguyên tố như sau: %C = 26,67%, %H = 2,22%, %O = 71,11%. Từ phổ khối lượng của X xác định được giá trị m/z của peak [M⁺] bằng 90.<br>a) Xác định công thức phân tử, công thức cấu tạo của X.<br>b) Trong hóa học phân tích, dung dịch X được dùng làm dung dịch chuẩn trong chuẩn độ acid - base hoặc oxi hóa - khử. Trình bày cách pha chế 500 mL dung dịch X 0,05 M từ tinh thể X.2H₂O.<br>c) X có thể phản ứng hoàn toàn với KMnO₄ trong môi trường H₂SO₄ tạo ra sản phẩm K₂SO₄, MnSO₄, CO₂ và H₂O. Dựa vào tính chất này người ta có thể dùng dung dịch X để chuẩn độ dung dịch KMnO₄ theo các bước như sau:<br>Bước 1: Dùng pipette lấy 50 mL dung dịch X 0,05 M cho vào bình tam giác, thêm tiếp 5 mL H₂SO₄ 1 M vào bình.<br>Bước 2: Tráng sạch burette bằng nước cất, sau đó tráng lại bằng một ít dung dịch KMnO₄ rồi nạp đầy dung dịch KMnO₄ vào burette, mở khóa, điều chỉnh dung dịch trong burette đến mức 0.<br>Bước 3: Mở khóa burette nhỏ từng giọt dung dịch KMnO₄ vào bình tam giác và liên tục lắc đều, đến khi dung dịch xuất hiện màu hồng nhạt bền trong 30 giây thì dừng chuẩn độ. Lặp lại thí nghiệm 3 lần, thể tích dung dịch KMnO₄ trung bình tiêu tốn là 22,40 mL.<br>Tính nồng độ mol của dung dịch KMnO₄.<br>3.3. Tinh bột được hình thành trong thực vật bằng quá trình quang hợp. Trong công nghiệp, tinh bột là nguyên liệu sản xuất glucose, từ glucose bằng các phản ứng lên men thu được ethanol và lactic acid. Các quá trình trên được biểu diễn theo sơ đồ sau:<br><div class="giua">
+<span class="hinh"><img alt="Hình trong đề" src="" data-anh="0aea73de0c7b"></span>
+</div><br>Viết phương trình hóa học của các phản ứng xảy ra trong sơ đồ trên.<br>3.4. Biodiesel (methyl ester của acid béo) là một loại nhiên liệu lỏng, thân thiện với môi trường hơn so với diesel truyền thống. Biodiesel được sản xuất từ các loại chất béo rẻ tiền hoặc dầu ăn đã qua sử dụng. Một loại dầu thải có thành phần gồm:<br><div class="giua">
+<span class="cuon"><table class="bang"><tr><td>Chất</td><td>(C₁₇H₃₅COO)₃C₃H₅</td><td>(C₁₇H₃₃COO)₃C₃H₅</td><td>C₁₇H₃₅COOH</td><td>C₁₇H₃₃COOH</td><td>Tạp chất trơ</td></tr><tr><td>% khối lượng</td><td>27,59</td><td>57,46</td><td>4,26</td><td>8,46</td><td>2,23</td></tr></table></span>
+</div><br>Quá trình sản xuất biodiesel diễn ra qua hai giai đoạn chính:<br>Giai đoạn 1: Ester hóa acid béo tự do: RCOOH + CH₃OH ⇌ (t°, p, xt) RCOOCH₃ + H₂O<br>Giai đoạn 2: Transester hóa triglyceride: (RCOO)₃C₃H₅ + 3CH₃OH ⇌ (t°, p, xt) 3RCOOCH₃ + C₃H₅(OH)₃<br>Các acid béo tham gia phản ứng ester hóa với hiệu suất 95%, các triglyceride tham gia phản ứng transester hóa với hiệu suất 90%.<br>a) Tính khối lượng CH₃OH đã phản ứng, khối lượng C₃H₅(OH)₃ tạo thành khi dùng 1 tấn dầu thải trên làm nguyên liệu.<br>b) Biodiesel thu được ở trên có khối lượng riêng 0,880 kg/L. Khi đốt cháy hoàn toàn 1 lít nhiên liệu này thu được nhiệt lượng là 35,2 MJ. Hệ số phát thải (kí hiệu EF) của nhiên liệu là tỉ số của khối lượng CO₂ tạo thành (gam) trên lượng nhiệt tạo thành khi cháy (MJ). Tính giá trị EF của loại biodiesel thu được ở trên.</div><textarea class="tl" rows="4" placeholder="Bài làm (tự luận, thầy cô chấm)"></textarea><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="\textbf{Câu 3. (4,0 điểm)}
+
+3.1. Curcumin được tách ra từ củ nghệ bằng phương pháp chiết và kết tinh là curcumin thô. Trong curcumin thô chứa ba loại curcuminoid (khung cấu tạo như hình dưới): curcumin (CUR; M = 368 amu), demethoxycurcumin (DMC; M = 338 amu) và bisdemethoxycurcumin (BDMC; M = 308 amu).
+
+\begin{center}
+\includegraphics{anh/de04-3.png}
+\end{center}
+
+a) Biết R₁, R₂ có thể là: -H, -OH, -OCH₃. Xác định các nhóm R₁, R₂ trong CUR.
+
+b) Từ curcumin thô có thể tách riêng 3 loại trên bằng phương pháp sắc kí cột với pha tĩnh là silica gel và pha động là hỗn hợp chloroform và methanol. Sơ đồ tách ba loại curcuminoid từ một mẫu curcumin thô được cho dưới đây:
+
+\begin{center}
+\includegraphics{anh/de04-4.png}
+\end{center}
+
+So sánh độ hấp phụ bởi pha tĩnh và khả năng tan trong hỗn hợp chloroform và methanol của CUR, DMC, BDMC.
+
+3.2. Hợp chất hữu cơ X (chỉ chứa một loại nhóm chức) và dạng muối của nó tồn tại phổ biến trong nhiều loài thực vật dùng làm thực phẩm cho con người. X có thành phần phần trăm khối lượng nguyên tố như sau: \%C = 26,67\%, \%H = 2,22\%, \%O = 71,11\%. Từ phổ khối lượng của X xác định được giá trị m/z của peak [M⁺] bằng 90.
+
+a) Xác định công thức phân tử, công thức cấu tạo của X.
+
+b) Trong hóa học phân tích, dung dịch X được dùng làm dung dịch chuẩn trong chuẩn độ acid - base hoặc oxi hóa - khử. Trình bày cách pha chế 500 mL dung dịch X 0,05 M từ tinh thể X.2H₂O.
+
+c) X có thể phản ứng hoàn toàn với KMnO₄ trong môi trường H₂SO₄ tạo ra sản phẩm K₂SO₄, MnSO₄, CO₂ và H₂O. Dựa vào tính chất này người ta có thể dùng dung dịch X để chuẩn độ dung dịch KMnO₄ theo các bước như sau:
+
+Bước 1: Dùng pipette lấy 50 mL dung dịch X 0,05 M cho vào bình tam giác, thêm tiếp 5 mL H₂SO₄ 1 M vào bình.
+
+Bước 2: Tráng sạch burette bằng nước cất, sau đó tráng lại bằng một ít dung dịch KMnO₄ rồi nạp đầy dung dịch KMnO₄ vào burette, mở khóa, điều chỉnh dung dịch trong burette đến mức 0.
+
+Bước 3: Mở khóa burette nhỏ từng giọt dung dịch KMnO₄ vào bình tam giác và liên tục lắc đều, đến khi dung dịch xuất hiện màu hồng nhạt bền trong 30 giây thì dừng chuẩn độ. Lặp lại thí nghiệm 3 lần, thể tích dung dịch KMnO₄ trung bình tiêu tốn là 22,40 mL.
+
+Tính nồng độ mol của dung dịch KMnO₄.
+
+3.3. Tinh bột được hình thành trong thực vật bằng quá trình quang hợp. Trong công nghiệp, tinh bột là nguyên liệu sản xuất glucose, từ glucose bằng các phản ứng lên men thu được ethanol và lactic acid. Các quá trình trên được biểu diễn theo sơ đồ sau:
+
+\begin{center}
+\includegraphics{anh/de04-5.png}
+\end{center}
+
+Viết phương trình hóa học của các phản ứng xảy ra trong sơ đồ trên.
+
+3.4. Biodiesel (methyl ester của acid béo) là một loại nhiên liệu lỏng, thân thiện với môi trường hơn so với diesel truyền thống. Biodiesel được sản xuất từ các loại chất béo rẻ tiền hoặc dầu ăn đã qua sử dụng. Một loại dầu thải có thành phần gồm:
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Chất &amp; (C₁₇H₃₅COO)₃C₃H₅ &amp; (C₁₇H₃₃COO)₃C₃H₅ &amp; C₁₇H₃₅COOH &amp; C₁₇H₃₃COOH &amp; Tạp chất trơ \\
+\hline
+\% khối lượng &amp; 27,59 &amp; 57,46 &amp; 4,26 &amp; 8,46 &amp; 2,23 \\
+\hline
+\end{tabular}
+\end{center}
+
+Quá trình sản xuất biodiesel diễn ra qua hai giai đoạn chính:
+
+Giai đoạn 1: Ester hóa acid béo tự do: RCOOH + CH₃OH ⇌ (t°, p, xt) RCOOCH₃ + H₂O
+
+Giai đoạn 2: Transester hóa triglyceride: (RCOO)₃C₃H₅ + 3CH₃OH ⇌ (t°, p, xt) 3RCOOCH₃ + C₃H₅(OH)₃
+
+Các acid béo tham gia phản ứng ester hóa với hiệu suất 95\%, các triglyceride tham gia phản ứng transester hóa với hiệu suất 90\%.
+
+a) Tính khối lượng CH₃OH đã phản ứng, khối lượng C₃H₅(OH)₃ tạo thành khi dùng 1 tấn dầu thải trên làm nguyên liệu.
+
+b) Biodiesel thu được ở trên có khối lượng riêng 0,880 kg/L. Khi đốt cháy hoàn toàn 1 lít nhiên liệu này thu được nhiệt lượng là 35,2 MJ. Hệ số phát thải (kí hiệu EF) của nhiên liệu là tỉ số của khối lượng CO₂ tạo thành (gam) trên lượng nhiệt tạo thành khi cháy (MJ). Tính giá trị EF của loại biodiesel thu được ở trên.
+\loigiai{3.1. a) Khung khi R₁ = R₂ = -H có M = 308 (BDMC); thay -H bằng -OCH₃ làm M tăng 30. DMC có M = 338 nên chứa một nhóm -OCH₃; CUR có M = 368 nên R₁ = R₂ = -OCH₃. b) Trên cột, BDMC ở trên cùng (di chuyển chậm nhất), DMC ở giữa, CUR ở dưới cùng (di chuyển nhanh nhất). Độ hấp phụ trên silica gel: BDMC &gt; DMC &gt; CUR; khả năng tan/di chuyển theo pha động chloroform-methanol: CUR &gt; DMC &gt; BDMC.
+
+3.2. a) Tỉ lệ C : H : O = 26,67/12 : 2,22/1 : 71,11/16 ≈ 1 : 1 : 2; với M = 90, công thức phân tử là C₂H₂O₄. X chỉ chứa một loại nhóm chức và là chất chuẩn acid, cấu tạo HOOC-COOH (oxalic acid). b) Lượng X cần là 0,500 × 0,05 = 0,025 mol; tinh thể X.2H₂O có M = 126 g/mol nên cần cân 3,15 g. Hòa tan trong nước cất trong cốc, chuyển định lượng vào bình định mức 500 mL, tráng cốc và đũa thủy tinh, thêm nước đến vạch, đậy nắp và lắc đều. c) 2KMnO₄ + 5H₂C₂O₄ + 3H₂SO₄ → K₂SO₄ + 2MnSO₄ + 10CO₂ + 8H₂O. Lượng oxalic acid là 0,050 × 0,05 = 0,0025 mol nên nKMnO₄ = 0,0010 mol; nồng độ KMnO₄ là 0,0010/0,02240 ≈ 0,0446 M.
+
+3.3. (1) 6nCO₂ + 5nH₂O —(quang hợp)→ (C₆H₁₀O₅)ₙ + 6nO₂. (2) (C₆H₁₀O₅)ₙ + nH₂O —(H⁺/enzyme, t°)→ nC₆H₁₂O₆. (3) C₆H₁₂O₆ —(lên men lactic)→ 2CH₃CH(OH)COOH. (4) C₆H₁₂O₆ —(lên men rượu)→ 2C₂H₅OH + 2CO₂.
+
+3.4. a) Trong 1 tấn dầu thải: (C₁₇H₃₅COO)₃C₃H₅ (M = 890) có 310 mol; (C₁₇H₃₃COO)₃C₃H₅ (M = 884) có 650 mol; C₁₇H₃₅COOH (M = 284) có 150 mol; C₁₇H₃₃COOH (M = 282) có 300 mol. CH₃OH phản ứng với acid béo: (150 + 300) × 95\% = 427,5 mol; với triglyceride: (310 + 650) × 90\% × 3 = 2 592 mol; tổng 3 019,5 mol, khối lượng 3 019,5 × 32 ≈ 96,6 kg. Glycerol tạo thành: (310 + 650) × 90\% = 864 mol, khối lượng 864 × 92 ≈ 79,5 kg. b) Biodiesel gồm methyl stearate: 310 × 3 × 90\% + 150 × 95\% = 979,5 mol và methyl oleate: 650 × 3 × 90\% + 300 × 95\% = 2 040 mol; khối lượng khoảng 895,7 kg. Mỗi mol hai ester đều chứa 19 C nên CO₂ tạo thành là (979,5 + 2 040) × 19 × 44 ≈ 2 524 kg. Một lít biodiesel nặng 0,880 kg, khi cháy tạo khoảng 2 480 g CO₂; EF = 2 480/35,2 ≈ 70,5 g/MJ.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> 3.1. a) Khung khi R₁ = R₂ = -H có M = 308 (BDMC); thay -H bằng -OCH₃ làm M tăng 30. DMC có M = 338 nên chứa một nhóm -OCH₃; CUR có M = 368 nên R₁ = R₂ = -OCH₃. b) Trên cột, BDMC ở trên cùng (di chuyển chậm nhất), DMC ở giữa, CUR ở dưới cùng (di chuyển nhanh nhất). Độ hấp phụ trên silica gel: BDMC &gt; DMC &gt; CUR; khả năng tan/di chuyển theo pha động chloroform-methanol: CUR &gt; DMC &gt; BDMC.<br>3.2. a) Tỉ lệ C : H : O = 26,67/12 : 2,22/1 : 71,11/16 ≈ 1 : 1 : 2; với M = 90, công thức phân tử là C₂H₂O₄. X chỉ chứa một loại nhóm chức và là chất chuẩn acid, cấu tạo HOOC-COOH (oxalic acid). b) Lượng X cần là 0,500 × 0,05 = 0,025 mol; tinh thể X.2H₂O có M = 126 g/mol nên cần cân 3,15 g. Hòa tan trong nước cất trong cốc, chuyển định lượng vào bình định mức 500 mL, tráng cốc và đũa thủy tinh, thêm nước đến vạch, đậy nắp và lắc đều. c) 2KMnO₄ + 5H₂C₂O₄ + 3H₂SO₄ → K₂SO₄ + 2MnSO₄ + 10CO₂ + 8H₂O. Lượng oxalic acid là 0,050 × 0,05 = 0,0025 mol nên nKMnO₄ = 0,0010 mol; nồng độ KMnO₄ là 0,0010/0,02240 ≈ 0,0446 M.<br>3.3. (1) 6nCO₂ + 5nH₂O —(quang hợp)→ (C₆H₁₀O₅)ₙ + 6nO₂. (2) (C₆H₁₀O₅)ₙ + nH₂O —(H⁺/enzyme, t°)→ nC₆H₁₂O₆. (3) C₆H₁₂O₆ —(lên men lactic)→ 2CH₃CH(OH)COOH. (4) C₆H₁₂O₆ —(lên men rượu)→ 2C₂H₅OH + 2CO₂.<br>3.4. a) Trong 1 tấn dầu thải: (C₁₇H₃₅COO)₃C₃H₅ (M = 890) có 310 mol; (C₁₇H₃₃COO)₃C₃H₅ (M = 884) có 650 mol; C₁₇H₃₅COOH (M = 284) có 150 mol; C₁₇H₃₃COOH (M = 282) có 300 mol. CH₃OH phản ứng với acid béo: (150 + 300) × 95% = 427,5 mol; với triglyceride: (310 + 650) × 90% × 3 = 2 592 mol; tổng 3 019,5 mol, khối lượng 3 019,5 × 32 ≈ 96,6 kg. Glycerol tạo thành: (310 + 650) × 90% = 864 mol, khối lượng 864 × 92 ≈ 79,5 kg. b) Biodiesel gồm methyl stearate: 310 × 3 × 90% + 150 × 95% = 979,5 mol và methyl oleate: 650 × 3 × 90% + 300 × 95% = 2 040 mol; khối lượng khoảng 895,7 kg. Mỗi mol hai ester đều chứa 19 C nên CO₂ tạo thành là (979,5 + 2 040) × 19 × 44 ≈ 2 524 kg. Một lít biodiesel nặng 0,880 kg, khi cháy tạo khoảng 2 480 g CO₂; EF = 2 480/35,2 ≈ 70,5 g/MJ.</div></section>
+<section class="cau" id="c22" data-n="22" data-loai="tl" data-da=""><header><span class="so">Câu 4</span></header><div class="de"><b>Câu 4. (1,0 điểm)</b><br>Trong một nhà máy hóa chất, oleum được sản xuất từ quặng pyrite theo quy trình tiếp xúc kép - hấp thụ qua 3 giai đoạn chính:<br>Giai đoạn 1: Quặng pyrite chứa 72,0% FeS₂ về khối lượng (còn lại là tạp chất trơ không chứa sulfur) được nghiền mịn và đốt cháy hoàn toàn trong lò tầng sôi với luồng không khí khô dư (chứa 21% O₂ và 79% N₂ về thể tích). Tỉ lệ nạp nguyên liệu được khống chế ở mức 135 mol không khí trên 1 kg quặng. Xỉ lò thu được chỉ gồm Fe₂O₃ và tạp chất trơ.<br>Giai đoạn 2: Hỗn hợp khí thu được ở giai đoạn 1 (sau khi lọc bụi tĩnh điện, rửa sạch và sấy khô) được đưa vào tháp tiếp xúc đa tầng có lớp xúc tác V₂O₅. Hiệu suất oxi hóa SO₂ thành SO₃ của toàn hệ thống đạt 96%.<br>Giai đoạn 3: Khí SO₃ tạo thành và dung dịch H₂SO₄ 98% (với tỉ lệ khối lượng 124/45) được dẫn qua tháp hấp thụ oleum tưới ngược chiều. Toàn bộ SO₃ bị hấp thụ tạo ra một loại oleum thương phẩm có dạng H₂SO₄.nSO₃. Khí không bị hấp thụ thoát ra ở đỉnh tháp có chứa N₂, O₂ và SO₂. Coi các khí này không bị hấp thụ vào dung dịch.<br>a) Tính phần trăm thể tích các khí thoát ra khỏi tháp ở giai đoạn 3.<br>b) Xác định công thức của oleum.<br>c) SO₂ trong khí thải của nhà máy được xả trực tiếp ra môi trường thì có thể gây mưa acid. Giải thích bằng phương trình hóa học.</div><textarea class="tl" rows="4" placeholder="Bài làm (tự luận, thầy cô chấm)"></textarea><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="\textbf{Câu 4. (1,0 điểm)}
+
+Trong một nhà máy hóa chất, oleum được sản xuất từ quặng pyrite theo quy trình tiếp xúc kép - hấp thụ qua 3 giai đoạn chính:
+
+Giai đoạn 1: Quặng pyrite chứa 72,0\% FeS₂ về khối lượng (còn lại là tạp chất trơ không chứa sulfur) được nghiền mịn và đốt cháy hoàn toàn trong lò tầng sôi với luồng không khí khô dư (chứa 21\% O₂ và 79\% N₂ về thể tích). Tỉ lệ nạp nguyên liệu được khống chế ở mức 135 mol không khí trên 1 kg quặng. Xỉ lò thu được chỉ gồm Fe₂O₃ và tạp chất trơ.
+
+Giai đoạn 2: Hỗn hợp khí thu được ở giai đoạn 1 (sau khi lọc bụi tĩnh điện, rửa sạch và sấy khô) được đưa vào tháp tiếp xúc đa tầng có lớp xúc tác V₂O₅. Hiệu suất oxi hóa SO₂ thành SO₃ của toàn hệ thống đạt 96\%.
+
+Giai đoạn 3: Khí SO₃ tạo thành và dung dịch H₂SO₄ 98\% (với tỉ lệ khối lượng 124/45) được dẫn qua tháp hấp thụ oleum tưới ngược chiều. Toàn bộ SO₃ bị hấp thụ tạo ra một loại oleum thương phẩm có dạng H₂SO₄.nSO₃. Khí không bị hấp thụ thoát ra ở đỉnh tháp có chứa N₂, O₂ và SO₂. Coi các khí này không bị hấp thụ vào dung dịch.
+
+a) Tính phần trăm thể tích các khí thoát ra khỏi tháp ở giai đoạn 3.
+
+b) Xác định công thức của oleum.
+
+c) SO₂ trong khí thải của nhà máy được xả trực tiếp ra môi trường thì có thể gây mưa acid. Giải thích bằng phương trình hóa học.
+\loigiai{Lấy 1 kg quặng: FeS₂ có 720 g, tức 6 mol. Phản ứng 4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂ tiêu thụ 16,5 mol O₂, tạo 12 mol SO₂. Không khí 135 mol chứa 28,35 mol O₂ và 106,65 mol N₂; O₂ còn 11,85 mol. Giai đoạn 2: 2SO₂ + O₂ ⇌ 2SO₃, 96\% SO₂ chuyển hóa tạo 11,52 mol SO₃, còn 0,48 mol SO₂, tiêu thụ 5,76 mol O₂, O₂ còn 6,09 mol. a) Khí thoát ra gồm 106,65 mol N₂, 6,09 mol O₂, 0,48 mol SO₂, tổng 113,22 mol; phần trăm thể tích tương ứng khoảng 94,20\% N₂, 5,38\% O₂, 0,42\% SO₂. b) Khối lượng SO₃ là 11,52 × 80 = 921,6 g; theo tỉ lệ khối lượng SO₃/dung dịch H₂SO₄ 98\% = 124/45, khối lượng dung dịch acid là 334,45 g, chứa 3,3445 mol H₂SO₄ và 0,3716 mol H₂O. Nước phản ứng với 0,3716 mol SO₃ tạo thêm H₂SO₄, còn 11,1484 mol SO₃ tự do và tổng 3,7161 mol H₂SO₄, tỉ lệ n = 11,1484/3,7161 = 3. Oleum là H₂SO₄.3SO₃. c) 2SO₂ + O₂ —(xt)→ 2SO₃; SO₃ + H₂O → H₂SO₄. Ngoài ra SO₂ + H₂O ⇌ H₂SO₃, H₂SO₃ bị oxi hóa thành H₂SO₄; các acid này theo nước mưa gây mưa acid.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Lấy 1 kg quặng: FeS₂ có 720 g, tức 6 mol. Phản ứng 4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂ tiêu thụ 16,5 mol O₂, tạo 12 mol SO₂. Không khí 135 mol chứa 28,35 mol O₂ và 106,65 mol N₂; O₂ còn 11,85 mol. Giai đoạn 2: 2SO₂ + O₂ ⇌ 2SO₃, 96% SO₂ chuyển hóa tạo 11,52 mol SO₃, còn 0,48 mol SO₂, tiêu thụ 5,76 mol O₂, O₂ còn 6,09 mol. a) Khí thoát ra gồm 106,65 mol N₂, 6,09 mol O₂, 0,48 mol SO₂, tổng 113,22 mol; phần trăm thể tích tương ứng khoảng 94,20% N₂, 5,38% O₂, 0,42% SO₂. b) Khối lượng SO₃ là 11,52 × 80 = 921,6 g; theo tỉ lệ khối lượng SO₃/dung dịch H₂SO₄ 98% = 124/45, khối lượng dung dịch acid là 334,45 g, chứa 3,3445 mol H₂SO₄ và 0,3716 mol H₂O. Nước phản ứng với 0,3716 mol SO₃ tạo thêm H₂SO₄, còn 11,1484 mol SO₃ tự do và tổng 3,7161 mol H₂SO₄, tỉ lệ n = 11,1484/3,7161 = 3. Oleum là H₂SO₄.3SO₃. c) 2SO₂ + O₂ —(xt)→ 2SO₃; SO₃ + H₂O → H₂SO₄. Ngoài ra SO₂ + H₂O ⇌ H₂SO₃, H₂SO₃ bị oxi hóa thành H₂SO₄; các acid này theo nước mưa gây mưa acid.</div></section>
+<section class="cau" id="c23" data-n="23" data-loai="tl" data-da=""><header><span class="so">Câu 5</span></header><div class="de"><b>Câu 5. (1,5 điểm)</b><br>5.1. Trong phòng thí nghiệm, benzoic acid được điều chế từ toluene theo sơ đồ:<br>C₆H₅CH₃ —(+KMnO₄ (aq), t°)→ C₆H₅COOK —(+HCl (aq), t°)→ C₆H₅COOH<br>(1)                              (2)<br>a) Viết phương trình hóa học của các phản ứng xảy ra trong sơ đồ trên.<br>b) Ethyl benzoate là một chất được sử dụng làm hương liệu. Ethyl benzoate được điều chế bằng cách đun nóng hỗn hợp benzoic acid và ethyl alcohol với sự có mặt của dung dịch H₂SO₄ đặc. Viết phương trình hóa học của phản ứng xảy ra và cho biết vai trò của H₂SO₄.<br>5.2. Trong phòng thí nghiệm, benzoic acid có thể được thu hồi từ dung dịch nước bằng phương pháp chiết lỏng - lỏng với chloroform (CHCl₃). Ở 25 °C, độ tan của benzoic acid trong nước là 3,40 g/L (quá trình hòa tan không làm thay đổi thể tích dung dịch). Khi benzoic acid được phân bố giữa pha chloroform và pha nước, hệ đạt cân bằng và có hệ số phân bố: K = $C_h$/$C_n$ = 65,3<br>Trong đó: $C_h$ là nồng độ mol của benzoic acid trong pha chloroform<br>$C_n$ là nồng độ mol của benzoic acid trong pha nước.<br>Để thu hồi benzoic acid từ 500,0 mL dung dịch bão hòa trong nước ở 25 °C bằng 50,0 mL chloroform.<br>Người ta tiến hành chiết 2 lần, mỗi lần dùng 25,0 mL chloroform. Sau lần chiết thứ nhất, tách hoàn toàn lớp chloroform ra khỏi pha nước rồi tiếp tục chiết phần dung dịch nước (tách ra sau lần 1) với 25,0 mL chloroform mới. Tính tổng khối lượng benzoic acid được thu hồi vào pha hữu cơ.</div><textarea class="tl" rows="4" placeholder="Bài làm (tự luận, thầy cô chấm)"></textarea><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="\textbf{Câu 5. (1,5 điểm)}
+
+5.1. Trong phòng thí nghiệm, benzoic acid được điều chế từ toluene theo sơ đồ:
+
+C₆H₅CH₃ —(+KMnO₄ (aq), t°)→ C₆H₅COOK —(+HCl (aq), t°)→ C₆H₅COOH
+
+(1)                              (2)
+
+a) Viết phương trình hóa học của các phản ứng xảy ra trong sơ đồ trên.
+
+b) Ethyl benzoate là một chất được sử dụng làm hương liệu. Ethyl benzoate được điều chế bằng cách đun nóng hỗn hợp benzoic acid và ethyl alcohol với sự có mặt của dung dịch H₂SO₄ đặc. Viết phương trình hóa học của phản ứng xảy ra và cho biết vai trò của H₂SO₄.
+
+5.2. Trong phòng thí nghiệm, benzoic acid có thể được thu hồi từ dung dịch nước bằng phương pháp chiết lỏng - lỏng với chloroform (CHCl₃). Ở 25 °C, độ tan của benzoic acid trong nước là 3,40 g/L (quá trình hòa tan không làm thay đổi thể tích dung dịch). Khi benzoic acid được phân bố giữa pha chloroform và pha nước, hệ đạt cân bằng và có hệ số phân bố: K = $C_h$/$C_n$ = 65,3
+
+Trong đó: $C_h$ là nồng độ mol của benzoic acid trong pha chloroform
+
+$C_n$ là nồng độ mol của benzoic acid trong pha nước.
+
+Để thu hồi benzoic acid từ 500,0 mL dung dịch bão hòa trong nước ở 25 °C bằng 50,0 mL chloroform.
+
+Người ta tiến hành chiết 2 lần, mỗi lần dùng 25,0 mL chloroform. Sau lần chiết thứ nhất, tách hoàn toàn lớp chloroform ra khỏi pha nước rồi tiếp tục chiết phần dung dịch nước (tách ra sau lần 1) với 25,0 mL chloroform mới. Tính tổng khối lượng benzoic acid được thu hồi vào pha hữu cơ.
+\loigiai{5.1. a) (1) C₆H₅CH₃ + 2KMnO₄ —(t°)→ C₆H₅COOK + 2MnO₂↓ + KOH + H₂O. (2) C₆H₅COOK + HCl → C₆H₅COOH↓ + KCl. b) C₆H₅COOH + C₂H₅OH ⇌ C₆H₅COOC₂H₅ + H₂O. H₂SO₄ đặc là chất xúc tác và hút nước, làm cân bằng ester hóa chuyển dịch theo chiều tạo ethyl benzoate. 5.2. Khối lượng benzoic acid ban đầu là 0,500 × 3,40 = 1,70 g. Sau mỗi lần chiết với 25,0 mL chloroform, tỉ lệ còn lại trong pha nước là 500,0/(500,0 + 65,3 × 25,0) ≈ 0,2345. Sau hai lần chiết, tỉ lệ còn lại là 0,2345² ≈ 0,0550, nên khối lượng thu hồi vào pha hữu cơ là 1,70 × (1 - 0,0550) ≈ 1,61 g.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> 5.1. a) (1) C₆H₅CH₃ + 2KMnO₄ —(t°)→ C₆H₅COOK + 2MnO₂↓ + KOH + H₂O. (2) C₆H₅COOK + HCl → C₆H₅COOH↓ + KCl. b) C₆H₅COOH + C₂H₅OH ⇌ C₆H₅COOC₂H₅ + H₂O. H₂SO₄ đặc là chất xúc tác và hút nước, làm cân bằng ester hóa chuyển dịch theo chiều tạo ethyl benzoate. 5.2. Khối lượng benzoic acid ban đầu là 0,500 × 3,40 = 1,70 g. Sau mỗi lần chiết với 25,0 mL chloroform, tỉ lệ còn lại trong pha nước là 500,0/(500,0 + 65,3 × 25,0) ≈ 0,2345. Sau hai lần chiết, tỉ lệ còn lại là 0,2345² ≈ 0,0550, nên khối lượng thu hồi vào pha hữu cơ là 1,70 × (1 - 0,0550) ≈ 1,61 g.</div></section>
+</main>
+<footer>Tác giả: Master Phạm Thượng</footer>
+<script id="du-lieu" type="application/json">{"ban": "bai-giang", "ma": "de-04", "ten": "ĐỀ 04 — HSG HÓA 12 NGHỆ AN", "phut": 180, "gas": "", "tong": 8.0, "coTuLuan": true}</script>
+<script>
+(function(){
+'use strict';
+var D=JSON.parse(document.getElementById('du-lieu').textContent),than=document.getElementById('than'),cc=document.getElementById('cong-cu');
+var CAU=[].slice.call(document.querySelectorAll('.cau'));
+var KHOA='de-toan:'+location.pathname+':'+D.ma+':'+D.ban;
+function doc(){try{return JSON.parse(localStorage.getItem(KHOA)||'null')}catch(e){return null}}
+function ghi(o){try{localStorage.setItem(KHOA,JSON.stringify(o))}catch(e){}}
+function tao(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function nut(x,f,cha,c){var b=tao('button',c,x);b.type='button';b.addEventListener('click',f);(cha||cc).append(b);return b}
+function so(v){return String(v).replace(/\s/g,'').replace('−','-').replace(',','.')}
+function bang(a,b){a=so(a);b=so(b);if(a==='')return false;return a===b||(!isNaN(a)&&!isNaN(b)&&Math.abs(a-b)<1e-9)}
+/* đọc / đặt câu trả lời của một câu */
+function lay(c){var l=c.dataset.loai,x;
+  if(l==='mc'){x=c.querySelector('.p.chon');return x?x.dataset.k:''}
+  if(l==='tf')return [].map.call(c.querySelectorAll('.y'),function(y){var b=y.querySelector('.chon');return b?b.dataset.k:'-'}).join('');
+  x=c.querySelector('input,textarea');return x?x.value.trim():''}
+function dat(c,v){var l=c.dataset.loai;if(!v)return;
+  if(l==='mc'){var p=c.querySelector('.p[data-k="'+v+'"]');if(p)p.classList.add('chon')}
+  else if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){var b=y.querySelector('[data-k="'+v[i]+'"]');if(b)b.classList.add('chon')});
+  else c.querySelector('input,textarea').value=v}
+function daLam(c){var v=lay(c);return c.dataset.loai==='tf'?/[DS]/.test(v):v!==''}
+function diemCau(l,v,k){
+  if(l==='mc')return v===k?.25:0;
+  if(l==='sa')return bang(v,k)?.5:0;
+  if(l==='tf'){var n=0;for(var i=0;i<4;i++)n+=v[i]===k[i];return [0,.1,.25,.5,1][n]}
+  return 0}
+function chuDA(l,k){return l==='tf'?k.split('').map(function(x,i){return 'abcd'[i]+') '+(x==='D'?'Đúng':'Sai')}).join(' · '):k}
+/* tô đúng/sai; lo = lộ cả đáp án đúng */
+function to(c,lo){var l=c.dataset.loai,k=c.dataset.da,v=lay(c);
+  if(l==='mc')c.querySelectorAll('.p').forEach(function(p){p.classList.toggle('dung',p.dataset.k===k&&(lo||v===k));p.classList.toggle('sai',p.dataset.k===v&&v!==k)});
+  if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){y.querySelectorAll('button').forEach(function(b){var ch=b.classList.contains('chon');b.classList.toggle('dung',b.dataset.k===k[i]&&(lo||ch));b.classList.toggle('sai',ch&&b.dataset.k!==k[i])})});
+  if(l==='sa'){var i=c.querySelector('input');i.classList.toggle('dung',bang(v,k));i.classList.toggle('sai',v!==''&&!bang(v,k))}}
+function boTo(c){c.querySelectorAll('.dung,.sai').forEach(function(x){x.classList.remove('dung','sai')});var b=c.querySelector('.bao');if(b)b.textContent=''}
+function dungHet(c){var l=c.dataset.loai;return l==='tf'?lay(c)===c.dataset.da:l==='sa'?bang(lay(c),c.dataset.da):lay(c)===c.dataset.da}
+var khoa=false,saiKhiDoi=function(){};
+than.addEventListener('click',function(ev){
+  var b=ev.target.closest('button');if(!b)return;var c=b.closest('.cau');if(!c)return;
+  if(b.classList.contains('p')){
+    if(khoa||c.dataset.xong)return;
+    c.querySelectorAll('.p').forEach(function(x){x.classList.toggle('chon',x===b)});
+    if(D.ban!=='lam-bai')kiem(c);saiKhiDoi(c);
+  }else if(b.parentNode.classList.contains('nut2')){
+    if(khoa||c.dataset.xong)return;
+    boTo(c);b.parentNode.querySelectorAll('button').forEach(function(x){x.classList.toggle('chon',x===b)});saiKhiDoi(c);
+  }else if(b.classList.contains('kt'))kiem(c);
+  else if(b.classList.contains('hd')){to(c,true);c.querySelector('.bao').textContent='Đáp án: '+chuDA(c.dataset.loai,c.dataset.da)}
+  else if(b.classList.contains('lgb'))moLG(c,c.querySelector('.lg').hidden);
+  else if(b.classList.contains('tex')){var t='\\begin{ex}'+b.dataset.tex+'\n\\end{ex}';
+    var ok=function(){b.textContent='Đã chép ✓';setTimeout(function(){b.textContent='Chép mã LaTeX'},1500)};
+    var tay=function(){var a=tao('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove();ok()};
+    if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,tay);else tay()}
+});
+than.addEventListener('input',function(ev){var c=ev.target.closest('.cau');if(c){boTo(c);saiKhiDoi(c)}});
+than.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.tagName==='INPUT'){var c=ev.target.closest('.cau');if(c&&c.dataset.da!==undefined&&D.ban!=='lam-bai')kiem(c)}});
+function moLG(c,mo){var g=c.querySelector('.lg'),b=c.querySelector('.lgb');if(!g)return;g.hidden=!mo;b.textContent=mo?'Ẩn lời giải':'Xem lời giải';b.setAttribute('aria-expanded',mo)}
+function kiem(c){var bao=c.querySelector('.bao');
+  if(!daLam(c)||(c.dataset.loai==='tf'&&/-/.test(lay(c)))){bao.textContent='Em trả lời đủ rồi bấm Kiểm tra nhé.';return}
+  var ok=dungHet(c);to(c,D.ban==='luyen-tap');
+  bao.textContent=ok?'✓ Chính xác!':D.ban==='luyen-tap'?'✗ Chưa đúng. Đáp án: '+chuDA(c.dataset.loai,c.dataset.da):'✗ Chưa đúng, em thử lại.';
+  if(D.ban==='luyen-tap'){c.dataset.xong=ok?'dung':'sai';moLG(c,true)}
+  saiKhiDoi(c)}
+/* ===== Bài giảng ===== */
+function baiGiang(){
+  var het=nut('Hiện tất cả lời giải',function(){var mo=het.getAttribute('aria-pressed')!=='true';het.setAttribute('aria-pressed',mo);het.textContent=mo?'Ẩn tất cả lời giải':'Hiện tất cả lời giải';CAU.forEach(function(c){moLG(c,mo)})});
+  than.prepend(bangSo(function(c){c.scrollIntoView({behavior:'smooth'})}));
+}
+function bangSo(f){var d=tao('nav','bangso'),truoc='';d.setAttribute('aria-label','Danh sách câu');var p=0;
+  CAU.forEach(function(c){if(c.dataset.loai!==truoc){truoc=c.dataset.loai;p++;d.append(tao('i','',['','I','II','III','IV','V','VI'][p]))}
+    var b=nut(c.querySelector('.so').textContent.replace('Câu ',''),function(){f(c)},d);b.dataset.c=c.dataset.n;b.setAttribute('aria-label','Phần '+p+' câu '+b.textContent)});
+  return d}
+function nutSo(c){return than.querySelector('.bangso [data-c="'+c.dataset.n+'"]')}
+/* ===== Luyện tập ===== */
+function luyenTap(){
+  var st=doc()||{i:0,v:{},x:{}},bs=bangSo(function(c){den(CAU.indexOf(c))}),dem=tao('span');
+  than.prepend(bs);cc.append(dem);
+  nut('Làm lại',function(){try{localStorage.removeItem(KHOA)}catch(e){}location.reload()});
+  document.querySelectorAll('.phan').forEach(function(h){h.hidden=true});
+  var d=tao('div','dieu');nut('← Câu trước',function(){den(i-1)},d,'nutto');nut('Câu sau →',function(){den(i+1)},d,'nutto');than.append(d);
+  CAU.forEach(function(c){dat(c,st.v[c.dataset.n]);if(st.x[c.dataset.n]){c.dataset.xong=st.x[c.dataset.n];to(c,true);moLG(c,true);var n=c.querySelector('input');if(n)n.readOnly=true}});
+  var i=Math.min(st.i||0,CAU.length-1);
+  function cap(){var x=0,y=0;CAU.forEach(function(c){var b=nutSo(c),k=c.dataset.xong;b.classList.toggle('dung',k==='dung');b.classList.toggle('sai',k==='sai');b.classList.toggle('nay',CAU[i]===c);if(k){y++;x+=k==='dung'}});dem.textContent='Đúng '+x+'/'+y+' · đã làm '+y+'/'+CAU.length}
+  function luu(){st={i:i,v:{},x:{}};CAU.forEach(function(c){st.v[c.dataset.n]=lay(c);if(c.dataset.xong)st.x[c.dataset.n]=c.dataset.xong});ghi(st)}
+  function den(k){if(k<0||k>=CAU.length)return;i=k;CAU.forEach(function(c,j){c.hidden=j!==i});d.children[0].disabled=i===0;d.children[1].disabled=i===CAU.length-1;cap();luu()}
+  saiKhiDoi=function(c){if(c.dataset.xong){var n=c.querySelector('input');if(n)n.readOnly=true}cap();luu()};
+  den(i)}
+/* ===== Làm bài ===== */
+function lamBai(){
+  var st=doc()||{},dh=tao('span','dongho'),gio;cc.append(dh);
+  var bs=bangSo(function(c){c.scrollIntoView({behavior:'smooth'})}),kq=tao('div','the'),dau=tao('form','the'),nop;
+  kq.hidden=true;
+  dau.innerHTML='<h2>Thông tin thí sinh</h2><label>Họ và tên<input name="ten" required maxlength="80" autocomplete="name"></label><label>Lớp<input name="lop" required maxlength="20"></label><p></p><button class="nutto">Bắt đầu làm bài</button>';
+  dau.querySelector('p').textContent='Thời gian '+D.phut+' phút, tính từ lúc bấm Bắt đầu. Hết giờ bài tự nộp. Tải lại trang không mất bài.'+(D.gas?' Họ tên, lớp và bài làm được gửi về bảng điểm của giáo viên.':'');
+  than.prepend(dau,kq,bs);
+  nop=nut('Nộp bài',function(){var t=CAU.filter(function(c){return !daLam(c)}).length;
+    if(!nop.dataset.hoi){nop.dataset.hoi=1;nop.textContent=(t?'Còn '+t+' câu trống. ':'')+'Bấm lần nữa để nộp';setTimeout(function(){delete nop.dataset.hoi;nop.textContent='Nộp bài'},5000);return}
+    ketThuc()},than,'nutto');
+  function hien(m){[].forEach.call(than.children,function(x){if(x!==dau&&x!==kq)x.hidden=!m});dau.hidden=m}
+  function tick(){var c=Math.ceil((st.het-Date.now())/1000);if(c<=0){dh.textContent='HẾT GIỜ';ketThuc();return}
+    dh.textContent=('0'+Math.floor(c/60)).slice(-2)+':'+('0'+c%60).slice(-2)}
+  function chay(){hien(true);CAU.forEach(function(c){dat(c,(st.v||{})[c.dataset.n])});CAU.forEach(dau1);gio=setInterval(tick,500);tick()}
+  function dau1(c){nutSo(c).classList.toggle('day',daLam(c))}
+  function gom(){var v={};CAU.forEach(function(c){v[c.dataset.n]=lay(c)});return v}
+  saiKhiDoi=function(c){dau1(c);st.v=gom();ghi(st)};
+  dau.addEventListener('submit',function(ev){ev.preventDefault();st={ten:dau.ten.value.trim(),lop:dau.lop.value.trim(),het:Date.now()+D.phut*6e4,bat:Date.now(),luot:Date.now().toString(36)+Math.random().toString(36).slice(2,9),v:{}};if(!st.ten||!st.lop)return;ghi(st);chay()});
+  function khoaBai(){khoa=true;clearInterval(gio);dh.textContent='ĐÃ NỘP';nop.hidden=true;CAU.forEach(function(c){c.querySelectorAll('input,textarea').forEach(function(x){x.readOnly=true})})}
+  function ketThuc(){if(st.nop)return;st.v=gom();st.nop=Date.now();ghi(st);khoaBai();cham()}
+  function ra(o){st.kq=o;ghi(st);kq.hidden=false;kq.textContent='';
+    kq.append(tao('h2','','Kết quả của '+st.ten+' ('+st.lop+')'));
+    var f=function(x){return (Math.round(x*100)/100).toLocaleString('vi-VN')};
+    kq.append(tao('p','diem',f(o.diem)+' / '+f(o.tong)+' điểm'));
+    if(o.tong>0&&o.tong!==10)kq.append(tao('p','','Quy về thang 10: '+f(o.diem/o.tong*10)));
+    if(D.coTuLuan)kq.append(tao('p','','Chưa gồm phần tự luận, thầy cô chấm riêng.'));
+    CAU.forEach(function(c){var r=(o.cau||{})[c.dataset.n],b=nutSo(c);if(r===undefined)return;b.classList.remove('day');b.classList.add(r==='dung'?'dung':'sai');
+      if(c.dataset.da!==undefined)to(c,true);else if(c.dataset.loai==='mc'){var p=c.querySelector('.p.chon');if(p)p.classList.add(r==='dung'?'dung':'sai')}});
+    kq.scrollIntoView()}
+  function cho(x,lai){kq.hidden=false;kq.textContent='';kq.append(tao('p','',x));if(lai)nut('Gửi lại',cham,kq,'nutto')}
+  var dang=false;
+  function cham(){
+    if(!D.gas){var o={diem:0,tong:0,cau:{}},m={mc:.25,tf:1,sa:.5,tl:0};CAU.forEach(function(c){var l=c.dataset.loai,s=diemCau(l,st.v[c.dataset.n]||'',c.dataset.da);o.diem+=s;o.tong+=m[l];if(l!=='tl')o.cau[c.dataset.n]=s===m[l]?'dung':'sai'});ra(o);return}
+    if(dang)return;dang=true;cho('Đang gửi bài…');
+    /* text/plain để trình duyệt không hỏi trước (preflight), Apps Script không trả lời loại yêu cầu đó */
+    fetch(D.gas,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({ma:D.ma,ten:st.ten,lop:st.lop,luot:st.luot,giay:Math.round((st.nop-st.bat)/1000),v:st.v})})
+    .then(function(r){return r.json()}).then(function(o){dang=false;if(o.loi)cho('Máy chủ báo: '+o.loi+'. Em báo thầy cô, bài vẫn được giữ trên máy này.',true);else ra(o)})
+    .catch(function(){dang=false;cho('Chưa gửi được, có thể do mạng. Em giữ nguyên trang này, bài sẽ tự gửi lại khi có mạng.',true)})}
+  window.addEventListener('online',function(){if(st.nop&&!st.kq)cham()});
+  if(st.nop){chay();khoaBai();if(st.kq)ra(st.kq);else cham()}else if(st.het)chay();else hien(false)}
+/* ===== Trình chiếu ===== */
+function trinhChieu(){
+  var i=0,co=1.5,dem=tao('span'),net={},cv=tao('canvas'),but=false,g;cv.id='ve';than.append(cv);
+  var t=nut('◀',function(){den(i-1)});t.setAttribute('aria-label','Câu trước');cc.append(dem);
+  var s=nut('▶',function(){den(i+1)});s.setAttribute('aria-label','Câu sau');
+  nut('A−',function(){cỡ(-.15)});nut('A+',function(){cỡ(.15)});
+  var b=nut('Bút',function(){but=!but;b.setAttribute('aria-pressed',but);cv.classList.toggle('bat',but)});b.setAttribute('aria-pressed',false);
+  nut('Xóa nét',function(){net[i]=[];ve()});
+  var dhb=nut('Bấm giờ',function(){if(g){clearInterval(g);g=null;dhb.textContent='Bấm giờ';return}var h=Date.now()+12e4;g=setInterval(function f(){var c=Math.max(0,Math.ceil((h-Date.now())/1000));dhb.textContent=Math.floor(c/60)+':'+('0'+c%60).slice(-2);if(!c){clearInterval(g);g=null;dhb.textContent='Hết giờ'}},250)});
+  nut('Toàn màn hình',function(){if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen()});
+  function cỡ(d){co=Math.min(3,Math.max(.8,co+d));document.body.style.setProperty('--co',co);setTimeout(ve,60)}
+  function den(k){if(k<0||k>=CAU.length)return;CAU[i].classList.remove('nay');i=k;CAU[i].classList.add('nay');than.scrollTop=0;dem.textContent=(i+1)+'/'+CAU.length;ve()}
+  function ve(){var w=than.clientWidth,h=Math.max(than.clientHeight,CAU[i].offsetHeight+20),r=window.devicePixelRatio||1;cv.style.width=w+'px';cv.style.height=h+'px';cv.width=w*r;cv.height=h*r;var x=cv.getContext('2d');x.scale(r,r);x.strokeStyle='#C62828';x.lineWidth=3;x.lineCap=x.lineJoin='round';(net[i]||[]).forEach(function(n){x.beginPath();n.forEach(function(p,j){j?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])});x.stroke()})}
+  var dangVe=null;
+  cv.addEventListener('pointerdown',function(e){if(!but)return;cv.setPointerCapture(e.pointerId);dangVe=[[e.offsetX,e.offsetY]];(net[i]=net[i]||[]).push(dangVe)});
+  cv.addEventListener('pointermove',function(e){if(dangVe){dangVe.push([e.offsetX,e.offsetY]);ve()}});
+  ['pointerup','pointercancel'].forEach(function(n){cv.addEventListener(n,function(){dangVe=null})});
+  document.addEventListener('keydown',function(e){if(/INPUT|TEXTAREA/.test(e.target.tagName))return;if(e.key==='ArrowRight'||e.key==='PageDown')den(i+1);if(e.key==='ArrowLeft'||e.key==='PageUp')den(i-1)});
+  window.addEventListener('resize',ve);than.addEventListener('click',function(){setTimeout(ve,30)});den(0)}
+({'bai-giang':baiGiang,'luyen-tap':luyenTap,'lam-bai':lamBai,'trinh-chieu':trinhChieu})[D.ban]();
+})();
+
+</script>
+<script src="../anh/be999c42e20d.js"></script><script src="../anh/13629e6351e8.js"></script><script src="../anh/4e930ec286f3.js"></script><script src="../anh/eae34e73a1e3.js"></script><script src="../anh/0aea73de0c7b.js"></script><script>document.querySelectorAll('img[data-anh]').forEach(function(i){i.src=window.__anh[i.dataset.anh]||''})</script></body>
+</html>

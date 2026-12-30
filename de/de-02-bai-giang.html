@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ĐỀ 02 — HSG HÓA 12 KHÁNH HÒA - Bài giảng</title>
+<style>:root{--m:#7C2D12}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{--n:#1C7378;margin:0;background:color-mix(in srgb,var(--m) 13%,#fff);color:#1E1A1B;font:17px/1.65 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+body.luyen-tap{--n:#2C5D96}body.lam-bai{--n:#BA3A2C}body.trinh-chieu{--n:#8D3567}
+.khung{max-width:900px;margin:0 auto;padding:0 14px}
+.dau{position:sticky;top:0;z-index:20;background:var(--n);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.dau .khung{display:flex;align-items:center;gap:10px;min-height:54px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.dau h1{font-size:1.02rem;margin:0;flex:1 1 12em;line-height:1.3}
+.ve{color:#fff;text-decoration:none;font-size:1.4rem;padding:2px 8px}
+#cong-cu{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #E0A100;outline-offset:1px}
+#cong-cu button{background:rgba(255,255,255,.17);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:8px;padding:4px 11px;font-size:.88rem;min-height:34px}
+#cong-cu button[aria-pressed=true]{background:#fff;color:var(--n)}
+.dongho{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.15rem}
+.phan{font-size:1.05rem;margin:26px 0 8px;color:var(--n)}
+.cau{background:#fff;border:1px solid color-mix(in srgb,var(--m) 40%,#ddd);border-radius:14px;padding:12px 16px 14px;margin:12px 0;scroll-margin-top:80px}
+.cau header{display:flex;gap:10px;align-items:center;margin-bottom:4px}
+.so{font-weight:700;color:var(--n)}
+.muc{font-size:.76rem;border-radius:20px;padding:1px 10px;background:#eef;color:#334}
+.mN{background:#E3F4E6;color:#1D5A2A}.mH{background:#E3EEFB;color:#1E4B7E}.mV{background:#FDF0D8;color:#7A4B00}.mC{background:#FBE3E0;color:#8E261B}
+.hinh{display:block;text-align:center;margin:10px 0;overflow-x:auto}
+.hinh svg,.hinh img{max-width:100%;height:auto;display:inline-block;vertical-align:middle}
+.p .hinh{margin:0}
+.kem{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.kem>div:last-child{max-width:min(360px,44vw)}
+.giua{text-align:center}.cuon{display:block;overflow-x:auto;margin:10px 0}
+.bang{border-collapse:collapse;margin:0 auto}.bang td{border:1px solid #9aa;padding:4px 10px;text-align:center}
+.rieng{list-style:none}
+.pa{display:grid;gap:8px;margin-top:10px}.cot4{grid-template-columns:repeat(4,1fr)}.cot2{grid-template-columns:1fr 1fr}
+.p{display:flex;gap:10px;align-items:center;text-align:left;background:#fff;color:inherit;border:1.5px solid #c9d3d6;border-radius:10px;padding:8px 12px;min-height:46px;min-width:0}
+.p>span{min-width:0;overflow-x:auto;overflow-y:hidden;flex:1}
+.p>b{flex:none;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#eef2f3;font-size:.88rem}
+.p.chon,.nut2 .chon{border-color:var(--n);background:color-mix(in srgb,var(--n) 12%,#fff)}.p.chon>b{background:var(--n);color:#fff}
+.dung{border-color:#217A3A!important;background:#E4F5E8!important;color:#124a22!important}.sai{border-color:#B3261E!important;background:#FBE5E3!important;color:#7c1711!important}
+.y{display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid #e3e8ea;padding:8px 0}.y>span:first-child{min-width:0;overflow-x:auto;overflow-y:hidden}
+.nut2{display:flex;gap:6px;flex:none}.nut2 button{border:1.5px solid #c9d3d6;background:#fff;color:inherit;border-radius:8px;min-width:58px;min-height:40px}
+.ngan{margin-top:10px}.ngan input{width:9em;font-size:1.1rem;padding:6px 10px;border:1.5px solid #9fb0b4;border-radius:8px;text-align:center}
+.tl{width:100%;margin-top:10px;border:1.5px solid #9fb0b4;border-radius:8px;padding:8px}
+.cc{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.cc button,.nutto{border:1.5px solid var(--n);color:var(--n);background:#fff;border-radius:8px;padding:5px 13px;font-size:.92rem;min-height:38px}
+.cc .kt,.nutto{background:var(--n);color:#fff}
+.bao{margin:8px 0 0;font-weight:600}.bao:empty{display:none}
+.lg{margin-top:10px;padding:10px 14px;border-radius:10px;background:#F6F8F2;border:1px solid #d9e0cc;overflow-x:auto}
+.loi-hinh{color:#B3261E}
+mjx-container[display=true]{overflow-x:auto;overflow-y:hidden;max-width:100%}
+.bangso{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}.bangso button{min-width:40px;height:38px;border-radius:8px;border:1.5px solid #c9d3d6;background:#fff;color:inherit}.bangso .day{background:color-mix(in srgb,var(--n) 18%,#fff);border-color:var(--n)}.bangso .nay{outline:3px solid var(--n);outline-offset:1px}
+.bangso i{font-style:normal;align-self:center;font-weight:700;color:var(--n);margin:0 2px 0 6px}
+.dieu{display:flex;justify-content:space-between;gap:10px;margin:14px 0}
+.the{background:#fff;border-radius:14px;padding:18px;margin:18px 0;border:1px solid #d5dfe1}.the h2{margin-top:0}.the label{display:block;margin:10px 0;font-weight:600}.the input{display:block;width:100%;padding:9px 12px;border:1.5px solid #9fb0b4;border-radius:8px;font-weight:400;margin-top:4px}
+.diem{font-size:2rem;font-weight:800;color:var(--n);margin:.2em 0}
+footer{text-align:center;color:#566;font-size:.9rem;padding:20px 14px 34px}
+/* trình chiếu */
+body.trinh-chieu{--co:1.5;overflow:hidden;background:#fff}
+.trinh-chieu footer,.trinh-chieu .phan{display:none}
+.trinh-chieu #than{max-width:none;padding:0 3vw;height:calc(100dvh - 60px);overflow:auto;position:relative}
+.trinh-chieu .dau .khung{max-width:none}
+.trinh-chieu .cau{display:none;border:0;border-radius:0;font-size:calc(17px*var(--co));padding:12px 0 70px;max-width:1500px;margin:0 auto}
+.trinh-chieu .cau.nay{display:block}
+.trinh-chieu .cc button,.trinh-chieu .muc{font-size:1rem}
+.trinh-chieu .cc{position:relative;z-index:6}
+.trinh-chieu .p>b{width:1.7em;height:1.7em}
+#ve{position:absolute;left:0;top:0;z-index:5;pointer-events:none;touch-action:none}#ve.bat{pointer-events:auto;cursor:crosshair}
+@media(max-width:640px){body{font-size:16px}.cot4{grid-template-columns:1fr 1fr}.cot2{grid-template-columns:1fr}.kem{grid-template-columns:1fr}.kem>div:last-child{max-width:100%}.y{flex-wrap:wrap}.cau{padding:10px 12px}.trinh-chieu .cau{font-size:calc(12.5px*var(--co))}}
+@media print{.dau,.cc,footer,.bangso,.dieu{display:none}.cau{break-inside:avoid;border:0}}
+</style>
+<script>
+window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],
+macros:{heva:['\\left\\{\\begin{aligned}#1\\end{aligned}\\right.',1],hoac:['\\left[\\begin{aligned}#1\\end{aligned}\\right.',1],vv:['\\overrightarrow{#1}',1],vec:['\\overrightarrow{#1}',1],wideparen:['\\overset{\\frown}{#1}',1],parallelogram:'\\unicode{x25B1}'}},
+chtml:{mtextInheritFont:true},options:{ignoreHtmlClass:'khong-toan',enableMenu:true}};
+</script>
+<script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
+</head>
+<body class="bai-giang">
+<header class="dau"><div class="khung"><a class="ve" href="../index.html" aria-label="Về danh sách đề">←</a><h1>ĐỀ 02 — HSG HÓA 12 KHÁNH HÒA</h1><div id="cong-cu"></div></div></header>
+<main class="khung" id="than">
+<h2 class="phan">PHẦN I. Tự luận</h2>
+<section class="cau" id="c1" data-n="1" data-loai="tl" data-da=""><header><span class="so">Câu 1</span></header><div class="de"><b>SỞ GIÁO DỤC VÀ ĐÀO TẠO KHÁNH HÒA – ĐỀ THI CHÍNH THỨC (Đề thi có 04 trang). KỲ THI CHỌN HỌC SINH GIỎI CẤP TỈNH NĂM HỌC 2026-2027. Môn thi: HÓA HỌC (Vòng 1). Ngày thi: 22/9/2026. Thời gian làm bài: 180 phút (không kể thời gian phát đề).</b><br><b>Câu 1. (3,00 điểm)</b><br>1.1. Manganese ($\mathrm{Mn}$) là một kim loại chuyển tiếp có số hiệu nguyên tử là $25$.<br>a) Viết cấu hình electron đầy đủ của $\mathrm{Mn}$ và cho biết vị trí của $\mathrm{Mn}$ trong bảng tuần hoàn các nguyên tố hóa học.<br>b) Cho biết số electron hoá trị và các số oxi hóa có thể có của $\mathrm{Mn}$ trong các hợp chất.<br>c) Năng lượng ion hóa thứ 3 ($I_3$) của một số nguyên tố ở cùng chu kì với $\mathrm{Mn}$ như sau:<br><div class="giua">
+<span class="cuon"><table class="bang"><tr><td>Nguyên tố</td><td>${}_{21}\mathrm{Sc}$</td><td>${}_{22}\mathrm{Ti}$</td><td>${}_{23}\mathrm{V}$</td><td>${}_{24}\mathrm{Cr}$</td><td>${}_{25}\mathrm{Mn}$</td><td>${}_{26}\mathrm{Fe}$</td><td>${}_{27}\mathrm{Co}$</td><td>${}_{28}\mathrm{Ni}$</td><td>${}_{29}\mathrm{Cu}$</td></tr><tr><td>$I_3$ ($\mathrm{eV}$)</td><td>24,8</td><td>27,5</td><td>29,3</td><td>31,0</td><td>33,7</td><td>30,6</td><td>33,5</td><td>35,2</td><td>36,8</td></tr></table></span>
+</div><br>Nhận xét và giải thích sự biến đổi năng lượng ion hóa thứ 3 sau của các nguyên tố trên.<br>1.2. Hình bên biểu diễn độ âm điện của các nguyên tố $W$, $X$, $Y$, $Z$ thuộc chu kì 2 và 3 của bảng tuần hoàn các nguyên tố hóa học. $W$ và $X$ là các nguyên tố thuộc nhóm IVA, còn $Y$ và $Z$ là các nguyên tố thuộc nhóm VIIA.<br><div class="giua">
+<span class="hinh"><img alt="Hình trong đề" src="" data-anh="e37ca56eb510"></span>
+</div><br>a) Cho biết nguyên tố nào thuộc chu kì 2, nguyên tố nào thuộc chu kì 3 của bảng tuần hoàn? Giải thích.<br>b) So sánh bán kính nguyên tử của các nguyên tố $Y$, $Z$, $W$.<br>c) Viết công thức hydroxide ứng với hoá trị cao nhất của $W$ và $Y$. So sánh tính acid (hoặc base) của các hydroxide đó.<br>1.3. Cho $X$, $Y$, $Z$ là các hợp chất ion thuộc các chất sau: $\mathrm{MgO}$, $\mathrm{MgF_2}$ và $\mathrm{NaF}$. Nhiệt độ nóng chảy của các hợp chất $X$, $Y$, $Z$ lần lượt là $993^\circ\mathrm{C}$, $1250^\circ\mathrm{C}$, $2852^\circ\mathrm{C}$. Xác định $X$, $Y$, $Z$.<br>Cho biết: $Z_{\mathrm{O}} = 8$; $Z_{\mathrm{F}} = 9$; $Z_{\mathrm{Na}} = 11$; $Z_{\mathrm{Mg}} = 12$.</div><textarea class="tl" rows="4" placeholder="Bài làm (tự luận, thầy cô chấm)"></textarea><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="\textbf{SỞ GIÁO DỤC VÀ ĐÀO TẠO KHÁNH HÒA -- ĐỀ THI CHÍNH THỨC (Đề thi có 04 trang). KỲ THI CHỌN HỌC SINH GIỎI CẤP TỈNH NĂM HỌC 2026-2027. Môn thi: HÓA HỌC (Vòng 1). Ngày thi: 22/9/2026. Thời gian làm bài: 180 phút (không kể thời gian phát đề).}
+
+\textbf{Câu 1. (3,00 điểm)}
+
+1.1. Manganese ($\mathrm{Mn}$) là một kim loại chuyển tiếp có số hiệu nguyên tử là $25$.
+
+a) Viết cấu hình electron đầy đủ của $\mathrm{Mn}$ và cho biết vị trí của $\mathrm{Mn}$ trong bảng tuần hoàn các nguyên tố hóa học.
+
+b) Cho biết số electron hoá trị và các số oxi hóa có thể có của $\mathrm{Mn}$ trong các hợp chất.
+
+c) Năng lượng ion hóa thứ 3 ($I_3$) của một số nguyên tố ở cùng chu kì với $\mathrm{Mn}$ như sau:
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|}
+\hline
+Nguyên tố &amp; ${}_{21}\mathrm{Sc}$ &amp; ${}_{22}\mathrm{Ti}$ &amp; ${}_{23}\mathrm{V}$ &amp; ${}_{24}\mathrm{Cr}$ &amp; ${}_{25}\mathrm{Mn}$ &amp; ${}_{26}\mathrm{Fe}$ &amp; ${}_{27}\mathrm{Co}$ &amp; ${}_{28}\mathrm{Ni}$ &amp; ${}_{29}\mathrm{Cu}$ \\
+\hline
+$I_3$ ($\mathrm{eV}$) &amp; 24,8 &amp; 27,5 &amp; 29,3 &amp; 31,0 &amp; 33,7 &amp; 30,6 &amp; 33,5 &amp; 35,2 &amp; 36,8 \\
+\hline
+\end{tabular}
+\end{center}
+
+Nhận xét và giải thích sự biến đổi năng lượng ion hóa thứ 3 sau của các nguyên tố trên.
+
+1.2. Hình bên biểu diễn độ âm điện của các nguyên tố $W$, $X$, $Y$, $Z$ thuộc chu kì 2 và 3 của bảng tuần hoàn các nguyên tố hóa học. $W$ và $X$ là các nguyên tố thuộc nhóm IVA, còn $Y$ và $Z$ là các nguyên tố thuộc nhóm VIIA.
+
+\begin{center}
+\includegraphics{anh/de02-1.png}
+\end{center}
+
+a) Cho biết nguyên tố nào thuộc chu kì 2, nguyên tố nào thuộc chu kì 3 của bảng tuần hoàn? Giải thích.
+
+b) So sánh bán kính nguyên tử của các nguyên tố $Y$, $Z$, $W$.
+
+c) Viết công thức hydroxide ứng với hoá trị cao nhất của $W$ và $Y$. So sánh tính acid (hoặc base) của các hydroxide đó.
+
+1.3. Cho $X$, $Y$, $Z$ là các hợp chất ion thuộc các chất sau: $\mathrm{MgO}$, $\mathrm{MgF_2}$ và $\mathrm{NaF}$. Nhiệt độ nóng chảy của các hợp chất $X$, $Y$, $Z$ lần lượt là $993^\circ\mathrm{C}$, $1250^\circ\mathrm{C}$, $2852^\circ\mathrm{C}$. Xác định $X$, $Y$, $Z$.
+
+Cho biết: $Z_{\mathrm{O}} = 8$; $Z_{\mathrm{F}} = 9$; $Z_{\mathrm{Na}} = 11$; $Z_{\mathrm{Mg}} = 12$.
+\loigiai{
+\textbf{1.1a)} $\mathrm{Mn}$ ($Z = 25$): $1s^2 2s^2 2p^6 3s^2 3p^6 3d^5 4s^2$, viết gọn $[\mathrm{Ar}]3d^5 4s^2$. Vị trí: ô 25, chu kì 4 (4 lớp electron), nhóm VIIB (nhóm 7), nguyên tố $d$.
+
+\textbf{1.1b)} Electron hóa trị là $3d^5 4s^2$: 7 electron. $\mathrm{Mn}$ có thể mất lần lượt các electron $4s$ rồi $3d$ nên trong hợp chất có các số oxi hóa từ $+2$ đến $+7$ (thường gặp $+2$, $+3$, $+4$, $+6$, $+7$).
+
+\textbf{1.1c)} $I_3$ là năng lượng tách electron thứ ba: $\mathrm{M^{2+} \rightarrow M^{3+} + e}$. Nhìn chung $I_3$ tăng dần từ $\mathrm{Sc}$ đến $\mathrm{Cu}$ vì điện tích hạt nhân tăng, electron $3d$ bị hút chặt hơn. Điểm bất thường: $I_3$ của $\mathrm{Mn}$ cao vọt ($33{,}7\ \mathrm{eV}$) rồi giảm ở $\mathrm{Fe}$ ($30{,}6\ \mathrm{eV}$). Nguyên nhân: $\mathrm{Mn^{2+}}$ có cấu hình $3d^5$, phân lớp $d$ bán bão hòa, bền đặc biệt, tách thêm electron phải phá vỡ cấu hình này nên tốn nhiều năng lượng; còn $\mathrm{Fe^{2+}}$ là $3d^6$, tách một electron tạo $\mathrm{Fe^{3+}}$ có cấu hình $3d^5$ bán bão hòa bền nên $I_3$ thấp hơn hẳn, phá vỡ xu hướng tăng đều.
+
+\textbf{1.2a)} Trong một nhóm, độ âm điện giảm dần khi đi xuống (chu kì tăng). Nhóm IVA: $X$ có độ âm điện lớn hơn $W$ nên $X$ ở chu kì 2, $W$ ở chu kì 3; tức $X$ là $\mathrm{C}$, $W$ là $\mathrm{Si}$. Nhóm VIIA: $Z$ có độ âm điện lớn hơn $Y$ nên $Z$ ở chu kì 2, $Y$ ở chu kì 3; tức $Z$ là $\mathrm{F}$, $Y$ là $\mathrm{Cl}$.
+
+\textbf{1.2b)} $W$ là $\mathrm{Si}$ và $Y$ là $\mathrm{Cl}$ cùng chu kì 3: bán kính giảm dần theo chiều tăng điện tích hạt nhân nên $r_{\mathrm{Si}} &gt; r_{\mathrm{Cl}}$. $Y$ là $\mathrm{Cl}$ và $Z$ là $\mathrm{F}$ cùng nhóm VIIA: bán kính tăng khi xuống nhóm nên $r_{\mathrm{Cl}} &gt; r_{\mathrm{F}}$. Vậy $r_W &gt; r_Y &gt; r_Z$.
+
+\textbf{1.2c)} $W$ là $\mathrm{Si}$, hóa trị cao nhất IV: hydroxide $\mathrm{Si(OH)_4}$, thường viết $\mathrm{H_2SiO_3}$ (acid silicic), là acid rất yếu. $Y$ là $\mathrm{Cl}$, hóa trị cao nhất VII: hydroxide $\mathrm{HClO_4}$ (acid perchloric), là acid rất mạnh. Tính acid: $\mathrm{HClO_4} \gg \mathrm{H_2SiO_3}$.
+
+\textbf{1.3} Nhiệt độ nóng chảy của hợp chất ion tăng theo năng lượng mạng lưới, phụ thuộc điện tích ion và khoảng cách giữa các ion. $\mathrm{MgO}$ gồm $\mathrm{Mg^{2+}}$ và $\mathrm{O^{2-}}$, điện tích lớn nhất nên mạng lưới bền nhất, nhiệt độ nóng chảy cao nhất: $Z$ là $\mathrm{MgO}$ ($2852^\circ\mathrm{C}$). Giữa $\mathrm{MgF_2}$ và $\mathrm{NaF}$: $\mathrm{Mg^{2+}}$ điện tích lớn hơn và bán kính nhỏ hơn $\mathrm{Na^+}$ nên $\mathrm{MgF_2}$ có nhiệt độ nóng chảy cao hơn: $Y$ là $\mathrm{MgF_2}$ ($1250^\circ\mathrm{C}$), $X$ là $\mathrm{NaF}$ ($993^\circ\mathrm{C}$).
+}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> <b>1.1a)</b> $\mathrm{Mn}$ ($Z = 25$): $1s^2 2s^2 2p^6 3s^2 3p^6 3d^5 4s^2$, viết gọn $[\mathrm{Ar}]3d^5 4s^2$. Vị trí: ô 25, chu kì 4 (4 lớp electron), nhóm VIIB (nhóm 7), nguyên tố $d$.<br><b>1.1b)</b> Electron hóa trị là $3d^5 4s^2$: 7 electron. $\mathrm{Mn}$ có thể mất lần lượt các electron $4s$ rồi $3d$ nên trong hợp chất có các số oxi hóa từ $+2$ đến $+7$ (thường gặp $+2$, $+3$, $+4$, $+6$, $+7$).<br><b>1.1c)</b> $I_3$ là năng lượng tách electron thứ ba: $\mathrm{M^{2+} \rightarrow M^{3+} + e}$. Nhìn chung $I_3$ tăng dần từ $\mathrm{Sc}$ đến $\mathrm{Cu}$ vì điện tích hạt nhân tăng, electron $3d$ bị hút chặt hơn. Điểm bất thường: $I_3$ của $\mathrm{Mn}$ cao vọt ($33{,}7\ \mathrm{eV}$) rồi giảm ở $\mathrm{Fe}$ ($30{,}6\ \mathrm{eV}$). Nguyên nhân: $\mathrm{Mn^{2+}}$ có cấu hình $3d^5$, phân lớp $d$ bán bão hòa, bền đặc biệt, tách thêm electron phải phá vỡ cấu hình này nên tốn nhiều năng lượng; còn $\mathrm{Fe^{2+}}$ là $3d^6$, tách một electron tạo $\mathrm{Fe^{3+}}$ có cấu hình $3d^5$ bán bão hòa bền nên $I_3$ thấp hơn hẳn, phá vỡ xu hướng tăng đều.<br><b>1.2a)</b> Trong một nhóm, độ âm điện giảm dần khi đi xuống (chu kì tăng). Nhóm IVA: $X$ có độ âm điện lớn hơn $W$ nên $X$ ở chu kì 2, $W$ ở chu kì 3; tức $X$ là $\mathrm{C}$, $W$ là $\mathrm{Si}$. Nhóm VIIA: $Z$ có độ âm điện lớn hơn $Y$ nên $Z$ ở chu kì 2, $Y$ ở chu kì 3; tức $Z$ là $\mathrm{F}$, $Y$ là $\mathrm{Cl}$.<br><b>1.2b)</b> $W$ là $\mathrm{Si}$ và $Y$ là $\mathrm{Cl}$ cùng chu kì 3: bán kính giảm dần theo chiều tăng điện tích hạt nhân nên $r_{\mathrm{Si}} &gt; r_{\mathrm{Cl}}$. $Y$ là $\mathrm{Cl}$ và $Z$ là $\mathrm{F}$ cùng nhóm VIIA: bán kính tăng khi xuống nhóm nên $r_{\mathrm{Cl}} &gt; r_{\mathrm{F}}$. Vậy $r_W &gt; r_Y &gt; r_Z$.<br><b>1.2c)</b> $W$ là $\mathrm{Si}$, hóa trị cao nhất IV: hydroxide $\mathrm{Si(OH)_4}$, thường viết $\mathrm{H_2SiO_3}$ (acid silicic), là acid rất yếu. $Y$ là $\mathrm{Cl}$, hóa trị cao nhất VII: hydroxide $\mathrm{HClO_4}$ (acid perchloric), là acid rất mạnh. Tính acid: $\mathrm{HClO_4} \gg \mathrm{H_2SiO_3}$.<br><b>1.3</b> Nhiệt độ nóng chảy của hợp chất ion tăng theo năng lượng mạng lưới, phụ thuộc điện tích ion và khoảng cách giữa các ion. $\mathrm{MgO}$ gồm $\mathrm{Mg^{2+}}$ và $\mathrm{O^{2-}}$, điện tích lớn nhất nên mạng lưới bền nhất, nhiệt độ nóng chảy cao nhất: $Z$ là $\mathrm{MgO}$ ($2852^\circ\mathrm{C}$). Giữa $\mathrm{MgF_2}$ và $\mathrm{NaF}$: $\mathrm{Mg^{2+}}$ điện tích lớn hơn và bán kính nhỏ hơn $\mathrm{Na^+}$ nên $\mathrm{MgF_2}$ có nhiệt độ nóng chảy cao hơn: $Y$ là $\mathrm{MgF_2}$ ($1250^\circ\mathrm{C}$), $X$ là $\mathrm{NaF}$ ($993^\circ\mathrm{C}$).</div></section>
+<section class="cau" id="c2" data-n="2" data-loai="tl" data-da=""><header><span class="so">Câu 2</span></header><div class="de"><b>Câu 2. (3,00 điểm)</b><br>2.1. Máu trong cơ thể người có màu đỏ vì chứa hemoglobin (chất vận chuyển oxygen chứa iron). Máu của một số động vật nhuyễn thể không có màu đỏ mà có màu khác vì chứa một kim loại khác ($X$). Tế bào đơn vị (ô mạng cơ sở) lập phương tâm diện của tinh thể $X$ có cạnh bằng $3{,}62 \cdot 10^{-8}\ \mathrm{cm}$. Khối lượng riêng của tinh thể này là $8{,}92\ \mathrm{g/cm^3}$.<br><div class="giua">
+<span class="hinh"><img alt="Hình trong đề" src="" data-anh="a63f92e08ba0"></span>
+</div><br>a) Tính thể tích của các nguyên tử trong một tế bào và phần trăm thể tích của tế bào bị chiếm bởi các nguyên tử.<br>b) Xác định nguyên tố $X$.<br>2.2. Năm 1965, các nhà khoa học đã tìm ra phương pháp cố định nitrogen ở nhiệt độ phòng bằng cách dẫn khí nitrogen đi qua dung dịch pentaaquaoaruthenium(II) ($A1$). Khi đó, nitrogen sẽ thay thế nước trong cầu nội của $A1$ tạo phức chất mới $A2$ có cấu trúc bát diện và có tính thuận từ.<br>a) Viết phương trình hóa học của phản ứng xảy ra.<br>b) Áp dụng thuyết liên kết hóa trị (VB), hãy mô tả liên kết trong phức chất $A2$ và vẽ cấu trúc hình học của nó. Xác định trạng thái phối trí và số oxi hóa của ruthenium trong phức chất $A2$.<br>2.3. Cho các phân tử và ion sau: $\mathrm{S_6}$, $\mathrm{S_2}$, $\mathrm{H_2S_2}$, $\mathrm{S_2F_2}$, $\mathrm{S_2Cl_2}$, $\mathrm{S_2F_{10}}$, $\mathrm{S_4^{2+}}$ và độ dài các liên kết giữa $\mathrm{S}$ và $\mathrm{S}$ không theo thứ tự: $189$, $189$, $193$, $198$, $206$, $206$, $221\ \mathrm{pm}$. Hãy gán các giá trị độ dài liên kết ứng với từng phân tử, ion và giải thích.<br>Cho biết: Bán kính cộng hoá trị của $\mathrm{S}$, $r_{\mathrm{S}} = 103\ \mathrm{pm}$; chỉ duy nhất cation tetrasulfide có cấu trúc vòng; $Z_{\mathrm{Ru}} = 44$; $Z_{\mathrm{H}} = 1$; $Z_{\mathrm{F}} = 9$; $Z_{\mathrm{S}} = 16$; $Z_{\mathrm{Cl}} = 17$; $Z_{\mathrm{N}} = 7$; $\mathrm{Cu} = 64$; $\mathrm{Zn} = 65$; $\mathrm{Mn} = 55$; $\mathrm{Cr} = 52$; $\mathrm{Fe} = 56$.</div><textarea class="tl" rows="4" placeholder="Bài làm (tự luận, thầy cô chấm)"></textarea><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="\textbf{Câu 2. (3,00 điểm)}
+
+2.1. Máu trong cơ thể người có màu đỏ vì chứa hemoglobin (chất vận chuyển oxygen chứa iron). Máu của một số động vật nhuyễn thể không có màu đỏ mà có màu khác vì chứa một kim loại khác ($X$). Tế bào đơn vị (ô mạng cơ sở) lập phương tâm diện của tinh thể $X$ có cạnh bằng $3{,}62 \cdot 10^{-8}\ \mathrm{cm}$. Khối lượng riêng của tinh thể này là $8{,}92\ \mathrm{g/cm^3}$.
+
+\begin{center}
+\includegraphics{anh/de02-2.png}
+\end{center}
+
+a) Tính thể tích của các nguyên tử trong một tế bào và phần trăm thể tích của tế bào bị chiếm bởi các nguyên tử.
+
+b) Xác định nguyên tố $X$.
+
+2.2. Năm 1965, các nhà khoa học đã tìm ra phương pháp cố định nitrogen ở nhiệt độ phòng bằng cách dẫn khí nitrogen đi qua dung dịch pentaaquaoaruthenium(II) ($A1$). Khi đó, nitrogen sẽ thay thế nước trong cầu nội của $A1$ tạo phức chất mới $A2$ có cấu trúc bát diện và có tính thuận từ.
+
+a) Viết phương trình hóa học của phản ứng xảy ra.
+
+b) Áp dụng thuyết liên kết hóa trị (VB), hãy mô tả liên kết trong phức chất $A2$ và vẽ cấu trúc hình học của nó. Xác định trạng thái phối trí và số oxi hóa của ruthenium trong phức chất $A2$.
+
+2.3. Cho các phân tử và ion sau: $\mathrm{S_6}$, $\mathrm{S_2}$, $\mathrm{H_2S_2}$, $\mathrm{S_2F_2}$, $\mathrm{S_2Cl_2}$, $\mathrm{S_2F_{10}}$, $\mathrm{S_4^{2+}}$ và độ dài các liên kết giữa $\mathrm{S}$ và $\mathrm{S}$ không theo thứ tự: $189$, $189$, $193$, $198$, $206$, $206$, $221\ \mathrm{pm}$. Hãy gán các giá trị độ dài liên kết ứng với từng phân tử, ion và giải thích.
+
+Cho biết: Bán kính cộng hoá trị của $\mathrm{S}$, $r_{\mathrm{S}} = 103\ \mathrm{pm}$; chỉ duy nhất cation tetrasulfide có cấu trúc vòng; $Z_{\mathrm{Ru}} = 44$; $Z_{\mathrm{H}} = 1$; $Z_{\mathrm{F}} = 9$; $Z_{\mathrm{S}} = 16$; $Z_{\mathrm{Cl}} = 17$; $Z_{\mathrm{N}} = 7$; $\mathrm{Cu} = 64$; $\mathrm{Zn} = 65$; $\mathrm{Mn} = 55$; $\mathrm{Cr} = 52$; $\mathrm{Fe} = 56$.
+\loigiai{
+\textbf{2.1a)} Ô mạng lập phương tâm diện chứa $8 \times \dfrac{1}{8} + 6 \times \dfrac{1}{2} = 4$ nguyên tử. Các nguyên tử chạm nhau dọc đường chéo mặt: $4r = a\sqrt{2}$, $r = \dfrac{3{,}62 \cdot 10^{-8} \times \sqrt{2}}{4} \approx 1{,}28 \cdot 10^{-8}\ \mathrm{cm}$. Thể tích các nguyên tử trong một tế bào: $4 \times \dfrac{4}{3}\pi r^3 \approx 3{,}51 \cdot 10^{-23}\ \mathrm{cm^3}$. Thể tích tế bào: $a^3 = (3{,}62 \cdot 10^{-8})^3 \approx 4{,}74 \cdot 10^{-23}\ \mathrm{cm^3}$. Phần trăm thể tích bị chiếm: $\dfrac{3{,}51}{4{,}74} \times 100\% \approx 74{,}0\%$ (độ đặc khít của mạng lập phương tâm diện).
+
+\textbf{2.1b)} Khối lượng một tế bào: $8{,}92 \times 4{,}74 \cdot 10^{-23} \approx 4{,}23 \cdot 10^{-22}\ \mathrm{g}$, chứa 4 nguyên tử nên khối lượng mol nguyên tử: $M = \dfrac{4{,}23 \cdot 10^{-22} \times 6{,}022 \cdot 10^{23}}{4} \approx 63{,}7\ \mathrm{g \cdot mol^{-1}}$. Vậy $X$ là copper, $\mathrm{Cu}$ ($M = 64$), phù hợp máu nhuyễn thể chứa hemocyanin có $\mathrm{Cu}$ nên có màu xanh.
+
+\textbf{2.2a)} (Tên gọi trong đề chưa khớp với dữ kiện thay thế nước và cấu trúc bát diện; theo các dữ kiện đó, $A1$ là phức hexaaqua $[\mathrm{Ru(H_2O)_6}]^{2+}$, $A2$ là $[\mathrm{Ru(H_2O)_5(N_2)}]^{2+}$.)
+\[[\mathrm{Ru(H_2O)_6}]^{2+} + \mathrm{N_2} \rightarrow [\mathrm{Ru(H_2O)_5(N_2)}]^{2+} + \mathrm{H_2O}\]
+
+\textbf{2.2b)} $\mathrm{Ru}$ ($Z = 44$): $[\mathrm{Kr}]4d^7 5s^1$; $\mathrm{Ru^{2+}}$ có cấu hình $4d^6$. Phức $A2$ thuận từ nên electron không ghép đôi hết: $\mathrm{H_2O}$ và $\mathrm{N_2}$ là phối tử trường yếu, $\mathrm{Ru^{2+}}$ ở trạng thái spin cao, 6 electron $4d$ phân bố trên 5 orbital $4d$ còn 4 electron độc thân, không còn cặp orbital $4d$ trống để lai hóa trong. Sáu cặp electron của 5 phân tử $\mathrm{H_2O}$ và 1 phân tử $\mathrm{N_2}$ nhận vào các orbital trống $5s$, $5p$, $5d$ của $\mathrm{Ru^{2+}}$: lai hóa ngoài $sp^3d^2$, liên kết cho - nhận phối trí, cấu trúc bát diện với $\mathrm{Ru}$ ở tâm, 6 phối tử ở 6 đỉnh của bát diện (một đỉnh là $\mathrm{N_2}$ liên kết qua nguyên tử $\mathrm{N}$ đầu mạch, năm đỉnh còn lại là $\mathrm{H_2O}$). Số phối trí của $\mathrm{Ru}$ là 6, số oxi hóa là $+2$ (các phối tử $\mathrm{H_2O}$, $\mathrm{N_2}$ trung hòa, điện tích phức $2+$).
+
+\textbf{2.3} Liên kết đơn $\mathrm{S-S}$ có độ dài khoảng $2r_{\mathrm{S}} = 206\ \mathrm{pm}$; bậc liên kết càng lớn, liên kết càng ngắn. Gán như sau: $\mathrm{S_2}$: $189\ \mathrm{pm}$; $\mathrm{S_2F_2}$: $189\ \mathrm{pm}$; $\mathrm{S_2Cl_2}$: $193\ \mathrm{pm}$; $\mathrm{S_4^{2+}}$: $198\ \mathrm{pm}$; $\mathrm{H_2S_2}$: $206\ \mathrm{pm}$; $\mathrm{S_6}$: $206\ \mathrm{pm}$; $\mathrm{S_2F_{10}}$: $221\ \mathrm{pm}$.
+
+Giải thích: $\mathrm{S_2}$ có liên kết đôi $\mathrm{S=S}$ (tương tự $\mathrm{O_2}$) nên ngắn nhất. $\mathrm{H_2S_2}$ ($\mathrm{H-S-S-H}$) và $\mathrm{S_6}$ chỉ có liên kết đơn $\mathrm{S-S}$ nên khoảng $206\ \mathrm{pm}$. Trong $\mathrm{S_2F_2}$ và $\mathrm{S_2Cl_2}$, nguyên tử halogen hút electron mạnh, làm tăng bậc liên kết $\mathrm{S-S}$ một phần (đóng góp cấu trúc có liên kết đôi $\mathrm{S=S}$ và điện tích âm trên halogen) nên liên kết ngắn hơn liên kết đơn; $\mathrm{F}$ âm điện hơn $\mathrm{Cl}$ nên hiệu ứng mạnh hơn, $\mathrm{S_2F_2}$ ngắn hơn $\mathrm{S_2Cl_2}$. Cation vòng $\mathrm{S_4^{2+}}$ có electron $\pi$ không định chỗ trên vòng 4 nguyên tử, bậc liên kết $\mathrm{S-S}$ lớn hơn 1 nên ngắn hơn liên kết đơn nhưng dài hơn liên kết đôi: $198\ \mathrm{pm}$. $\mathrm{S_2F_{10}}$ ($\mathrm{F_5S-SF_5}$) có liên kết đơn $\mathrm{S-S}$ nhưng hai nhóm $\mathrm{SF_5}$ cồng kềnh, lực đẩy giữa các nguyên tử $\mathrm{F}$ của hai nửa phân tử làm liên kết $\mathrm{S-S}$ bị kéo dài bất thường tới $221\ \mathrm{pm}$.
+}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> <b>2.1a)</b> Ô mạng lập phương tâm diện chứa $8 \times \dfrac{1}{8} + 6 \times \dfrac{1}{2} = 4$ nguyên tử. Các nguyên tử chạm nhau dọc đường chéo mặt: $4r = a\sqrt{2}$, $r = \dfrac{3{,}62 \cdot 10^{-8} \times \sqrt{2}}{4} \approx 1{,}28 \cdot 10^{-8}\ \mathrm{cm}$. Thể tích các nguyên tử trong một tế bào: $4 \times \dfrac{4}{3}\pi r^3 \approx 3{,}51 \cdot 10^{-23}\ \mathrm{cm^3}$. Thể tích tế bào: $a^3 = (3{,}62 \cdot 10^{-8})^3 \approx 4{,}74 \cdot 10^{-23}\ \mathrm{cm^3}$. Phần trăm thể tích bị chiếm: $\dfrac{3{,}51}{4{,}74} \times 100\% \approx 74{,}0\%$ (độ đặc khít của mạng lập phương tâm diện).<br><b>2.1b)</b> Khối lượng một tế bào: $8{,}92 \times 4{,}74 \cdot 10^{-23} \approx 4{,}23 \cdot 10^{-22}\ \mathrm{g}$, chứa 4 nguyên tử nên khối lượng mol nguyên tử: $M = \dfrac{4{,}23 \cdot 10^{-22} \times 6{,}022 \cdot 10^{23}}{4} \approx 63{,}7\ \mathrm{g \cdot mol^{-1}}$. Vậy $X$ là copper, $\mathrm{Cu}$ ($M = 64$), phù hợp máu nhuyễn thể chứa hemocyanin có $\mathrm{Cu}$ nên có màu xanh.<br><b>2.2a)</b> (Tên gọi trong đề chưa khớp với dữ kiện thay thế nước và cấu trúc bát diện; theo các dữ kiện đó, $A1$ là phức hexaaqua $[\mathrm{Ru(H_2O)_6}]^{2+}$, $A2$ là $[\mathrm{Ru(H_2O)_5(N_2)}]^{2+}$.)
+\[[\mathrm{Ru(H_2O)_6}]^{2+} + \mathrm{N_2} \rightarrow [\mathrm{Ru(H_2O)_5(N_2)}]^{2+} + \mathrm{H_2O}\]<br><b>2.2b)</b> $\mathrm{Ru}$ ($Z = 44$): $[\mathrm{Kr}]4d^7 5s^1$; $\mathrm{Ru^{2+}}$ có cấu hình $4d^6$. Phức $A2$ thuận từ nên electron không ghép đôi hết: $\mathrm{H_2O}$ và $\mathrm{N_2}$ là phối tử trường yếu, $\mathrm{Ru^{2+}}$ ở trạng thái spin cao, 6 electron $4d$ phân bố trên 5 orbital $4d$ còn 4 electron độc thân, không còn cặp orbital $4d$ trống để lai hóa trong. Sáu cặp electron của 5 phân tử $\mathrm{H_2O}$ và 1 phân tử $\mathrm{N_2}$ nhận vào các orbital trống $5s$, $5p$, $5d$ của $\mathrm{Ru^{2+}}$: lai hóa ngoài $sp^3d^2$, liên kết cho - nhận phối trí, cấu trúc bát diện với $\mathrm{Ru}$ ở tâm, 6 phối tử ở 6 đỉnh của bát diện (một đỉnh là $\mathrm{N_2}$ liên kết qua nguyên tử $\mathrm{N}$ đầu mạch, năm đỉnh còn lại là $\mathrm{H_2O}$). Số phối trí của $\mathrm{Ru}$ là 6, số oxi hóa là $+2$ (các phối tử $\mathrm{H_2O}$, $\mathrm{N_2}$ trung hòa, điện tích phức $2+$).<br><b>2.3</b> Liên kết đơn $\mathrm{S-S}$ có độ dài khoảng $2r_{\mathrm{S}} = 206\ \mathrm{pm}$; bậc liên kết càng lớn, liên kết càng ngắn. Gán như sau: $\mathrm{S_2}$: $189\ \mathrm{pm}$; $\mathrm{S_2F_2}$: $189\ \mathrm{pm}$; $\mathrm{S_2Cl_2}$: $193\ \mathrm{pm}$; $\mathrm{S_4^{2+}}$: $198\ \mathrm{pm}$; $\mathrm{H_2S_2}$: $206\ \mathrm{pm}$; $\mathrm{S_6}$: $206\ \mathrm{pm}$; $\mathrm{S_2F_{10}}$: $221\ \mathrm{pm}$.<br>Giải thích: $\mathrm{S_2}$ có liên kết đôi $\mathrm{S=S}$ (tương tự $\mathrm{O_2}$) nên ngắn nhất. $\mathrm{H_2S_2}$ ($\mathrm{H-S-S-H}$) và $\mathrm{S_6}$ chỉ có liên kết đơn $\mathrm{S-S}$ nên khoảng $206\ \mathrm{pm}$. Trong $\mathrm{S_2F_2}$ và $\mathrm{S_2Cl_2}$, nguyên tử halogen hút electron mạnh, làm tăng bậc liên kết $\mathrm{S-S}$ một phần (đóng góp cấu trúc có liên kết đôi $\mathrm{S=S}$ và điện tích âm trên halogen) nên liên kết ngắn hơn liên kết đơn; $\mathrm{F}$ âm điện hơn $\mathrm{Cl}$ nên hiệu ứng mạnh hơn, $\mathrm{S_2F_2}$ ngắn hơn $\mathrm{S_2Cl_2}$. Cation vòng $\mathrm{S_4^{2+}}$ có electron $\pi$ không định chỗ trên vòng 4 nguyên tử, bậc liên kết $\mathrm{S-S}$ lớn hơn 1 nên ngắn hơn liên kết đơn nhưng dài hơn liên kết đôi: $198\ \mathrm{pm}$. $\mathrm{S_2F_{10}}$ ($\mathrm{F_5S-SF_5}$) có liên kết đơn $\mathrm{S-S}$ nhưng hai nhóm $\mathrm{SF_5}$ cồng kềnh, lực đẩy giữa các nguyên tử $\mathrm{F}$ của hai nửa phân tử làm liên kết $\mathrm{S-S}$ bị kéo dài bất thường tới $221\ \mathrm{pm}$.</div></section>
+<section class="cau" id="c3" data-n="3" data-loai="tl" data-da=""><header><span class="so">Câu 3</span></header><div class="de"><b>Câu 3. (3,00 điểm)</b><br>3.1. Glycine ($\alpha$-aminoacetic acid) có công thức $\mathrm{H_2N-CH_2-COOH}$ là chất rắn ở nhiệt độ thường.<br>a) Xác định năng lượng liên kết $\mathrm{C-O}$ trong glycine ở $298\ \mathrm{K}$.<br>b) Tính $\Delta H_{298}^\circ$ khi đốt cháy $\mathrm{glycine(s)}$, biết rằng sản phẩm gồm $\mathrm{H_2O(g)}$, $\mathrm{CO_2(g)}$ và $\mathrm{N_2(g)}$.<br>c) Thực hiện sự đốt cháy bằng cách cho $150\ \mathrm{gam}\ \mathrm{glycine}$ phản ứng với $5\ \mathrm{mol}\ \mathrm{oxygen}$. Tính $\Delta H_{298}^\circ$ trong quá trình đốt cháy.<br>Cho biết: Năng lượng liên kết $E_b\ \mathrm{kJ \cdot mol^{-1}}$ của các liên kết ở $298\ \mathrm{K}$ như sau:<br><div class="giua">
+<span class="cuon"><table class="bang"><tr><td>Liên kết</td><td>H-H</td><td>C-C</td><td>C-H</td><td>O=O</td><td>C-O</td><td>O-H</td><td>N$\equiv$N</td><td>N-H</td><td>C-N</td></tr><tr><td>$E_b\ \mathrm{kJ \cdot mol^{-1}}$</td><td>436</td><td>435</td><td>415</td><td>498</td><td>356</td><td>463</td><td>945</td><td>390</td><td>305</td></tr></table></span>
+</div><br>$\Delta H_{298}^\circ$ thăng hoa ($\mathrm{kJ \cdot mol^{-1}}$) của $\mathrm{carbon: 717}$; của $\mathrm{glycine(s): 176}$.<br>$\Delta H_{298}^\circ$ tạo thành ($\mathrm{kJ \cdot mol^{-1}}$) của $\mathrm{CO_2(g): -394}$; của $\mathrm{glycine(s): -504}$.<br>3.2. Các hydrate của nitric acid rất được chú ý do nó xúc tác cho quá trình dị thể tạo thành các lỗ thủng ozone ở Nam Cực. Các nhà khoa học đã nghiên cứu sự thăng hoa của monohydrate-, dihydrate- và trihydrate- của nitric acid thu được các thông số nhiệt động sau đây ở $220\ \mathrm{K}$:<br><div class="giua">
+<span class="cuon"><table class="bang"><tr><td>Phản ứng</td><td>$\Delta_r G^\circ$, $\mathrm{kJ \cdot mol^{-1}}$</td><td>$\Delta_r H^\circ$, $\mathrm{kJ \cdot mol^{-1}}$</td></tr><tr><td>$\mathrm{HNO_3 \cdot H_2O(s) \rightarrow HNO_3(g) + H_2O(g)}$</td><td>46,2</td><td>127</td></tr><tr><td>$\mathrm{HNO_3 \cdot 2H_2O(s) \rightarrow HNO_3(g) + 2H_2O(g)}$</td><td>69,4</td><td>188</td></tr><tr><td>$\mathrm{HNO_3 \cdot 3H_2O(s) \rightarrow HNO_3(g) + 3H_2O(g)}$</td><td>93,2</td><td>237</td></tr></table></span>
+</div><br>a) Tính $\Delta_r G^\circ$ của các phản ứng này ở $190\ \mathrm{K}$ (là nhiệt độ của vùng cực). Giả sử $\Delta_r H^\circ$ và $\Delta_r S^\circ$ ít biến đổi theo nhiệt độ.<br>b) Hydrate nào sẽ bền vững nhất ở $190\ \mathrm{K}$ nếu áp suất của nước là $1{,}3 \cdot 10^{-7}\ \mathrm{bar}$ và áp suất $\mathrm{HNO_3}$ là $4{,}1 \cdot 10^{-10}\ \mathrm{bar}$? Biết áp suất tiêu chuẩn là $1\ \mathrm{bar}$.<br>3.3. Để tính nhiệt hòa tan $1\ \mathrm{mol}\ \mathrm{HCl(g)}$ trong $n\ \mathrm{mol}\ \mathrm{H_2O(l)}$, người ta sử dụng công thức thực nghiệm sau: $q_{\mathrm{hòa\ tan}} = -\dfrac{50{,}1(n-1)}{n} + 22{,}5\ \mathrm{kJ \cdot mol^{-1}}$.<br>Hiệu ứng nhiệt ($Q$) tạo thành dung dịch $\mathrm{HCl}$ loãng (pha loãng đến vô hạn) từ các đơn chất $\mathrm{H_2}$, $\mathrm{Cl_2}$ và nước bằng $165\ \mathrm{kJ \cdot mol^{-1}}$. Hãy tính:<br>a) Enthalpy tạo thành $\mathrm{HCl(g)}$.<br>b) Lượng nhiệt tỏa ra ($Q_2$) khi hòa tan $247{,}9\ \mathrm{L}$ (điều kiện chuẩn) $\mathrm{HCl(g)}$ trong $1{,}8\ \mathrm{L}\ \mathrm{H_2O(l)}$.<br>Cho biết: $\mathrm{H} = 1$; $\mathrm{C} = 12$; $\mathrm{N} = 14$; $\mathrm{O} = 16$.</div><textarea class="tl" rows="4" placeholder="Bài làm (tự luận, thầy cô chấm)"></textarea><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="\textbf{Câu 3. (3,00 điểm)}
+
+3.1. Glycine ($\alpha$-aminoacetic acid) có công thức $\mathrm{H_2N-CH_2-COOH}$ là chất rắn ở nhiệt độ thường.
+
+a) Xác định năng lượng liên kết $\mathrm{C-O}$ trong glycine ở $298\ \mathrm{K}$.
+
+b) Tính $\Delta H_{298}^\circ$ khi đốt cháy $\mathrm{glycine(s)}$, biết rằng sản phẩm gồm $\mathrm{H_2O(g)}$, $\mathrm{CO_2(g)}$ và $\mathrm{N_2(g)}$.
+
+c) Thực hiện sự đốt cháy bằng cách cho $150\ \mathrm{gam}\ \mathrm{glycine}$ phản ứng với $5\ \mathrm{mol}\ \mathrm{oxygen}$. Tính $\Delta H_{298}^\circ$ trong quá trình đốt cháy.
+
+Cho biết: Năng lượng liên kết $E_b\ \mathrm{kJ \cdot mol^{-1}}$ của các liên kết ở $298\ \mathrm{K}$ như sau:
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|}
+\hline
+Liên kết &amp; H-H &amp; C-C &amp; C-H &amp; O=O &amp; C-O &amp; O-H &amp; N$\equiv$N &amp; N-H &amp; C-N \\
+\hline
+$E_b\ \mathrm{kJ \cdot mol^{-1}}$ &amp; 436 &amp; 435 &amp; 415 &amp; 498 &amp; 356 &amp; 463 &amp; 945 &amp; 390 &amp; 305 \\
+\hline
+\end{tabular}
+\end{center}
+
+$\Delta H_{298}^\circ$ thăng hoa ($\mathrm{kJ \cdot mol^{-1}}$) của $\mathrm{carbon: 717}$; của $\mathrm{glycine(s): 176}$.
+
+$\Delta H_{298}^\circ$ tạo thành ($\mathrm{kJ \cdot mol^{-1}}$) của $\mathrm{CO_2(g): -394}$; của $\mathrm{glycine(s): -504}$.
+
+3.2. Các hydrate của nitric acid rất được chú ý do nó xúc tác cho quá trình dị thể tạo thành các lỗ thủng ozone ở Nam Cực. Các nhà khoa học đã nghiên cứu sự thăng hoa của monohydrate-, dihydrate- và trihydrate- của nitric acid thu được các thông số nhiệt động sau đây ở $220\ \mathrm{K}$:
+
+\begin{center}
+\begin{tabular}{|l|c|c|}
+\hline
+Phản ứng &amp; $\Delta_r G^\circ$, $\mathrm{kJ \cdot mol^{-1}}$ &amp; $\Delta_r H^\circ$, $\mathrm{kJ \cdot mol^{-1}}$ \\
+\hline
+$\mathrm{HNO_3 \cdot H_2O(s) \rightarrow HNO_3(g) + H_2O(g)}$ &amp; 46,2 &amp; 127 \\
+\hline
+$\mathrm{HNO_3 \cdot 2H_2O(s) \rightarrow HNO_3(g) + 2H_2O(g)}$ &amp; 69,4 &amp; 188 \\
+\hline
+$\mathrm{HNO_3 \cdot 3H_2O(s) \rightarrow HNO_3(g) + 3H_2O(g)}$ &amp; 93,2 &amp; 237 \\
+\hline
+\end{tabular}
+\end{center}
+
+a) Tính $\Delta_r G^\circ$ của các phản ứng này ở $190\ \mathrm{K}$ (là nhiệt độ của vùng cực). Giả sử $\Delta_r H^\circ$ và $\Delta_r S^\circ$ ít biến đổi theo nhiệt độ.
+
+b) Hydrate nào sẽ bền vững nhất ở $190\ \mathrm{K}$ nếu áp suất của nước là $1{,}3 \cdot 10^{-7}\ \mathrm{bar}$ và áp suất $\mathrm{HNO_3}$ là $4{,}1 \cdot 10^{-10}\ \mathrm{bar}$? Biết áp suất tiêu chuẩn là $1\ \mathrm{bar}$.
+
+3.3. Để tính nhiệt hòa tan $1\ \mathrm{mol}\ \mathrm{HCl(g)}$ trong $n\ \mathrm{mol}\ \mathrm{H_2O(l)}$, người ta sử dụng công thức thực nghiệm sau: $q_{\mathrm{hòa\ tan}} = -\dfrac{50{,}1(n-1)}{n} + 22{,}5\ \mathrm{kJ \cdot mol^{-1}}$.
+
+Hiệu ứng nhiệt ($Q$) tạo thành dung dịch $\mathrm{HCl}$ loãng (pha loãng đến vô hạn) từ các đơn chất $\mathrm{H_2}$, $\mathrm{Cl_2}$ và nước bằng $165\ \mathrm{kJ \cdot mol^{-1}}$. Hãy tính:
+
+a) Enthalpy tạo thành $\mathrm{HCl(g)}$.
+
+b) Lượng nhiệt tỏa ra ($Q_2$) khi hòa tan $247{,}9\ \mathrm{L}$ (điều kiện chuẩn) $\mathrm{HCl(g)}$ trong $1{,}8\ \mathrm{L}\ \mathrm{H_2O(l)}$.
+
+Cho biết: $\mathrm{H} = 1$; $\mathrm{C} = 12$; $\mathrm{N} = 14$; $\mathrm{O} = 16$.
+\loigiai{
+\textbf{3.1a)} (Bảng đã cho sẵn $E_b(\mathrm{C-O}) = 356\ \mathrm{kJ \cdot mol^{-1}}$; liên kết chưa biết trong glycine là $\mathrm{C=O}$ của nhóm $\mathrm{-COOH}$, lời giải tính liên kết này theo đúng số liệu đề cho.) Enthalpy tạo thành glycine khí: $\Delta_f H^\circ(\mathrm{glycine, g}) = -504 + 176 = -328\ \mathrm{kJ \cdot mol^{-1}}$. Năng lượng nguyên tử hóa glycine khí bằng tổng năng lượng liên kết: các nguyên tử tạo thành từ đơn chất cần $2 \times 717$ ($\mathrm{C}$ thăng hoa) $+ \dfrac{5}{2} \times 436$ ($\mathrm{H-H}$) $+ \dfrac{1}{2} \times 945$ ($\mathrm{N \equiv N}$) $+ 498$ ($\mathrm{O=O}$) $= 3494{,}5\ \mathrm{kJ \cdot mol^{-1}}$; trừ đi $\Delta_f H^\circ$ của glycine khí, tổng năng lượng liên kết trong glycine là $3494{,}5 - (-328) = 3822{,}5\ \mathrm{kJ \cdot mol^{-1}}$. Glycine $\mathrm{H_2N-CH_2-COOH}$ có các liên kết: $2\ \mathrm{N-H}$, $1\ \mathrm{C-N}$, $2\ \mathrm{C-H}$, $1\ \mathrm{C-C}$, $1\ \mathrm{C=O}$, $1\ \mathrm{C-O}$, $1\ \mathrm{O-H}$. Tổng phần đã biết: $2 \times 390 + 305 + 2 \times 415 + 435 + 356 + 463 = 3169\ \mathrm{kJ \cdot mol^{-1}}$. Vậy $E_b(\mathrm{C=O}) = 3822{,}5 - 3169 = 653{,}5\ \mathrm{kJ \cdot mol^{-1}}$ theo số liệu của đề.
+
+\textbf{3.1b)} Phương trình đốt cháy: $\mathrm{C_2H_5NO_2(s) + \dfrac{9}{4}O_2(g) \rightarrow 2CO_2(g) + \dfrac{5}{2}H_2O(g) + \dfrac{1}{2}N_2(g)}$. Enthalpy tạo thành $\mathrm{H_2O(g)}$ từ năng lượng liên kết: $\mathrm{H_2 + \dfrac{1}{2}O_2 \rightarrow H_2O(g)}$, $\Delta H = 436 + \dfrac{498}{2} - 2 \times 463 = -241\ \mathrm{kJ \cdot mol^{-1}}$. Vậy $\Delta H_{298}^\circ$ đốt cháy $1\ \mathrm{mol}$ glycine rắn: $2 \times (-394) + \dfrac{5}{2} \times (-241) - (-504) = -886{,}5\ \mathrm{kJ \cdot mol^{-1}}$.
+
+\textbf{3.1c)} $150\ \mathrm{g}$ glycine là $\dfrac{150}{75} = 2{,}0\ \mathrm{mol}$, cần $2 \times \dfrac{9}{4} = 4{,}5\ \mathrm{mol}\ \mathrm{O_2}$ để đốt cháy hoàn toàn; lượng $\mathrm{O_2}$ cho là $5\ \mathrm{mol}$, dư, glycine cháy hết. $\Delta H_{298}^\circ = 2 \times (-886{,}5) = -1773\ \mathrm{kJ}$.
+
+\textbf{3.2a)} Từ $\Delta_r G^\circ = \Delta_r H^\circ - T\Delta_r S^\circ$ ở $220\ \mathrm{K}$: monohydrate: $\Delta_r S^\circ = \dfrac{127 - 46{,}2}{220} \approx 0{,}367\ \mathrm{kJ \cdot mol^{-1} \cdot K^{-1}}$, $\Delta_r G^\circ(190\ \mathrm{K}) = 127 - 190 \times 0{,}367 \approx 57{,}2\ \mathrm{kJ \cdot mol^{-1}}$. Dihydrate: $\Delta_r S^\circ = \dfrac{188 - 69{,}4}{220} \approx 0{,}539$, $\Delta_r G^\circ(190\ \mathrm{K}) \approx 85{,}6\ \mathrm{kJ \cdot mol^{-1}}$. Trihydrate: $\Delta_r S^\circ = \dfrac{237 - 93{,}2}{220} \approx 0{,}654$, $\Delta_r G^\circ(190\ \mathrm{K}) \approx 112{,}8\ \mathrm{kJ \cdot mol^{-1}}$.
+
+\textbf{3.2b)} Ở áp suất thực tế, $\Delta_r G = \Delta_r G^\circ + RT\ln Q$ với $Q = \left(\dfrac{p_{\mathrm{HNO_3}}}{p^\circ}\right)\left(\dfrac{p_{\mathrm{H_2O}}}{p^\circ}\right)^n$, $n = 1, 2, 3$. Tại $190\ \mathrm{K}$, $RT \approx 1{,}58\ \mathrm{kJ \cdot mol^{-1}}$. Monohydrate: $\Delta_r G \approx 57{,}2 + 1{,}58\ln(4{,}1 \cdot 10^{-10} \times 1{,}3 \cdot 10^{-7}) \approx -2{,}0\ \mathrm{kJ \cdot mol^{-1}} &lt; 0$, thăng hoa tự xảy ra, không bền. Dihydrate: $\Delta_r G \approx 85{,}6 + 1{,}58\ln(4{,}1 \cdot 10^{-10} \times (1{,}3 \cdot 10^{-7})^2) \approx +1{,}3\ \mathrm{kJ \cdot mol^{-1}}$. Trihydrate: $\Delta_r G \approx 112{,}8 + 1{,}58\ln(4{,}1 \cdot 10^{-10} \times (1{,}3 \cdot 10^{-7})^3) \approx +3{,}5\ \mathrm{kJ \cdot mol^{-1}}$. $\Delta_r G$ thăng hoa càng dương, hydrate càng bền; vậy trihydrate $\mathrm{HNO_3 \cdot 3H_2O}$ bền vững nhất ở $190\ \mathrm{K}$ với các áp suất đã cho.
+
+\textbf{3.3} (Theo đúng công thức in trong đề.) Khi pha loãng đến vô hạn, $n \rightarrow \infty$, $q_{\mathrm{hòa\ tan}} \rightarrow -50{,}1 + 22{,}5 = -27{,}6\ \mathrm{kJ \cdot mol^{-1}}$.
+
+a) Chu trình Hess: tạo thành dung dịch $\mathrm{HCl}$ vô cùng loãng từ đơn chất tỏa $165\ \mathrm{kJ \cdot mol^{-1}}$, tức $\Delta H = -165\ \mathrm{kJ \cdot mol^{-1}}$, gồm tạo thành $\mathrm{HCl(g)}$ rồi hòa tan: $\Delta_f H^\circ(\mathrm{HCl, g}) + (-27{,}6) = -165$, suy ra $\Delta_f H^\circ(\mathrm{HCl, g}) = -137{,}4\ \mathrm{kJ \cdot mol^{-1}}$ theo công thức đã in. (Lưu ý: giá trị thực nghiệm quen thuộc $\Delta_f H^\circ(\mathrm{HCl, g}) \approx -92{,}4\ \mathrm{kJ \cdot mol^{-1}}$ ứng với công thức $q_{\mathrm{hòa\ tan}} = -\dfrac{50{,}1(n-1)}{n} - 22{,}5$; dấu của số hạng $22{,}5$ trong đề cần đối chiếu lại bản gốc.)
+
+b) $247{,}9\ \mathrm{L}\ \mathrm{HCl(g)}$ ở điều kiện chuẩn là $\dfrac{247{,}9}{24{,}79} = 10{,}0\ \mathrm{mol}$; $1{,}8\ \mathrm{L}$ nước là $1800\ \mathrm{g}$, tức $100\ \mathrm{mol}$, nên $n = 10\ \mathrm{mol}$ nước cho $1\ \mathrm{mol}\ \mathrm{HCl}$. $q_{\mathrm{hòa\ tan}} = -\dfrac{50{,}1 \times 9}{10} + 22{,}5 = -22{,}59\ \mathrm{kJ \cdot mol^{-1}}$. Lượng nhiệt tỏa ra: $Q_2 = 10 \times 22{,}59 = 225{,}9\ \mathrm{kJ}$ theo công thức đã in (nếu số hạng cuối là $-22{,}5$ thì $Q_2 = 675{,}9\ \mathrm{kJ}$).
+}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> <b>3.1a)</b> (Bảng đã cho sẵn $E_b(\mathrm{C-O}) = 356\ \mathrm{kJ \cdot mol^{-1}}$; liên kết chưa biết trong glycine là $\mathrm{C=O}$ của nhóm $\mathrm{-COOH}$, lời giải tính liên kết này theo đúng số liệu đề cho.) Enthalpy tạo thành glycine khí: $\Delta_f H^\circ(\mathrm{glycine, g}) = -504 + 176 = -328\ \mathrm{kJ \cdot mol^{-1}}$. Năng lượng nguyên tử hóa glycine khí bằng tổng năng lượng liên kết: các nguyên tử tạo thành từ đơn chất cần $2 \times 717$ ($\mathrm{C}$ thăng hoa) $+ \dfrac{5}{2} \times 436$ ($\mathrm{H-H}$) $+ \dfrac{1}{2} \times 945$ ($\mathrm{N \equiv N}$) $+ 498$ ($\mathrm{O=O}$) $= 3494{,}5\ \mathrm{kJ \cdot mol^{-1}}$; trừ đi $\Delta_f H^\circ$ của glycine khí, tổng năng lượng liên kết trong glycine là $3494{,}5 - (-328) = 3822{,}5\ \mathrm{kJ \cdot mol^{-1}}$. Glycine $\mathrm{H_2N-CH_2-COOH}$ có các liên kết: $2\ \mathrm{N-H}$, $1\ \mathrm{C-N}$, $2\ \mathrm{C-H}$, $1\ \mathrm{C-C}$, $1\ \mathrm{C=O}$, $1\ \mathrm{C-O}$, $1\ \mathrm{O-H}$. Tổng phần đã biết: $2 \times 390 + 305 + 2 \times 415 + 435 + 356 + 463 = 3169\ \mathrm{kJ \cdot mol^{-1}}$. Vậy $E_b(\mathrm{C=O}) = 3822{,}5 - 3169 = 653{,}5\ \mathrm{kJ \cdot mol^{-1}}$ theo số liệu của đề.<br><b>3.1b)</b> Phương trình đốt cháy: $\mathrm{C_2H_5NO_2(s) + \dfrac{9}{4}O_2(g) \rightarrow 2CO_2(g) + \dfrac{5}{2}H_2O(g) + \dfrac{1}{2}N_2(g)}$. Enthalpy tạo thành $\mathrm{H_2O(g)}$ từ năng lượng liên kết: $\mathrm{H_2 + \dfrac{1}{2}O_2 \rightarrow H_2O(g)}$, $\Delta H = 436 + \dfrac{498}{2} - 2 \times 463 = -241\ \mathrm{kJ \cdot mol^{-1}}$. Vậy $\Delta H_{298}^\circ$ đốt cháy $1\ \mathrm{mol}$ glycine rắn: $2 \times (-394) + \dfrac{5}{2} \times (-241) - (-504) = -886{,}5\ \mathrm{kJ \cdot mol^{-1}}$.<br><b>3.1c)</b> $150\ \mathrm{g}$ glycine là $\dfrac{150}{75} = 2{,}0\ \mathrm{mol}$, cần $2 \times \dfrac{9}{4} = 4{,}5\ \mathrm{mol}\ \mathrm{O_2}$ để đốt cháy hoàn toàn; lượng $\mathrm{O_2}$ cho là $5\ \mathrm{mol}$, dư, glycine cháy hết. $\Delta H_{298}^\circ = 2 \times (-886{,}5) = -1773\ \mathrm{kJ}$.<br><b>3.2a)</b> Từ $\Delta_r G^\circ = \Delta_r H^\circ - T\Delta_r S^\circ$ ở $220\ \mathrm{K}$: monohydrate: $\Delta_r S^\circ = \dfrac{127 - 46{,}2}{220} \approx 0{,}367\ \mathrm{kJ \cdot mol^{-1} \cdot K^{-1}}$, $\Delta_r G^\circ(190\ \mathrm{K}) = 127 - 190 \times 0{,}367 \approx 57{,}2\ \mathrm{kJ \cdot mol^{-1}}$. Dihydrate: $\Delta_r S^\circ = \dfrac{188 - 69{,}4}{220} \approx 0{,}539$, $\Delta_r G^\circ(190\ \mathrm{K}) \approx 85{,}6\ \mathrm{kJ \cdot mol^{-1}}$. Trihydrate: $\Delta_r S^\circ = \dfrac{237 - 93{,}2}{220} \approx 0{,}654$, $\Delta_r G^\circ(190\ \mathrm{K}) \approx 112{,}8\ \mathrm{kJ \cdot mol^{-1}}$.<br><b>3.2b)</b> Ở áp suất thực tế, $\Delta_r G = \Delta_r G^\circ + RT\ln Q$ với $Q = \left(\dfrac{p_{\mathrm{HNO_3}}}{p^\circ}\right)\left(\dfrac{p_{\mathrm{H_2O}}}{p^\circ}\right)^n$, $n = 1, 2, 3$. Tại $190\ \mathrm{K}$, $RT \approx 1{,}58\ \mathrm{kJ \cdot mol^{-1}}$. Monohydrate: $\Delta_r G \approx 57{,}2 + 1{,}58\ln(4{,}1 \cdot 10^{-10} \times 1{,}3 \cdot 10^{-7}) \approx -2{,}0\ \mathrm{kJ \cdot mol^{-1}} &lt; 0$, thăng hoa tự xảy ra, không bền. Dihydrate: $\Delta_r G \approx 85{,}6 + 1{,}58\ln(4{,}1 \cdot 10^{-10} \times (1{,}3 \cdot 10^{-7})^2) \approx +1{,}3\ \mathrm{kJ \cdot mol^{-1}}$. Trihydrate: $\Delta_r G \approx 112{,}8 + 1{,}58\ln(4{,}1 \cdot 10^{-10} \times (1{,}3 \cdot 10^{-7})^3) \approx +3{,}5\ \mathrm{kJ \cdot mol^{-1}}$. $\Delta_r G$ thăng hoa càng dương, hydrate càng bền; vậy trihydrate $\mathrm{HNO_3 \cdot 3H_2O}$ bền vững nhất ở $190\ \mathrm{K}$ với các áp suất đã cho.<br><b>3.3</b> (Theo đúng công thức in trong đề.) Khi pha loãng đến vô hạn, $n \rightarrow \infty$, $q_{\mathrm{hòa\ tan}} \rightarrow -50{,}1 + 22{,}5 = -27{,}6\ \mathrm{kJ \cdot mol^{-1}}$.<br>a) Chu trình Hess: tạo thành dung dịch $\mathrm{HCl}$ vô cùng loãng từ đơn chất tỏa $165\ \mathrm{kJ \cdot mol^{-1}}$, tức $\Delta H = -165\ \mathrm{kJ \cdot mol^{-1}}$, gồm tạo thành $\mathrm{HCl(g)}$ rồi hòa tan: $\Delta_f H^\circ(\mathrm{HCl, g}) + (-27{,}6) = -165$, suy ra $\Delta_f H^\circ(\mathrm{HCl, g}) = -137{,}4\ \mathrm{kJ \cdot mol^{-1}}$ theo công thức đã in. (Lưu ý: giá trị thực nghiệm quen thuộc $\Delta_f H^\circ(\mathrm{HCl, g}) \approx -92{,}4\ \mathrm{kJ \cdot mol^{-1}}$ ứng với công thức $q_{\mathrm{hòa\ tan}} = -\dfrac{50{,}1(n-1)}{n} - 22{,}5$; dấu của số hạng $22{,}5$ trong đề cần đối chiếu lại bản gốc.)<br>b) $247{,}9\ \mathrm{L}\ \mathrm{HCl(g)}$ ở điều kiện chuẩn là $\dfrac{247{,}9}{24{,}79} = 10{,}0\ \mathrm{mol}$; $1{,}8\ \mathrm{L}$ nước là $1800\ \mathrm{g}$, tức $100\ \mathrm{mol}$, nên $n = 10\ \mathrm{mol}$ nước cho $1\ \mathrm{mol}\ \mathrm{HCl}$. $q_{\mathrm{hòa\ tan}} = -\dfrac{50{,}1 \times 9}{10} + 22{,}5 = -22{,}59\ \mathrm{kJ \cdot mol^{-1}}$. Lượng nhiệt tỏa ra: $Q_2 = 10 \times 22{,}59 = 225{,}9\ \mathrm{kJ}$ theo công thức đã in (nếu số hạng cuối là $-22{,}5$ thì $Q_2 = 675{,}9\ \mathrm{kJ}$).</div></section>
+<section class="cau" id="c4" data-n="4" data-loai="tl" data-da=""><header><span class="so">Câu 4</span></header><div class="de"><b>Câu 4. (3,00 điểm)</b><br>4.1. Nước mưa tự nhiên có tính acid yếu do sự hòa tan của carbon dioxide trong khí quyển. Trong nhiều khu vực, nước mưa có tính acid mạnh hơn. Điều này do một số nguyên nhân, trong đó có những nguyên nhân xuất phát từ hoạt động của con người. Trong khí quyển, sulfur dioxide và nitrogen monoxide bị oxi hóa theo thứ tự tạo thành sulfur trioxide và nitrogen dioxide, chúng phản ứng với nước chuyển hóa thành sulfuric acid và nitric acid. Hậu quả là tạo thành "mưa acid" với $\mathrm{pH}$ trung bình khoảng $4{,}5$.<br>a) Nêu hai nguyên nhân do hoạt động của con người có thể dẫn đến sự tạo thành $\mathrm{SO_2}$ và $\mathrm{NO}$ trong khí quyển và phương trình phản ứng chuyển hóa các oxide đó thành sulfuric acid và nitric acid.<br>b) $\mathrm{SO_2}$ được tách ra khỏi khí thải của một nhà máy nhiệt điện bằng cách cho khí thải lội qua dung dịch huyền phù calcium carbonate. Kết quả là toàn bộ $\mathrm{SO_2}$ đã bị hấp thụ chuyển hóa hết thành thạch cao ($\mathrm{CaSO_4 \cdot 2H_2O}$), theo phương trình phản ứng sau:<br>\[\mathrm{2SO_2 + O_2 + 2CaCO_3 + 4H_2O \longrightarrow 2CaSO_4 \cdot 2H_2O + 2CO_2}\]<br>Tính khối lượng $\mathrm{CaCO_3}\ \mathrm{kg}$ tối thiểu tiêu thụ trong một ngày để loại bỏ $95\%$ lượng $\mathrm{SO_2}$ có trong khí thải của nhà máy trên. Biết lưu lượng khí thải của nhà máy đó là $10000\ \mathrm{m^3/giờ}$ (điều kiện chuẩn) và $\mathrm{SO_2}$ chiếm $0{,}15\%$ thể tích khí thải.<br>4.2. Dung dịch $A$ gồm $\mathrm{NaOH}\ 0{,}050\ \mathrm{M}$ và $\mathrm{Na_2CO_3}\ 0{,}150\ \mathrm{M}$.<br>a) Tính $\mathrm{pH}$ của dung dịch $A$.<br>b) Trong một thí nghiệm, người ta tiến hành chuẩn độ $10{,}0\ \mathrm{mL}$ dung dịch $A$ nhằm xác định chính xác nồng độ của mỗi chất tan bằng cách sử dụng dung dịch chuẩn $\mathrm{HCl}\ 0{,}10\ \mathrm{M}$.<br>- Dụng cụ sử dụng cho chuẩn độ gồm: bình tam giác $250\ \mathrm{mL}$, burette $25\ \mathrm{mL}$, cốc $50\ \mathrm{mL}$, pipette $10\ \mathrm{mL}$ và các dụng cụ cần thiết khác. Cho biết những dụng cụ nào được dùng để đo thể tích chính xác và dụng cụ nào dùng để lấy $10{,}0\ \mathrm{mL}$ dung dịch $A$?<br>- Hãy trình bày cách lựa chọn chất chỉ thị phù hợp nhất để xác định các điểm tương đương trong phép chuẩn độ trên.<br>c) Mô tả thứ tự cho chất chỉ thị thích hợp và sự thay đổi màu sắc khi đến điểm tương đương trong phép chuẩn độ.<br>Cho biết: chất chỉ thị có thể được chọn từ: methyl vàng ($\mathrm{pT} = 3{,}0$); methyl da cam ($\mathrm{pT} = 4{,}0$); methyl đỏ ($\mathrm{pT} = 5{,}0$); phenol đỏ ($\mathrm{pT} = 6{,}0$); quỳ tím ($\mathrm{pT} = 7{,}0$); phenolphtalein ($\mathrm{pT} = 8{,}0$).<br>$\mathrm{CO_2 + H_2O}$ có $\mathrm{p}K_{a1} = 6{,}35$; $\mathrm{p}K_{a2} = 10{,}33$. Độ tan $\mathrm{CO_2}$ là $0{,}03\ \mathrm{M}$.<br>4.3. Dung dịch $\mathrm{NaOH}$ thường được dùng làm dung dịch chuẩn trong phương pháp chuẩn độ acid-base và được pha từ hóa chất rắn tinh khiết $\mathrm{NaOH}$. Một quy trình chuẩn bị dung dịch $\mathrm{NaOH}$ chuẩn được thực hiện như sau: cân $0{,}4\ \mathrm{gam}\ \mathrm{NaOH}$ rắn và rồi pha vào nước thành $1{,}0\ \mathrm{L}$ dung dịch; bảo quản dung dịch $\mathrm{NaOH}$ vừa pha trong bình kín.<br>a) Giải thích tại sao cần bảo quản dung dịch $\mathrm{NaOH}$ vừa pha trong bình kín.<br>b) Dụng cụ dùng để pha mẫu $\mathrm{NaOH}$ thành chính xác $1{,}0\ \mathrm{L}$ dung dịch là dụng cụ nào trong các dụng cụ sau: bình định mức $1000\ \mathrm{mL}$; bình tam giác $1000\ \mathrm{mL}$; cốc thủy tinh $1000\ \mathrm{mL}$?</div><textarea class="tl" rows="4" placeholder="Bài làm (tự luận, thầy cô chấm)"></textarea><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="\textbf{Câu 4. (3,00 điểm)}
+
+4.1. Nước mưa tự nhiên có tính acid yếu do sự hòa tan của carbon dioxide trong khí quyển. Trong nhiều khu vực, nước mưa có tính acid mạnh hơn. Điều này do một số nguyên nhân, trong đó có những nguyên nhân xuất phát từ hoạt động của con người. Trong khí quyển, sulfur dioxide và nitrogen monoxide bị oxi hóa theo thứ tự tạo thành sulfur trioxide và nitrogen dioxide, chúng phản ứng với nước chuyển hóa thành sulfuric acid và nitric acid. Hậu quả là tạo thành &quot;mưa acid&quot; với $\mathrm{pH}$ trung bình khoảng $4{,}5$.
+
+a) Nêu hai nguyên nhân do hoạt động của con người có thể dẫn đến sự tạo thành $\mathrm{SO_2}$ và $\mathrm{NO}$ trong khí quyển và phương trình phản ứng chuyển hóa các oxide đó thành sulfuric acid và nitric acid.
+
+b) $\mathrm{SO_2}$ được tách ra khỏi khí thải của một nhà máy nhiệt điện bằng cách cho khí thải lội qua dung dịch huyền phù calcium carbonate. Kết quả là toàn bộ $\mathrm{SO_2}$ đã bị hấp thụ chuyển hóa hết thành thạch cao ($\mathrm{CaSO_4 \cdot 2H_2O}$), theo phương trình phản ứng sau:
+
+\[\mathrm{2SO_2 + O_2 + 2CaCO_3 + 4H_2O \longrightarrow 2CaSO_4 \cdot 2H_2O + 2CO_2}\]
+
+Tính khối lượng $\mathrm{CaCO_3}\ \mathrm{kg}$ tối thiểu tiêu thụ trong một ngày để loại bỏ $95\%$ lượng $\mathrm{SO_2}$ có trong khí thải của nhà máy trên. Biết lưu lượng khí thải của nhà máy đó là $10000\ \mathrm{m^3/giờ}$ (điều kiện chuẩn) và $\mathrm{SO_2}$ chiếm $0{,}15\%$ thể tích khí thải.
+
+4.2. Dung dịch $A$ gồm $\mathrm{NaOH}\ 0{,}050\ \mathrm{M}$ và $\mathrm{Na_2CO_3}\ 0{,}150\ \mathrm{M}$.
+
+a) Tính $\mathrm{pH}$ của dung dịch $A$.
+
+b) Trong một thí nghiệm, người ta tiến hành chuẩn độ $10{,}0\ \mathrm{mL}$ dung dịch $A$ nhằm xác định chính xác nồng độ của mỗi chất tan bằng cách sử dụng dung dịch chuẩn $\mathrm{HCl}\ 0{,}10\ \mathrm{M}$.
+
+- Dụng cụ sử dụng cho chuẩn độ gồm: bình tam giác $250\ \mathrm{mL}$, burette $25\ \mathrm{mL}$, cốc $50\ \mathrm{mL}$, pipette $10\ \mathrm{mL}$ và các dụng cụ cần thiết khác. Cho biết những dụng cụ nào được dùng để đo thể tích chính xác và dụng cụ nào dùng để lấy $10{,}0\ \mathrm{mL}$ dung dịch $A$?
+
+- Hãy trình bày cách lựa chọn chất chỉ thị phù hợp nhất để xác định các điểm tương đương trong phép chuẩn độ trên.
+
+c) Mô tả thứ tự cho chất chỉ thị thích hợp và sự thay đổi màu sắc khi đến điểm tương đương trong phép chuẩn độ.
+
+Cho biết: chất chỉ thị có thể được chọn từ: methyl vàng ($\mathrm{pT} = 3{,}0$); methyl da cam ($\mathrm{pT} = 4{,}0$); methyl đỏ ($\mathrm{pT} = 5{,}0$); phenol đỏ ($\mathrm{pT} = 6{,}0$); quỳ tím ($\mathrm{pT} = 7{,}0$); phenolphtalein ($\mathrm{pT} = 8{,}0$).
+
+$\mathrm{CO_2 + H_2O}$ có $\mathrm{p}K_{a1} = 6{,}35$; $\mathrm{p}K_{a2} = 10{,}33$. Độ tan $\mathrm{CO_2}$ là $0{,}03\ \mathrm{M}$.
+
+4.3. Dung dịch $\mathrm{NaOH}$ thường được dùng làm dung dịch chuẩn trong phương pháp chuẩn độ acid-base và được pha từ hóa chất rắn tinh khiết $\mathrm{NaOH}$. Một quy trình chuẩn bị dung dịch $\mathrm{NaOH}$ chuẩn được thực hiện như sau: cân $0{,}4\ \mathrm{gam}\ \mathrm{NaOH}$ rắn và rồi pha vào nước thành $1{,}0\ \mathrm{L}$ dung dịch; bảo quản dung dịch $\mathrm{NaOH}$ vừa pha trong bình kín.
+
+a) Giải thích tại sao cần bảo quản dung dịch $\mathrm{NaOH}$ vừa pha trong bình kín.
+
+b) Dụng cụ dùng để pha mẫu $\mathrm{NaOH}$ thành chính xác $1{,}0\ \mathrm{L}$ dung dịch là dụng cụ nào trong các dụng cụ sau: bình định mức $1000\ \mathrm{mL}$; bình tam giác $1000\ \mathrm{mL}$; cốc thủy tinh $1000\ \mathrm{mL}$?
+\loigiai{
+\textbf{4.1a)} $\mathrm{SO_2}$ sinh ra khi đốt nhiên liệu hóa thạch chứa sulfur (than, dầu) trong nhà máy nhiệt điện, lò hơi, và khi luyện kim sulfuride. $\mathrm{NO}$ sinh ra trong động cơ đốt trong và lò đốt ở nhiệt độ cao, nơi $\mathrm{N_2}$ và $\mathrm{O_2}$ của không khí kết hợp với nhau; ngoài ra từ quá trình sản xuất, sử dụng phân đạm. Chuyển hóa trong khí quyển:
+\[\mathrm{2SO_2 + O_2 \rightarrow 2SO_3}; \qquad \mathrm{SO_3 + H_2O \rightarrow H_2SO_4}\]
+\[\mathrm{2NO + O_2 \rightarrow 2NO_2}; \qquad \mathrm{4NO_2 + O_2 + 2H_2O \rightarrow 4HNO_3}\]
+
+\textbf{4.1b)} Thể tích khí thải một ngày: $10000 \times 24 = 240000\ \mathrm{m^3}$; thể tích $\mathrm{SO_2}$: $240000 \times 0{,}15\% = 360\ \mathrm{m^3}$; cần loại bỏ $95\%$, tức $342\ \mathrm{m^3} = 342000\ \mathrm{L}$, tương ứng $\dfrac{342000}{24{,}79} \approx 13796\ \mathrm{mol}\ \mathrm{SO_2}$. Theo phương trình, $n_{\mathrm{CaCO_3}} = n_{\mathrm{SO_2}} \approx 13796\ \mathrm{mol}$; khối lượng tối thiểu: $13796 \times 100 \approx 1{,}38 \cdot 10^6\ \mathrm{g} \approx 1380\ \mathrm{kg}$ mỗi ngày.
+
+\textbf{4.2a)} $\mathrm{CO_3^{2-}}$ thủy phân: $\mathrm{CO_3^{2-} + H_2O \rightleftharpoons HCO_3^- + OH^-}$, $K_b = \dfrac{K_w}{K_{a2}} = 10^{-14 + 10{,}33} \approx 2{,}14 \cdot 10^{-4}$. $\mathrm{OH^-}$ từ $\mathrm{NaOH}$ ($0{,}050\ \mathrm{M}$) nén thủy phân: gọi $x = [\mathrm{HCO_3^-}]$ tạo thành, $\dfrac{x(0{,}050 + x)}{0{,}150 - x} = 2{,}14 \cdot 10^{-4}$, cho $x \approx 6{,}3 \cdot 10^{-4}\ \mathrm{M}$. Vậy $[\mathrm{OH^-}] \approx 0{,}0506\ \mathrm{M}$, $\mathrm{pOH} \approx 1{,}30$, $\mathrm{pH} \approx 12{,}70$.
+
+\textbf{4.2b)} Dụng cụ đo thể tích chính xác: burette $25\ \mathrm{mL}$ (đo thể tích $\mathrm{HCl}$ đã dùng) và pipette $10\ \mathrm{mL}$ (lấy chính xác $10{,}0\ \mathrm{mL}$ dung dịch $A$). Bình tam giác và cốc chỉ chứa, không đo chính xác.
+
+Chuẩn độ có hai điểm tương đương. Điểm tương đương thứ nhất: $\mathrm{OH^-}$ bị trung hòa hết và $\mathrm{CO_3^{2-}}$ chuyển thành $\mathrm{HCO_3^-}$; dung dịch chứa $\mathrm{HCO_3^-}$ lưỡng tính, $\mathrm{pH} \approx \dfrac{\mathrm{p}K_{a1} + \mathrm{p}K_{a2}}{2} = \dfrac{6{,}35 + 10{,}33}{2} \approx 8{,}34$, chọn phenolphtalein ($\mathrm{pT} = 8{,}0$) gần nhất. Điểm tương đương thứ hai: $\mathrm{HCO_3^-}$ chuyển hết thành $\mathrm{H_2CO_3/CO_2}$ hòa tan; nồng độ khoảng $0{,}033\ \mathrm{M}$ (gần độ tan $\mathrm{CO_2}$), $\mathrm{pH} \approx \dfrac{1}{2}(\mathrm{p}K_{a1} - \log 0{,}033) \approx 3{,}9$, chọn methyl da cam ($\mathrm{pT} = 4{,}0$) gần nhất. Nguyên tắc: chọn chỉ thị có $\mathrm{pT}$ gần $\mathrm{pH}$ tại điểm tương đương nhất để sai số chuẩn độ nhỏ nhất. (Thể tích $\mathrm{HCl}\ 0{,}10\ \mathrm{M}$ dự kiến: điểm thứ nhất $20{,}0\ \mathrm{mL}$, điểm thứ hai tổng cộng $35{,}0\ \mathrm{mL}$.)
+
+\textbf{4.2c)} Cho phenolphtalein vào bình tam giác chứa dung dịch $A$ trước: dung dịch màu hồng. Chuẩn độ bằng $\mathrm{HCl}$ đến khi màu hồng vừa mất (không màu): điểm tương đương thứ nhất. Sau đó thêm methyl da cam vào cùng bình: dung dịch màu vàng. Tiếp tục chuẩn độ đến khi màu chuyển sang cam (hồng cam) bền: điểm tương đương thứ hai.
+
+\textbf{4.3a)} $\mathrm{NaOH}$ hấp thụ $\mathrm{CO_2}$ của không khí: $\mathrm{2NaOH + CO_2 \rightarrow Na_2CO_3 + H_2O}$, làm nồng độ $\mathrm{NaOH}$ giảm và lẫn carbonate, sai lệch khi dùng làm dung dịch chuẩn; bình kín hạn chế tiếp xúc với không khí (đồng thời tránh bay hơi nước).
+
+\textbf{4.3b)} Bình định mức $1000\ \mathrm{mL}$: hòa tan $\mathrm{NaOH}$ trong cốc, chuyển vào bình định mức, thêm nước cất đến đúng vạch $1000\ \mathrm{mL}$ rồi lắc đều. Bình tam giác và cốc thủy tinh không có độ chính xác thể tích yêu cầu.
+}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> <b>4.1a)</b> $\mathrm{SO_2}$ sinh ra khi đốt nhiên liệu hóa thạch chứa sulfur (than, dầu) trong nhà máy nhiệt điện, lò hơi, và khi luyện kim sulfuride. $\mathrm{NO}$ sinh ra trong động cơ đốt trong và lò đốt ở nhiệt độ cao, nơi $\mathrm{N_2}$ và $\mathrm{O_2}$ của không khí kết hợp với nhau; ngoài ra từ quá trình sản xuất, sử dụng phân đạm. Chuyển hóa trong khí quyển:
+\[\mathrm{2SO_2 + O_2 \rightarrow 2SO_3}; \qquad \mathrm{SO_3 + H_2O \rightarrow H_2SO_4}\]
+\[\mathrm{2NO + O_2 \rightarrow 2NO_2}; \qquad \mathrm{4NO_2 + O_2 + 2H_2O \rightarrow 4HNO_3}\]<br><b>4.1b)</b> Thể tích khí thải một ngày: $10000 \times 24 = 240000\ \mathrm{m^3}$; thể tích $\mathrm{SO_2}$: $240000 \times 0{,}15\% = 360\ \mathrm{m^3}$; cần loại bỏ $95\%$, tức $342\ \mathrm{m^3} = 342000\ \mathrm{L}$, tương ứng $\dfrac{342000}{24{,}79} \approx 13796\ \mathrm{mol}\ \mathrm{SO_2}$. Theo phương trình, $n_{\mathrm{CaCO_3}} = n_{\mathrm{SO_2}} \approx 13796\ \mathrm{mol}$; khối lượng tối thiểu: $13796 \times 100 \approx 1{,}38 \cdot 10^6\ \mathrm{g} \approx 1380\ \mathrm{kg}$ mỗi ngày.<br><b>4.2a)</b> $\mathrm{CO_3^{2-}}$ thủy phân: $\mathrm{CO_3^{2-} + H_2O \rightleftharpoons HCO_3^- + OH^-}$, $K_b = \dfrac{K_w}{K_{a2}} = 10^{-14 + 10{,}33} \approx 2{,}14 \cdot 10^{-4}$. $\mathrm{OH^-}$ từ $\mathrm{NaOH}$ ($0{,}050\ \mathrm{M}$) nén thủy phân: gọi $x = [\mathrm{HCO_3^-}]$ tạo thành, $\dfrac{x(0{,}050 + x)}{0{,}150 - x} = 2{,}14 \cdot 10^{-4}$, cho $x \approx 6{,}3 \cdot 10^{-4}\ \mathrm{M}$. Vậy $[\mathrm{OH^-}] \approx 0{,}0506\ \mathrm{M}$, $\mathrm{pOH} \approx 1{,}30$, $\mathrm{pH} \approx 12{,}70$.<br><b>4.2b)</b> Dụng cụ đo thể tích chính xác: burette $25\ \mathrm{mL}$ (đo thể tích $\mathrm{HCl}$ đã dùng) và pipette $10\ \mathrm{mL}$ (lấy chính xác $10{,}0\ \mathrm{mL}$ dung dịch $A$). Bình tam giác và cốc chỉ chứa, không đo chính xác.<br>Chuẩn độ có hai điểm tương đương. Điểm tương đương thứ nhất: $\mathrm{OH^-}$ bị trung hòa hết và $\mathrm{CO_3^{2-}}$ chuyển thành $\mathrm{HCO_3^-}$; dung dịch chứa $\mathrm{HCO_3^-}$ lưỡng tính, $\mathrm{pH} \approx \dfrac{\mathrm{p}K_{a1} + \mathrm{p}K_{a2}}{2} = \dfrac{6{,}35 + 10{,}33}{2} \approx 8{,}34$, chọn phenolphtalein ($\mathrm{pT} = 8{,}0$) gần nhất. Điểm tương đương thứ hai: $\mathrm{HCO_3^-}$ chuyển hết thành $\mathrm{H_2CO_3/CO_2}$ hòa tan; nồng độ khoảng $0{,}033\ \mathrm{M}$ (gần độ tan $\mathrm{CO_2}$), $\mathrm{pH} \approx \dfrac{1}{2}(\mathrm{p}K_{a1} - \log 0{,}033) \approx 3{,}9$, chọn methyl da cam ($\mathrm{pT} = 4{,}0$) gần nhất. Nguyên tắc: chọn chỉ thị có $\mathrm{pT}$ gần $\mathrm{pH}$ tại điểm tương đương nhất để sai số chuẩn độ nhỏ nhất. (Thể tích $\mathrm{HCl}\ 0{,}10\ \mathrm{M}$ dự kiến: điểm thứ nhất $20{,}0\ \mathrm{mL}$, điểm thứ hai tổng cộng $35{,}0\ \mathrm{mL}$.)<br><b>4.2c)</b> Cho phenolphtalein vào bình tam giác chứa dung dịch $A$ trước: dung dịch màu hồng. Chuẩn độ bằng $\mathrm{HCl}$ đến khi màu hồng vừa mất (không màu): điểm tương đương thứ nhất. Sau đó thêm methyl da cam vào cùng bình: dung dịch màu vàng. Tiếp tục chuẩn độ đến khi màu chuyển sang cam (hồng cam) bền: điểm tương đương thứ hai.<br><b>4.3a)</b> $\mathrm{NaOH}$ hấp thụ $\mathrm{CO_2}$ của không khí: $\mathrm{2NaOH + CO_2 \rightarrow Na_2CO_3 + H_2O}$, làm nồng độ $\mathrm{NaOH}$ giảm và lẫn carbonate, sai lệch khi dùng làm dung dịch chuẩn; bình kín hạn chế tiếp xúc với không khí (đồng thời tránh bay hơi nước).<br><b>4.3b)</b> Bình định mức $1000\ \mathrm{mL}$: hòa tan $\mathrm{NaOH}$ trong cốc, chuyển vào bình định mức, thêm nước cất đến đúng vạch $1000\ \mathrm{mL}$ rồi lắc đều. Bình tam giác và cốc thủy tinh không có độ chính xác thể tích yêu cầu.</div></section>
+<section class="cau" id="c5" data-n="5" data-loai="tl" data-da=""><header><span class="so">Câu 5</span></header><div class="de"><b>Câu 5. (3,00 điểm)</b><br>5.1. Muối $\mathrm{KClO_4}$ được điều chế bằng cách điện phân dung dịch $\mathrm{KClO_3}$. Thực tế khi điện phân ở một điện cực, ngoài nửa phản ứng tạo ra sản phẩm chính là $\mathrm{KClO_4}$ còn đồng thời xảy ra nửa phản ứng phụ tạo thành một một khí không màu. Ở điện cực thứ hai chỉ xảy ra nửa phản ứng tạo ra một khí duy nhất. Hiệu suất tạo thành sản phẩm chính chỉ đạt $60\%$.<br>a) Viết ký hiệu của tế bào điện phân và các nửa phản ứng ở anode và cathode.<br>b) Tính điện lượng tiêu thụ và thể tích khí thoát ra ở điện cực (đo ở $25^\circ\mathrm{C}$ và $1\ \mathrm{bar}$) khi điều chế được $332{,}4\ \mathrm{gam}\ \mathrm{KClO_4}$.<br>Cho biết: $\mathrm{K} = 39$; $\mathrm{Cl} = 35{,}5$; $\mathrm{O} = 16$; $F = 96485\ \mathrm{C \cdot mol^{-1}}$.<br>5.2. Trong dung dịch ammonia lỏng (ở $-40^\circ\mathrm{C}$), ta có thể đo được $\mathrm{pH}$ của acid $X$ bằng cách thiết lập một điện cực hydrogen gồm một dây $\mathrm{Pt}$ được phủ khí hydrogen ở áp suất khí quyển và được nhúng trong dung dịch ammonia lỏng của acid $X$. Khi nồng độ ion $\mathrm{NH_4^+}$ là $1\ \mathrm{M}$ thì thế của điện cực này là $0\ p_{\mathrm{H_2}} = \mathrm{áp\ suất\ khí\ quyển}$.<br>Để xác định $\mathrm{pH}$ của dung dịch acetic acid có nồng độ $10^{-3}\ \mathrm{M}$ trong ammonia lỏng thì người ta hòa tan acetic acid vào ammonia lỏng cho đến khi đạt được nồng độ độ rồi lắp điện cực hydrogen vào. Thế đo được của điện cực hydrogen so với điện cực đối chứng là $\Delta E = 0{,}820\ \mathrm{V}$.<br>Tiến hành tương tự với $\mathrm{HCN}\ 10^{-3}\ \mathrm{M}$ cho kết quả là $\Delta E = 0{,}837\ \mathrm{V}$.<br>Hãy tính độ phân ly của hai acid trên trong ammonia lỏng và so sánh với sự phân ly tương ứng của chúng trong nước.<br>Cho biết: Điện cực đối chứng là: $\mathrm{Ag|AgCl|KCl}$ có $E^\circ = 0{,}681\ \mathrm{V}$ ở $-40^\circ\mathrm{C}$; $F = 96485\ \mathrm{C \cdot mol^{-1}}$; $R = 8{,}314\ \mathrm{J \cdot K^{-1} \cdot mol^{-1}}$; $\mathrm{p}K_a\mathrm{CH_3COOH} = 4{,}75$; $\mathrm{p}K_a\mathrm{HCN} = 9{,}25$.<br>5.3. Các cụm kim loại có kích thước nano có những tính chất rất khác so với các vật liệu dạng khối thông thường. Để khảo sát tính chất điện hóa của các cụm nano bạc, người ta khảo sát các pin điện hóa sau đây (theo quy ước quốc tế), với $\Delta E$ là sức điện động của pin điện hóa.<br>(I) $\mathrm{Ag(s) | AgCl\ (bão\ hòa) \parallel Ag^+\ aq,\ C = 0{,}01\ M | Ag(s)}$ có $\Delta E_1 = 0{,}170\ \mathrm{V}$<br>(II) $\mathrm{Pt | Ag_n\ cụm\ nano\ rắn, Ag^+\ aq,\ C = 0{,}01\ M \parallel AgCl\ (bão\ hòa) | Ag(s)}$<br>Với $n = 10$ thì $\Delta E_2 = 0{,}430\ \mathrm{V}$; với $n = 5$ thì $\Delta E_3 = 1{,}030\ \mathrm{V}$.<br>a) Tính tích số tan của $\mathrm{AgCl}$.<br>b) Các cụm nano $\mathrm{Ag_5}$ và $\mathrm{Ag_{10}}$ đều gồm bạc kim loại nhưng thế điện cực chuẩn của nó hoàn toàn khác so với thế điện cực chuẩn của bạc kim loại bình thường.<br>- Tính thế điện cực chuẩn của cụm nano $\mathrm{Ag_5}$ và $\mathrm{Ag_{10}}$.<br>- Giải thích tại sao lại có sự thay đổi thế điện cực chuẩn đối với các cụm nano của bạc khi kích thước các tiểu phần dao động từ các cụm nhỏ đến khối lớn.<br>Cho biết: $E^\circ\mathrm{Ag^+/Ag} = 0{,}8\ \mathrm{V}$; $F = 96485\ \mathrm{C \cdot mol^{-1}}$; $R = 8{,}314\ \mathrm{J \cdot K^{-1} \cdot mol^{-1}}$.</div><textarea class="tl" rows="4" placeholder="Bài làm (tự luận, thầy cô chấm)"></textarea><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="\textbf{Câu 5. (3,00 điểm)}
+
+5.1. Muối $\mathrm{KClO_4}$ được điều chế bằng cách điện phân dung dịch $\mathrm{KClO_3}$. Thực tế khi điện phân ở một điện cực, ngoài nửa phản ứng tạo ra sản phẩm chính là $\mathrm{KClO_4}$ còn đồng thời xảy ra nửa phản ứng phụ tạo thành một một khí không màu. Ở điện cực thứ hai chỉ xảy ra nửa phản ứng tạo ra một khí duy nhất. Hiệu suất tạo thành sản phẩm chính chỉ đạt $60\%$.
+
+a) Viết ký hiệu của tế bào điện phân và các nửa phản ứng ở anode và cathode.
+
+b) Tính điện lượng tiêu thụ và thể tích khí thoát ra ở điện cực (đo ở $25^\circ\mathrm{C}$ và $1\ \mathrm{bar}$) khi điều chế được $332{,}4\ \mathrm{gam}\ \mathrm{KClO_4}$.
+
+Cho biết: $\mathrm{K} = 39$; $\mathrm{Cl} = 35{,}5$; $\mathrm{O} = 16$; $F = 96485\ \mathrm{C \cdot mol^{-1}}$.
+
+5.2. Trong dung dịch ammonia lỏng (ở $-40^\circ\mathrm{C}$), ta có thể đo được $\mathrm{pH}$ của acid $X$ bằng cách thiết lập một điện cực hydrogen gồm một dây $\mathrm{Pt}$ được phủ khí hydrogen ở áp suất khí quyển và được nhúng trong dung dịch ammonia lỏng của acid $X$. Khi nồng độ ion $\mathrm{NH_4^+}$ là $1\ \mathrm{M}$ thì thế của điện cực này là $0\ p_{\mathrm{H_2}} = \mathrm{áp\ suất\ khí\ quyển}$.
+
+Để xác định $\mathrm{pH}$ của dung dịch acetic acid có nồng độ $10^{-3}\ \mathrm{M}$ trong ammonia lỏng thì người ta hòa tan acetic acid vào ammonia lỏng cho đến khi đạt được nồng độ độ rồi lắp điện cực hydrogen vào. Thế đo được của điện cực hydrogen so với điện cực đối chứng là $\Delta E = 0{,}820\ \mathrm{V}$.
+
+Tiến hành tương tự với $\mathrm{HCN}\ 10^{-3}\ \mathrm{M}$ cho kết quả là $\Delta E = 0{,}837\ \mathrm{V}$.
+
+Hãy tính độ phân ly của hai acid trên trong ammonia lỏng và so sánh với sự phân ly tương ứng của chúng trong nước.
+
+Cho biết: Điện cực đối chứng là: $\mathrm{Ag|AgCl|KCl}$ có $E^\circ = 0{,}681\ \mathrm{V}$ ở $-40^\circ\mathrm{C}$; $F = 96485\ \mathrm{C \cdot mol^{-1}}$; $R = 8{,}314\ \mathrm{J \cdot K^{-1} \cdot mol^{-1}}$; $\mathrm{p}K_a\mathrm{CH_3COOH} = 4{,}75$; $\mathrm{p}K_a\mathrm{HCN} = 9{,}25$.
+
+5.3. Các cụm kim loại có kích thước nano có những tính chất rất khác so với các vật liệu dạng khối thông thường. Để khảo sát tính chất điện hóa của các cụm nano bạc, người ta khảo sát các pin điện hóa sau đây (theo quy ước quốc tế), với $\Delta E$ là sức điện động của pin điện hóa.
+
+(I) $\mathrm{Ag(s) | AgCl\ (bão\ hòa) \parallel Ag^+\ aq,\ C = 0{,}01\ M | Ag(s)}$ có $\Delta E_1 = 0{,}170\ \mathrm{V}$
+
+(II) $\mathrm{Pt | Ag_n\ cụm\ nano\ rắn, Ag^+\ aq,\ C = 0{,}01\ M \parallel AgCl\ (bão\ hòa) | Ag(s)}$
+
+Với $n = 10$ thì $\Delta E_2 = 0{,}430\ \mathrm{V}$; với $n = 5$ thì $\Delta E_3 = 1{,}030\ \mathrm{V}$.
+
+a) Tính tích số tan của $\mathrm{AgCl}$.
+
+b) Các cụm nano $\mathrm{Ag_5}$ và $\mathrm{Ag_{10}}$ đều gồm bạc kim loại nhưng thế điện cực chuẩn của nó hoàn toàn khác so với thế điện cực chuẩn của bạc kim loại bình thường.
+
+- Tính thế điện cực chuẩn của cụm nano $\mathrm{Ag_5}$ và $\mathrm{Ag_{10}}$.
+
+- Giải thích tại sao lại có sự thay đổi thế điện cực chuẩn đối với các cụm nano của bạc khi kích thước các tiểu phần dao động từ các cụm nhỏ đến khối lớn.
+
+Cho biết: $E^\circ\mathrm{Ag^+/Ag} = 0{,}8\ \mathrm{V}$; $F = 96485\ \mathrm{C \cdot mol^{-1}}$; $R = 8{,}314\ \mathrm{J \cdot K^{-1} \cdot mol^{-1}}$.
+\loigiai{
+\textbf{5.1a)} Kí hiệu tế bào điện phân (anode bên phải theo quy ước pin): $(-)\ \mathrm{Pt | H_2O, OH^- \parallel ClO_3^-, ClO_4^- | Pt}\ (+)$, điện cực trơ $\mathrm{Pt}$ (hoặc graphite). Anode (oxi hóa): nửa phản ứng chính $\mathrm{ClO_3^- + H_2O \rightarrow ClO_4^- + 2H^+ + 2e}$; nửa phản ứng phụ tạo khí oxygen không màu $\mathrm{2H_2O \rightarrow O_2 \uparrow + 4H^+ + 4e}$. Cathode (khử): $\mathrm{2H_2O + 2e \rightarrow H_2 \uparrow + 2OH^-}$.
+
+\textbf{5.1b)} $n_{\mathrm{KClO_4}} = \dfrac{332{,}4}{138{,}5} = 2{,}40\ \mathrm{mol}$. Tạo $1\ \mathrm{mol}\ \mathrm{ClO_4^-}$ cần $2\ \mathrm{mol}$ electron ở anode; với hiệu suất dòng $60\%$, tổng số mol electron qua mạch là $\dfrac{2{,}40 \times 2}{0{,}60} = 8{,}00\ \mathrm{mol}$. Điện lượng tiêu thụ: $Q = 8{,}00 \times 96485 \approx 771880\ \mathrm{C}$. Ở cathode, $8{,}00\ \mathrm{mol}$ electron tạo $4{,}00\ \mathrm{mol}\ \mathrm{H_2}$, thể tích $4{,}00 \times 24{,}79 = 99{,}16\ \mathrm{L}$. Ở anode, phần điện lượng phụ là $40\%$ của $8{,}00$, tức $3{,}20\ \mathrm{mol}$ electron, tạo $\dfrac{3{,}20}{4} = 0{,}80\ \mathrm{mol}\ \mathrm{O_2}$, thể tích $0{,}80 \times 24{,}79 \approx 19{,}83\ \mathrm{L}$. Tổng thể tích khí hai điện cực khoảng $119{,}0\ \mathrm{L}$.
+
+\textbf{5.2} Trong ammonia lỏng, acid phân li theo $\mathrm{HA + NH_3 \rightleftharpoons NH_4^+ + A^-}$; độ phân li $\alpha = \dfrac{[\mathrm{NH_4^+}]}{C}$. Điện cực hydrogen: $\mathrm{2NH_4^+ + 2e \rightleftharpoons H_2 + 2NH_3}$, ở $p_{\mathrm{H_2}}$ không đổi, $E = \dfrac{RT}{F}\ln[\mathrm{NH_4^+}]$ (lấy mốc $E = 0$ khi $[\mathrm{NH_4^+}] = 1\ \mathrm{M}$). Tại $T = 233\ \mathrm{K}$: $\dfrac{RT}{F}\ln 10 = \dfrac{8{,}314 \times 233}{96485} \times 2{,}303 \approx 0{,}0463\ \mathrm{V}$. Thế điện cực hydrogen so với mốc: $E = 0{,}681 - \Delta E$. Với acetic acid: $E = 0{,}681 - 0{,}820 = -0{,}139\ \mathrm{V}$, $\log[\mathrm{NH_4^+}] = \dfrac{-0{,}139}{0{,}0463} \approx -3{,}00$, $[\mathrm{NH_4^+}] \approx 9{,}9 \cdot 10^{-4}\ \mathrm{M}$, $\alpha \approx \dfrac{9{,}9 \cdot 10^{-4}}{10^{-3}} \approx 0{,}99$, tức khoảng $99\%$. Với $\mathrm{HCN}$: $E = 0{,}681 - 0{,}837 = -0{,}156\ \mathrm{V}$, $\log[\mathrm{NH_4^+}] = \dfrac{-0{,}156}{0{,}0463} \approx -3{,}37$, $[\mathrm{NH_4^+}] \approx 4{,}2 \cdot 10^{-4}\ \mathrm{M}$, $\alpha \approx 0{,}42$, tức khoảng $42\%$.
+
+Trong nước ở cùng nồng độ $10^{-3}\ \mathrm{M}$: acetic acid ($\mathrm{p}K_a = 4{,}75$) có $\alpha \approx 12{,}5\%$; $\mathrm{HCN}$ ($\mathrm{p}K_a = 9{,}25$) có $\alpha \approx 0{,}075\%$. Trong ammonia lỏng, dung môi base mạnh hơn nước rất nhiều, nhận proton dễ dàng nên cả hai acid phân li mạnh hơn hẳn, acetic acid gần như hoàn toàn, $\mathrm{HCN}$ cũng tới khoảng $42\%$; khoảng cách độ mạnh giữa hai acid bị thu hẹp (hiệu ứng san bằng của dung môi base).
+
+\textbf{5.3} (Đề không ghi nhiệt độ; tính ở $25^\circ\mathrm{C}$, $\dfrac{RT}{F}\ln 10 \approx 0{,}0592\ \mathrm{V}$.) a) Pin (I): điện cực phải $\mathrm{Ag^+/Ag}$ ở $[\mathrm{Ag^+}] = 0{,}01\ \mathrm{M}$ có thế $E_{\mathrm{phải}} = 0{,}8 + 0{,}0592\log 0{,}01 \approx 0{,}682\ \mathrm{V}$. Sức điện động $\Delta E_1 = E_{\mathrm{phải}} - E_{\mathrm{trái}} = 0{,}170\ \mathrm{V}$ nên thế điện cực $\mathrm{AgCl/Ag}$ trong dung dịch bão hòa là $E_{\mathrm{trái}} \approx 0{,}512\ \mathrm{V}$. Mặt khác $E_{\mathrm{trái}} = 0{,}8 + 0{,}0592\log[\mathrm{Ag^+}]_{\mathrm{bão\ hòa}}$, suy ra $\log[\mathrm{Ag^+}] \approx -4{,}87$, $[\mathrm{Ag^+}] \approx 1{,}3 \cdot 10^{-5}\ \mathrm{M}$. Trong dung dịch $\mathrm{AgCl}$ bão hòa không có ion chung, $[\mathrm{Cl^-}] = [\mathrm{Ag^+}]$ nên tích số tan $K_{sp} = [\mathrm{Ag^+}][\mathrm{Cl^-}] \approx (1{,}3 \cdot 10^{-5})^2 \approx 1{,}8 \cdot 10^{-10}$.
+
+b) Pin (II): điện cực phải là $\mathrm{AgCl/Ag}$ bão hòa, thế $0{,}512\ \mathrm{V}$; $\Delta E = E_{\mathrm{phải}} - E_{\mathrm{trái}}$ nên thế điện cực cụm nano ở $[\mathrm{Ag^+}] = 0{,}01\ \mathrm{M}$ là $E = 0{,}512 - \Delta E$. Với $\mathrm{Ag_{10}}$: $E \approx 0{,}512 - 0{,}430 = 0{,}082\ \mathrm{V}$; thế chuẩn $E^\circ = E - 0{,}0592\log 0{,}01 \approx 0{,}082 + 0{,}118 = +0{,}20\ \mathrm{V}$. Với $\mathrm{Ag_5}$: $E \approx 0{,}512 - 1{,}030 = -0{,}518\ \mathrm{V}$; $E^\circ \approx -0{,}518 + 0{,}118 = -0{,}40\ \mathrm{V}$.
+
+Giải thích: nguyên tử trong cụm nano rất nhỏ có tỉ lệ nguyên tử bề mặt cao, mỗi nguyên tử có ít liên kết kim loại với nguyên tử kề hơn trong khối lớn, năng lượng Gibbs mol của cụm cao hơn (năng lượng bề mặt lớn), nên cụm dễ bị oxi hóa thành $\mathrm{Ag^+}$ hơn, thế khử chuẩn thấp hơn nhiều so với bạc khối ($+0{,}80\ \mathrm{V}$). Cụm càng nhỏ, hiệu ứng càng mạnh ($\mathrm{Ag_5}$ thấp hơn $\mathrm{Ag_{10}}$); khi kích thước tăng dần tới khối lớn, tỉ lệ bề mặt giảm, thế chuẩn tiến dần về giá trị của bạc kim loại thông thường.
+}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> <b>5.1a)</b> Kí hiệu tế bào điện phân (anode bên phải theo quy ước pin): $(-)\ \mathrm{Pt | H_2O, OH^- \parallel ClO_3^-, ClO_4^- | Pt}\ (+)$, điện cực trơ $\mathrm{Pt}$ (hoặc graphite). Anode (oxi hóa): nửa phản ứng chính $\mathrm{ClO_3^- + H_2O \rightarrow ClO_4^- + 2H^+ + 2e}$; nửa phản ứng phụ tạo khí oxygen không màu $\mathrm{2H_2O \rightarrow O_2 \uparrow + 4H^+ + 4e}$. Cathode (khử): $\mathrm{2H_2O + 2e \rightarrow H_2 \uparrow + 2OH^-}$.<br><b>5.1b)</b> $n_{\mathrm{KClO_4}} = \dfrac{332{,}4}{138{,}5} = 2{,}40\ \mathrm{mol}$. Tạo $1\ \mathrm{mol}\ \mathrm{ClO_4^-}$ cần $2\ \mathrm{mol}$ electron ở anode; với hiệu suất dòng $60\%$, tổng số mol electron qua mạch là $\dfrac{2{,}40 \times 2}{0{,}60} = 8{,}00\ \mathrm{mol}$. Điện lượng tiêu thụ: $Q = 8{,}00 \times 96485 \approx 771880\ \mathrm{C}$. Ở cathode, $8{,}00\ \mathrm{mol}$ electron tạo $4{,}00\ \mathrm{mol}\ \mathrm{H_2}$, thể tích $4{,}00 \times 24{,}79 = 99{,}16\ \mathrm{L}$. Ở anode, phần điện lượng phụ là $40\%$ của $8{,}00$, tức $3{,}20\ \mathrm{mol}$ electron, tạo $\dfrac{3{,}20}{4} = 0{,}80\ \mathrm{mol}\ \mathrm{O_2}$, thể tích $0{,}80 \times 24{,}79 \approx 19{,}83\ \mathrm{L}$. Tổng thể tích khí hai điện cực khoảng $119{,}0\ \mathrm{L}$.<br><b>5.2</b> Trong ammonia lỏng, acid phân li theo $\mathrm{HA + NH_3 \rightleftharpoons NH_4^+ + A^-}$; độ phân li $\alpha = \dfrac{[\mathrm{NH_4^+}]}{C}$. Điện cực hydrogen: $\mathrm{2NH_4^+ + 2e \rightleftharpoons H_2 + 2NH_3}$, ở $p_{\mathrm{H_2}}$ không đổi, $E = \dfrac{RT}{F}\ln[\mathrm{NH_4^+}]$ (lấy mốc $E = 0$ khi $[\mathrm{NH_4^+}] = 1\ \mathrm{M}$). Tại $T = 233\ \mathrm{K}$: $\dfrac{RT}{F}\ln 10 = \dfrac{8{,}314 \times 233}{96485} \times 2{,}303 \approx 0{,}0463\ \mathrm{V}$. Thế điện cực hydrogen so với mốc: $E = 0{,}681 - \Delta E$. Với acetic acid: $E = 0{,}681 - 0{,}820 = -0{,}139\ \mathrm{V}$, $\log[\mathrm{NH_4^+}] = \dfrac{-0{,}139}{0{,}0463} \approx -3{,}00$, $[\mathrm{NH_4^+}] \approx 9{,}9 \cdot 10^{-4}\ \mathrm{M}$, $\alpha \approx \dfrac{9{,}9 \cdot 10^{-4}}{10^{-3}} \approx 0{,}99$, tức khoảng $99\%$. Với $\mathrm{HCN}$: $E = 0{,}681 - 0{,}837 = -0{,}156\ \mathrm{V}$, $\log[\mathrm{NH_4^+}] = \dfrac{-0{,}156}{0{,}0463} \approx -3{,}37$, $[\mathrm{NH_4^+}] \approx 4{,}2 \cdot 10^{-4}\ \mathrm{M}$, $\alpha \approx 0{,}42$, tức khoảng $42\%$.<br>Trong nước ở cùng nồng độ $10^{-3}\ \mathrm{M}$: acetic acid ($\mathrm{p}K_a = 4{,}75$) có $\alpha \approx 12{,}5\%$; $\mathrm{HCN}$ ($\mathrm{p}K_a = 9{,}25$) có $\alpha \approx 0{,}075\%$. Trong ammonia lỏng, dung môi base mạnh hơn nước rất nhiều, nhận proton dễ dàng nên cả hai acid phân li mạnh hơn hẳn, acetic acid gần như hoàn toàn, $\mathrm{HCN}$ cũng tới khoảng $42\%$; khoảng cách độ mạnh giữa hai acid bị thu hẹp (hiệu ứng san bằng của dung môi base).<br><b>5.3</b> (Đề không ghi nhiệt độ; tính ở $25^\circ\mathrm{C}$, $\dfrac{RT}{F}\ln 10 \approx 0{,}0592\ \mathrm{V}$.) a) Pin (I): điện cực phải $\mathrm{Ag^+/Ag}$ ở $[\mathrm{Ag^+}] = 0{,}01\ \mathrm{M}$ có thế $E_{\mathrm{phải}} = 0{,}8 + 0{,}0592\log 0{,}01 \approx 0{,}682\ \mathrm{V}$. Sức điện động $\Delta E_1 = E_{\mathrm{phải}} - E_{\mathrm{trái}} = 0{,}170\ \mathrm{V}$ nên thế điện cực $\mathrm{AgCl/Ag}$ trong dung dịch bão hòa là $E_{\mathrm{trái}} \approx 0{,}512\ \mathrm{V}$. Mặt khác $E_{\mathrm{trái}} = 0{,}8 + 0{,}0592\log[\mathrm{Ag^+}]_{\mathrm{bão\ hòa}}$, suy ra $\log[\mathrm{Ag^+}] \approx -4{,}87$, $[\mathrm{Ag^+}] \approx 1{,}3 \cdot 10^{-5}\ \mathrm{M}$. Trong dung dịch $\mathrm{AgCl}$ bão hòa không có ion chung, $[\mathrm{Cl^-}] = [\mathrm{Ag^+}]$ nên tích số tan $K_{sp} = [\mathrm{Ag^+}][\mathrm{Cl^-}] \approx (1{,}3 \cdot 10^{-5})^2 \approx 1{,}8 \cdot 10^{-10}$.<br>b) Pin (II): điện cực phải là $\mathrm{AgCl/Ag}$ bão hòa, thế $0{,}512\ \mathrm{V}$; $\Delta E = E_{\mathrm{phải}} - E_{\mathrm{trái}}$ nên thế điện cực cụm nano ở $[\mathrm{Ag^+}] = 0{,}01\ \mathrm{M}$ là $E = 0{,}512 - \Delta E$. Với $\mathrm{Ag_{10}}$: $E \approx 0{,}512 - 0{,}430 = 0{,}082\ \mathrm{V}$; thế chuẩn $E^\circ = E - 0{,}0592\log 0{,}01 \approx 0{,}082 + 0{,}118 = +0{,}20\ \mathrm{V}$. Với $\mathrm{Ag_5}$: $E \approx 0{,}512 - 1{,}030 = -0{,}518\ \mathrm{V}$; $E^\circ \approx -0{,}518 + 0{,}118 = -0{,}40\ \mathrm{V}$.<br>Giải thích: nguyên tử trong cụm nano rất nhỏ có tỉ lệ nguyên tử bề mặt cao, mỗi nguyên tử có ít liên kết kim loại với nguyên tử kề hơn trong khối lớn, năng lượng Gibbs mol của cụm cao hơn (năng lượng bề mặt lớn), nên cụm dễ bị oxi hóa thành $\mathrm{Ag^+}$ hơn, thế khử chuẩn thấp hơn nhiều so với bạc khối ($+0{,}80\ \mathrm{V}$). Cụm càng nhỏ, hiệu ứng càng mạnh ($\mathrm{Ag_5}$ thấp hơn $\mathrm{Ag_{10}}$); khi kích thước tăng dần tới khối lớn, tỉ lệ bề mặt giảm, thế chuẩn tiến dần về giá trị của bạc kim loại thông thường.</div></section>
+<section class="cau" id="c6" data-n="6" data-loai="tl" data-da=""><header><span class="so">Câu 6</span></header><div class="de"><b>Câu 6. (3,00 điểm)</b><br>6.1. Amoycilina là thuốc kháng sinh có thể dùng để điều trị nhiễm khuẩn đường hô hấp trên, đường tiết niệu... Nồng độ tối thiểu có thể kháng khuẩn là $0{,}04\ \mathrm{mg/kg}$ thể trọng. Khi kê đơn cho một bệnh nhân nặng $50\ \mathrm{kg}$, bác sĩ kê đơn mỗi lần uống $1\ \mathrm{viên\ thuốc}$ (có hàm lượng amoycilina $500\ \mathrm{mg/viên}$). Bệnh nhân này cần uống viên thuốc thứ hai cách viên thuốc đầu tiên nhiều nhất bao nhiêu lâu (tính theo phút) để duy trì lượng thuốc tối thiểu trong cơ thể? Biết rằng chu kì bán hủy của amoycilina trong cơ thể người là $61\ \mathrm{phút}$. Giả thiết quá trình đào thải thuốc là phản ứng bậc 1.<br>6.2. Cho phản ứng sau diễn ra tại $25^\circ\mathrm{C}$:<br>\[\mathrm{S_2O_8^{2-} + 3I^- \longrightarrow 2SO_4^{2-} + I_3^-}\]<br>Để xác định phương trình tốc độ phản ứng của phản ứng, người ta tiến hành đo tốc độ đầu của phản ứng ở các nồng độ đầu khác nhau:<br><div class="giua">
+<span class="cuon"><table class="bang"><tr><td>Thí nghiệm</td><td>Nồng độ ban đầu của $\mathrm{I^-}$ ($\mathrm{mol/l}$)</td><td>Nồng độ ban đầu của $\mathrm{S_2O_8^{2-}}$ ($\mathrm{mol/l}$)</td><td>Tốc độ ban đầu của phản ứng: $v_0 \cdot 10^3$ ($\mathrm{mol/l \cdot s}$)</td></tr><tr><td>1</td><td>0,1</td><td>0,1</td><td>0,6</td></tr><tr><td>2</td><td>0,2</td><td>0,2</td><td>2,4</td></tr><tr><td>3</td><td>0,3</td><td>0,2</td><td>3,6</td></tr></table></span>
+</div><br>a) Xác định bậc riêng phần của các chất phản ứng, bậc toàn phần và hằng số tốc độ của phản ứng. Chỉ rõ đơn vị của hằng số tốc độ của phản ứng.<br>b) Xác định tốc độ mất đi của $\mathrm{I^-}$, $\mathrm{S_2O_8^{2-}}$ và tốc độ hình thành $\mathrm{SO_4^{2-}}$, $\mathrm{I_3^-}$ trong thí nghiệm 1 sau $100\ \mathrm{giây}$.<br>c) Nếu người ta cho vào hỗn hợp ban đầu ở thí nghiệm 1 một hỗn hợp chứa $\mathrm{S_2O_3^{2-}}$ và hồ tinh bột sao cho nồng độ ban đầu của $\mathrm{S_2O_3^{2-}}$ bằng $0{,}2\ \mathrm{M}$. Tính thời gian để dung dịch bắt đầu xuất hiện màu xanh. Biết phản ứng $\mathrm{2S_2O_3^{2-} + I_3^- \rightarrow S_4O_6^{2-} + 3I^-}$ có tốc độ xảy ra rất nhanh và để có màu xanh xuất hiện thì nồng độ $\mathrm{I_3^-}$ phải vượt quá $10^{-3}\ \mathrm{mol/l}$.</div><textarea class="tl" rows="4" placeholder="Bài làm (tự luận, thầy cô chấm)"></textarea><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="\textbf{Câu 6. (3,00 điểm)}
+
+6.1. Amoycilina là thuốc kháng sinh có thể dùng để điều trị nhiễm khuẩn đường hô hấp trên, đường tiết niệu... Nồng độ tối thiểu có thể kháng khuẩn là $0{,}04\ \mathrm{mg/kg}$ thể trọng. Khi kê đơn cho một bệnh nhân nặng $50\ \mathrm{kg}$, bác sĩ kê đơn mỗi lần uống $1\ \mathrm{viên\ thuốc}$ (có hàm lượng amoycilina $500\ \mathrm{mg/viên}$). Bệnh nhân này cần uống viên thuốc thứ hai cách viên thuốc đầu tiên nhiều nhất bao nhiêu lâu (tính theo phút) để duy trì lượng thuốc tối thiểu trong cơ thể? Biết rằng chu kì bán hủy của amoycilina trong cơ thể người là $61\ \mathrm{phút}$. Giả thiết quá trình đào thải thuốc là phản ứng bậc 1.
+
+6.2. Cho phản ứng sau diễn ra tại $25^\circ\mathrm{C}$:
+
+\[\mathrm{S_2O_8^{2-} + 3I^- \longrightarrow 2SO_4^{2-} + I_3^-}\]
+
+Để xác định phương trình tốc độ phản ứng của phản ứng, người ta tiến hành đo tốc độ đầu của phản ứng ở các nồng độ đầu khác nhau:
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline
+Thí nghiệm &amp; Nồng độ ban đầu của $\mathrm{I^-}$ ($\mathrm{mol/l}$) &amp; Nồng độ ban đầu của $\mathrm{S_2O_8^{2-}}$ ($\mathrm{mol/l}$) &amp; Tốc độ ban đầu của phản ứng: $v_0 \cdot 10^3$ ($\mathrm{mol/l \cdot s}$) \\
+\hline
+1 &amp; 0,1 &amp; 0,1 &amp; 0,6 \\
+\hline
+2 &amp; 0,2 &amp; 0,2 &amp; 2,4 \\
+\hline
+3 &amp; 0,3 &amp; 0,2 &amp; 3,6 \\
+\hline
+\end{tabular}
+\end{center}
+
+a) Xác định bậc riêng phần của các chất phản ứng, bậc toàn phần và hằng số tốc độ của phản ứng. Chỉ rõ đơn vị của hằng số tốc độ của phản ứng.
+
+b) Xác định tốc độ mất đi của $\mathrm{I^-}$, $\mathrm{S_2O_8^{2-}}$ và tốc độ hình thành $\mathrm{SO_4^{2-}}$, $\mathrm{I_3^-}$ trong thí nghiệm 1 sau $100\ \mathrm{giây}$.
+
+c) Nếu người ta cho vào hỗn hợp ban đầu ở thí nghiệm 1 một hỗn hợp chứa $\mathrm{S_2O_3^{2-}}$ và hồ tinh bột sao cho nồng độ ban đầu của $\mathrm{S_2O_3^{2-}}$ bằng $0{,}2\ \mathrm{M}$. Tính thời gian để dung dịch bắt đầu xuất hiện màu xanh. Biết phản ứng $\mathrm{2S_2O_3^{2-} + I_3^- \rightarrow S_4O_6^{2-} + 3I^-}$ có tốc độ xảy ra rất nhanh và để có màu xanh xuất hiện thì nồng độ $\mathrm{I_3^-}$ phải vượt quá $10^{-3}\ \mathrm{mol/l}$.
+\loigiai{
+\textbf{6.1} Lượng thuốc tối thiểu cần duy trì: $0{,}04 \times 50 = 2{,}0\ \mathrm{mg}$. Đào thải bậc 1: $m_t = m_0 \left(\dfrac{1}{2}\right)^{t/61}$. Đặt $m_t = 2{,}0\ \mathrm{mg}$, $m_0 = 500\ \mathrm{mg}$: $\left(\dfrac{1}{2}\right)^{t/61} = \dfrac{2}{500} = \dfrac{1}{250}$, $t = 61 \times \log_2 250 \approx 61 \times 7{,}97 \approx 486\ \mathrm{phút}$. Vậy viên thứ hai phải uống cách viên đầu nhiều nhất khoảng $486$ phút (khoảng 8 giờ 6 phút).
+
+\textbf{6.2a)} Đặt $v = k[\mathrm{I^-}]^a[\mathrm{S_2O_8^{2-}}]^b$. Thí nghiệm 2 và 3: $[\mathrm{S_2O_8^{2-}}]$ giữ nguyên, $[\mathrm{I^-}]$ tăng $1{,}5$ lần, tốc độ tăng $\dfrac{3{,}6}{2{,}4} = 1{,}5$ lần nên $a = 1$. Thí nghiệm 1 và 2: cả hai nồng độ tăng 2 lần, tốc độ tăng $\dfrac{2{,}4}{0{,}6} = 4$ lần nên $a + b = 2$, suy ra $b = 1$. Bậc riêng phần theo mỗi chất đều là 1, bậc toàn phần là 2. Từ thí nghiệm 1: $k = \dfrac{0{,}6 \cdot 10^{-3}}{0{,}1 \times 0{,}1} = 0{,}060\ \mathrm{L \cdot mol^{-1} \cdot s^{-1}}$.
+
+\textbf{6.2b)} Tốc độ phản ứng $v = -\dfrac{d[\mathrm{S_2O_8^{2-}}]}{dt} = -\dfrac{1}{3}\dfrac{d[\mathrm{I^-}]}{dt} = \dfrac{1}{2}\dfrac{d[\mathrm{SO_4^{2-}}]}{dt} = \dfrac{d[\mathrm{I_3^-}]}{dt} = k[\mathrm{I^-}][\mathrm{S_2O_8^{2-}}]$. Gọi $x$ là nồng độ $\mathrm{S_2O_8^{2-}}$ đã phản ứng sau thời gian $t$ trong thí nghiệm 1: $[\mathrm{S_2O_8^{2-}}] = 0{,}1 - x$, $[\mathrm{I^-}] = 0{,}1 - 3x$, $\dfrac{dx}{dt} = 0{,}060(0{,}1 - 3x)(0{,}1 - x)$. Tích phân cho $\dfrac{1}{0{,}2}\ln\dfrac{0{,}1 - x}{0{,}1 - 3x} = 0{,}060t$. Tại $t = 100\ \mathrm{s}$: $\ln\dfrac{0{,}1 - x}{0{,}1 - 3x} = 1{,}2$, giải được $x \approx 0{,}0259\ \mathrm{M}$; $[\mathrm{I^-}] \approx 0{,}0223\ \mathrm{M}$, $[\mathrm{S_2O_8^{2-}}] \approx 0{,}0741\ \mathrm{M}$. Tốc độ phản ứng lúc đó: $v = 0{,}060 \times 0{,}0223 \times 0{,}0741 \approx 9{,}9 \cdot 10^{-5}\ \mathrm{mol \cdot L^{-1} \cdot s^{-1}}$. Vậy tốc độ mất đi của $\mathrm{S_2O_8^{2-}}$ là $9{,}9 \cdot 10^{-5}$, của $\mathrm{I^-}$ là $3v \approx 3{,}0 \cdot 10^{-4}$; tốc độ hình thành $\mathrm{SO_4^{2-}}$ là $2v \approx 2{,}0 \cdot 10^{-4}$, của $\mathrm{I_3^-}$ là $v \approx 9{,}9 \cdot 10^{-5}\ \mathrm{mol \cdot L^{-1} \cdot s^{-1}}$.
+
+\textbf{6.2c)} $\mathrm{I_3^-}$ tạo thành bị $\mathrm{S_2O_3^{2-}}$ khử ngay, đồng thời $\mathrm{I^-}$ được tái sinh nên $[\mathrm{I^-}]$ gần như không đổi. Lượng $\mathrm{I_3^-}$ tối đa có thể tạo thành bị giới hạn bởi $[\mathrm{S_2O_8^{2-}}]_0 = 0{,}1\ \mathrm{M}$: tối đa $0{,}1\ \mathrm{mol \cdot L^{-1}}\ \mathrm{I_3^-}$, vừa đủ khử hết $0{,}2\ \mathrm{M}\ \mathrm{S_2O_3^{2-}}$ theo tỉ lệ $2:1$, và chỉ đạt được khi $\mathrm{S_2O_8^{2-}}$ cạn hoàn toàn. Sau đó không còn chất oxi hóa để tạo thêm $10^{-3}\ \mathrm{mol \cdot L^{-1}}\ \mathrm{I_3^-}$ tự do, nên với đúng số liệu đã cho, màu xanh không xuất hiện trong thời gian hữu hạn (chỉ tiến tới giới hạn khi $t \rightarrow \infty$). Số liệu câu này cần đối chiếu lại bản gốc: nếu nồng độ $\mathrm{S_2O_3^{2-}}$ nhỏ hơn $0{,}2\ \mathrm{M}$ thì thời gian xuất hiện màu xanh tính được từ lượng $\mathrm{S_2O_8^{2-}}$ đã tiêu thụ bằng một nửa lượng $\mathrm{S_2O_3^{2-}}$ ban đầu cộng $10^{-3}\ \mathrm{M}$, với $[\mathrm{I^-}]$ không đổi.
+}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> <b>6.1</b> Lượng thuốc tối thiểu cần duy trì: $0{,}04 \times 50 = 2{,}0\ \mathrm{mg}$. Đào thải bậc 1: $m_t = m_0 \left(\dfrac{1}{2}\right)^{t/61}$. Đặt $m_t = 2{,}0\ \mathrm{mg}$, $m_0 = 500\ \mathrm{mg}$: $\left(\dfrac{1}{2}\right)^{t/61} = \dfrac{2}{500} = \dfrac{1}{250}$, $t = 61 \times \log_2 250 \approx 61 \times 7{,}97 \approx 486\ \mathrm{phút}$. Vậy viên thứ hai phải uống cách viên đầu nhiều nhất khoảng $486$ phút (khoảng 8 giờ 6 phút).<br><b>6.2a)</b> Đặt $v = k[\mathrm{I^-}]^a[\mathrm{S_2O_8^{2-}}]^b$. Thí nghiệm 2 và 3: $[\mathrm{S_2O_8^{2-}}]$ giữ nguyên, $[\mathrm{I^-}]$ tăng $1{,}5$ lần, tốc độ tăng $\dfrac{3{,}6}{2{,}4} = 1{,}5$ lần nên $a = 1$. Thí nghiệm 1 và 2: cả hai nồng độ tăng 2 lần, tốc độ tăng $\dfrac{2{,}4}{0{,}6} = 4$ lần nên $a + b = 2$, suy ra $b = 1$. Bậc riêng phần theo mỗi chất đều là 1, bậc toàn phần là 2. Từ thí nghiệm 1: $k = \dfrac{0{,}6 \cdot 10^{-3}}{0{,}1 \times 0{,}1} = 0{,}060\ \mathrm{L \cdot mol^{-1} \cdot s^{-1}}$.<br><b>6.2b)</b> Tốc độ phản ứng $v = -\dfrac{d[\mathrm{S_2O_8^{2-}}]}{dt} = -\dfrac{1}{3}\dfrac{d[\mathrm{I^-}]}{dt} = \dfrac{1}{2}\dfrac{d[\mathrm{SO_4^{2-}}]}{dt} = \dfrac{d[\mathrm{I_3^-}]}{dt} = k[\mathrm{I^-}][\mathrm{S_2O_8^{2-}}]$. Gọi $x$ là nồng độ $\mathrm{S_2O_8^{2-}}$ đã phản ứng sau thời gian $t$ trong thí nghiệm 1: $[\mathrm{S_2O_8^{2-}}] = 0{,}1 - x$, $[\mathrm{I^-}] = 0{,}1 - 3x$, $\dfrac{dx}{dt} = 0{,}060(0{,}1 - 3x)(0{,}1 - x)$. Tích phân cho $\dfrac{1}{0{,}2}\ln\dfrac{0{,}1 - x}{0{,}1 - 3x} = 0{,}060t$. Tại $t = 100\ \mathrm{s}$: $\ln\dfrac{0{,}1 - x}{0{,}1 - 3x} = 1{,}2$, giải được $x \approx 0{,}0259\ \mathrm{M}$; $[\mathrm{I^-}] \approx 0{,}0223\ \mathrm{M}$, $[\mathrm{S_2O_8^{2-}}] \approx 0{,}0741\ \mathrm{M}$. Tốc độ phản ứng lúc đó: $v = 0{,}060 \times 0{,}0223 \times 0{,}0741 \approx 9{,}9 \cdot 10^{-5}\ \mathrm{mol \cdot L^{-1} \cdot s^{-1}}$. Vậy tốc độ mất đi của $\mathrm{S_2O_8^{2-}}$ là $9{,}9 \cdot 10^{-5}$, của $\mathrm{I^-}$ là $3v \approx 3{,}0 \cdot 10^{-4}$; tốc độ hình thành $\mathrm{SO_4^{2-}}$ là $2v \approx 2{,}0 \cdot 10^{-4}$, của $\mathrm{I_3^-}$ là $v \approx 9{,}9 \cdot 10^{-5}\ \mathrm{mol \cdot L^{-1} \cdot s^{-1}}$.<br><b>6.2c)</b> $\mathrm{I_3^-}$ tạo thành bị $\mathrm{S_2O_3^{2-}}$ khử ngay, đồng thời $\mathrm{I^-}$ được tái sinh nên $[\mathrm{I^-}]$ gần như không đổi. Lượng $\mathrm{I_3^-}$ tối đa có thể tạo thành bị giới hạn bởi $[\mathrm{S_2O_8^{2-}}]_0 = 0{,}1\ \mathrm{M}$: tối đa $0{,}1\ \mathrm{mol \cdot L^{-1}}\ \mathrm{I_3^-}$, vừa đủ khử hết $0{,}2\ \mathrm{M}\ \mathrm{S_2O_3^{2-}}$ theo tỉ lệ $2:1$, và chỉ đạt được khi $\mathrm{S_2O_8^{2-}}$ cạn hoàn toàn. Sau đó không còn chất oxi hóa để tạo thêm $10^{-3}\ \mathrm{mol \cdot L^{-1}}\ \mathrm{I_3^-}$ tự do, nên với đúng số liệu đã cho, màu xanh không xuất hiện trong thời gian hữu hạn (chỉ tiến tới giới hạn khi $t \rightarrow \infty$). Số liệu câu này cần đối chiếu lại bản gốc: nếu nồng độ $\mathrm{S_2O_3^{2-}}$ nhỏ hơn $0{,}2\ \mathrm{M}$ thì thời gian xuất hiện màu xanh tính được từ lượng $\mathrm{S_2O_8^{2-}}$ đã tiêu thụ bằng một nửa lượng $\mathrm{S_2O_3^{2-}}$ ban đầu cộng $10^{-3}\ \mathrm{M}$, với $[\mathrm{I^-}]$ không đổi.</div></section>
+<section class="cau" id="c7" data-n="7" data-loai="tl" data-da=""><header><span class="so">Câu 7</span></header><div class="de"><b>Câu 7. (2,00 điểm)</b><br>Phân tử $A$ là đơn chất của nguyên tố $X$, là chất rắn màu vàng ở điều kiện thường. Từ $A$, thực hiện dãy chuyển hóa theo sơ đồ:<br><div class="giua">
+<span class="hinh"><img alt="Hình trong đề" src="" data-anh="82fe89d3a84a"></span>
+</div><br>Biết $B, C, D, E, M, N, P, R, T, U$ là các hợp chất đều chứa nguyên tố $X$. Phân tử khối của $D$ nhỏ hơn phân tử khối của $E$. Phản ứng (7) là phản ứng dùng để chuẩn độ iodine trong phòng thí nghiệm.<br>a) Xác định các chất có trong dãy chuyển hóa trên.<br>b) Viết phương trình hóa học của các phản ứng để thực hiện dãy chuyển hóa.<br>———————- HẾT ———————-</div><textarea class="tl" rows="4" placeholder="Bài làm (tự luận, thầy cô chấm)"></textarea><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="\textbf{Câu 7. (2,00 điểm)}
+
+Phân tử $A$ là đơn chất của nguyên tố $X$, là chất rắn màu vàng ở điều kiện thường. Từ $A$, thực hiện dãy chuyển hóa theo sơ đồ:
+
+\begin{center}
+\includegraphics{anh/de02-3.png}
+\end{center}
+
+Biết $B, C, D, E, M, N, P, R, T, U$ là các hợp chất đều chứa nguyên tố $X$. Phân tử khối của $D$ nhỏ hơn phân tử khối của $E$. Phản ứng (7) là phản ứng dùng để chuẩn độ iodine trong phòng thí nghiệm.
+
+a) Xác định các chất có trong dãy chuyển hóa trên.
+
+b) Viết phương trình hóa học của các phản ứng để thực hiện dãy chuyển hóa.
+
+---------------------- HẾT ----------------------
+\loigiai{
+\textbf{a)} Chất rắn màu vàng, đơn chất: $A$ là sulfur, $\mathrm{S_8}$ (viết gọn $\mathrm{S}$), $X$ là $\mathrm{S}$. Phản ứng (7) chuẩn độ iodine là phản ứng của sodium thiosulfate với $\mathrm{I_2}$ tạo sodium tetrathionate, đúng chất $\mathrm{Na_2S_4O_6}$ ở cuối sơ đồ, nên $P$ là $\mathrm{Na_2S_2O_3}$. Từ đó $N$ là $\mathrm{Na_2SO_3}$, $M$ là $\mathrm{SO_2}$ (các mũi tên (4), (5), (6) trong sơ đồ không ghi tác nhân). Nhánh dưới: $R$ là $\mathrm{H_2S}$, $T$ là $\mathrm{H_2SO_4}$, $U$ là $\mathrm{BaSO_4}$. Nhánh trên: $B$ là $\mathrm{S_2Cl_2}$, $C$ là $\mathrm{SCl_2}$, $D$ là $\mathrm{SO_2}$ ($M = 64$), $E$ là $\mathrm{Cl_2}$ ($M = 71 &gt; 64$, đúng điều kiện phân tử khối $D$ nhỏ hơn $E$; lưu ý $E$ là $\mathrm{Cl_2}$ không chứa $\mathrm{S}$, trái với câu &quot;đều chứa nguyên tố $X$&quot; trong đề, cần đối chiếu lại bản gốc).
+
+\textbf{b)} Các phương trình hóa học:
+
+(1) $\mathrm{2S + Cl_2 \rightarrow S_2Cl_2}$ (với $\mathrm{S_8}$: $\mathrm{S_8 + 4Cl_2 \rightarrow 4S_2Cl_2}$)
+
+(2) $\mathrm{S_2Cl_2 + Cl_2 \rightleftharpoons 2SCl_2}$
+
+(3) $\mathrm{SCl_2 + O_2 \rightarrow SO_2 + Cl_2}$
+
+(4) $\mathrm{S + O_2 \xrightarrow{t^\circ} SO_2}$
+
+(5) $\mathrm{SO_2 + 2NaOH \rightarrow Na_2SO_3 + H_2O}$
+
+(6) $\mathrm{Na_2SO_3 + S \xrightarrow{t^\circ} Na_2S_2O_3}$
+
+(7) $\mathrm{2Na_2S_2O_3 + I_2 \rightarrow Na_2S_4O_6 + 2NaI}$
+
+(8) $\mathrm{S + H_2 \xrightarrow{t^\circ} H_2S}$
+
+(9) $\mathrm{H_2S + 4Br_2 + 4H_2O \rightarrow H_2SO_4 + 8HBr}$
+
+(10) $\mathrm{H_2SO_4 + BaCl_2 \rightarrow BaSO_4 \downarrow + 2HCl}$
+}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> <b>a)</b> Chất rắn màu vàng, đơn chất: $A$ là sulfur, $\mathrm{S_8}$ (viết gọn $\mathrm{S}$), $X$ là $\mathrm{S}$. Phản ứng (7) chuẩn độ iodine là phản ứng của sodium thiosulfate với $\mathrm{I_2}$ tạo sodium tetrathionate, đúng chất $\mathrm{Na_2S_4O_6}$ ở cuối sơ đồ, nên $P$ là $\mathrm{Na_2S_2O_3}$. Từ đó $N$ là $\mathrm{Na_2SO_3}$, $M$ là $\mathrm{SO_2}$ (các mũi tên (4), (5), (6) trong sơ đồ không ghi tác nhân). Nhánh dưới: $R$ là $\mathrm{H_2S}$, $T$ là $\mathrm{H_2SO_4}$, $U$ là $\mathrm{BaSO_4}$. Nhánh trên: $B$ là $\mathrm{S_2Cl_2}$, $C$ là $\mathrm{SCl_2}$, $D$ là $\mathrm{SO_2}$ ($M = 64$), $E$ là $\mathrm{Cl_2}$ ($M = 71 &gt; 64$, đúng điều kiện phân tử khối $D$ nhỏ hơn $E$; lưu ý $E$ là $\mathrm{Cl_2}$ không chứa $\mathrm{S}$, trái với câu "đều chứa nguyên tố $X$" trong đề, cần đối chiếu lại bản gốc).<br><b>b)</b> Các phương trình hóa học:<br>(1) $\mathrm{2S + Cl_2 \rightarrow S_2Cl_2}$ (với $\mathrm{S_8}$: $\mathrm{S_8 + 4Cl_2 \rightarrow 4S_2Cl_2}$)<br>(2) $\mathrm{S_2Cl_2 + Cl_2 \rightleftharpoons 2SCl_2}$<br>(3) $\mathrm{SCl_2 + O_2 \rightarrow SO_2 + Cl_2}$<br>(4) $\mathrm{S + O_2 \xrightarrow{t^\circ} SO_2}$<br>(5) $\mathrm{SO_2 + 2NaOH \rightarrow Na_2SO_3 + H_2O}$<br>(6) $\mathrm{Na_2SO_3 + S \xrightarrow{t^\circ} Na_2S_2O_3}$<br>(7) $\mathrm{2Na_2S_2O_3 + I_2 \rightarrow Na_2S_4O_6 + 2NaI}$<br>(8) $\mathrm{S + H_2 \xrightarrow{t^\circ} H_2S}$<br>(9) $\mathrm{H_2S + 4Br_2 + 4H_2O \rightarrow H_2SO_4 + 8HBr}$<br>(10) $\mathrm{H_2SO_4 + BaCl_2 \rightarrow BaSO_4 \downarrow + 2HCl}$</div></section>
+</main>
+<footer>Tác giả: Master Phạm Thượng</footer>
+<script id="du-lieu" type="application/json">{"ban": "bai-giang", "ma": "de-02", "ten": "ĐỀ 02 — HSG HÓA 12 KHÁNH HÒA", "phut": 180, "gas": "", "tong": 0, "coTuLuan": true}</script>
+<script>
+(function(){
+'use strict';
+var D=JSON.parse(document.getElementById('du-lieu').textContent),than=document.getElementById('than'),cc=document.getElementById('cong-cu');
+var CAU=[].slice.call(document.querySelectorAll('.cau'));
+var KHOA='de-toan:'+location.pathname+':'+D.ma+':'+D.ban;
+function doc(){try{return JSON.parse(localStorage.getItem(KHOA)||'null')}catch(e){return null}}
+function ghi(o){try{localStorage.setItem(KHOA,JSON.stringify(o))}catch(e){}}
+function tao(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function nut(x,f,cha,c){var b=tao('button',c,x);b.type='button';b.addEventListener('click',f);(cha||cc).append(b);return b}
+function so(v){return String(v).replace(/\s/g,'').replace('−','-').replace(',','.')}
+function bang(a,b){a=so(a);b=so(b);if(a==='')return false;return a===b||(!isNaN(a)&&!isNaN(b)&&Math.abs(a-b)<1e-9)}
+/* đọc / đặt câu trả lời của một câu */
+function lay(c){var l=c.dataset.loai,x;
+  if(l==='mc'){x=c.querySelector('.p.chon');return x?x.dataset.k:''}
+  if(l==='tf')return [].map.call(c.querySelectorAll('.y'),function(y){var b=y.querySelector('.chon');return b?b.dataset.k:'-'}).join('');
+  x=c.querySelector('input,textarea');return x?x.value.trim():''}
+function dat(c,v){var l=c.dataset.loai;if(!v)return;
+  if(l==='mc'){var p=c.querySelector('.p[data-k="'+v+'"]');if(p)p.classList.add('chon')}
+  else if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){var b=y.querySelector('[data-k="'+v[i]+'"]');if(b)b.classList.add('chon')});
+  else c.querySelector('input,textarea').value=v}
+function daLam(c){var v=lay(c);return c.dataset.loai==='tf'?/[DS]/.test(v):v!==''}
+function diemCau(l,v,k){
+  if(l==='mc')return v===k?.25:0;
+  if(l==='sa')return bang(v,k)?.5:0;
+  if(l==='tf'){var n=0;for(var i=0;i<4;i++)n+=v[i]===k[i];return [0,.1,.25,.5,1][n]}
+  return 0}
+function chuDA(l,k){return l==='tf'?k.split('').map(function(x,i){return 'abcd'[i]+') '+(x==='D'?'Đúng':'Sai')}).join(' · '):k}
+/* tô đúng/sai; lo = lộ cả đáp án đúng */
+function to(c,lo){var l=c.dataset.loai,k=c.dataset.da,v=lay(c);
+  if(l==='mc')c.querySelectorAll('.p').forEach(function(p){p.classList.toggle('dung',p.dataset.k===k&&(lo||v===k));p.classList.toggle('sai',p.dataset.k===v&&v!==k)});
+  if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){y.querySelectorAll('button').forEach(function(b){var ch=b.classList.contains('chon');b.classList.toggle('dung',b.dataset.k===k[i]&&(lo||ch));b.classList.toggle('sai',ch&&b.dataset.k!==k[i])})});
+  if(l==='sa'){var i=c.querySelector('input');i.classList.toggle('dung',bang(v,k));i.classList.toggle('sai',v!==''&&!bang(v,k))}}
+function boTo(c){c.querySelectorAll('.dung,.sai').forEach(function(x){x.classList.remove('dung','sai')});var b=c.querySelector('.bao');if(b)b.textContent=''}
+function dungHet(c){var l=c.dataset.loai;return l==='tf'?lay(c)===c.dataset.da:l==='sa'?bang(lay(c),c.dataset.da):lay(c)===c.dataset.da}
+var khoa=false,saiKhiDoi=function(){};
+than.addEventListener('click',function(ev){
+  var b=ev.target.closest('button');if(!b)return;var c=b.closest('.cau');if(!c)return;
+  if(b.classList.contains('p')){
+    if(khoa||c.dataset.xong)return;
+    c.querySelectorAll('.p').forEach(function(x){x.classList.toggle('chon',x===b)});
+    if(D.ban!=='lam-bai')kiem(c);saiKhiDoi(c);
+  }else if(b.parentNode.classList.contains('nut2')){
+    if(khoa||c.dataset.xong)return;
+    boTo(c);b.parentNode.querySelectorAll('button').forEach(function(x){x.classList.toggle('chon',x===b)});saiKhiDoi(c);
+  }else if(b.classList.contains('kt'))kiem(c);
+  else if(b.classList.contains('hd')){to(c,true);c.querySelector('.bao').textContent='Đáp án: '+chuDA(c.dataset.loai,c.dataset.da)}
+  else if(b.classList.contains('lgb'))moLG(c,c.querySelector('.lg').hidden);
+  else if(b.classList.contains('tex')){var t='\\begin{ex}'+b.dataset.tex+'\n\\end{ex}';
+    var ok=function(){b.textContent='Đã chép ✓';setTimeout(function(){b.textContent='Chép mã LaTeX'},1500)};
+    var tay=function(){var a=tao('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove();ok()};
+    if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,tay);else tay()}
+});
+than.addEventListener('input',function(ev){var c=ev.target.closest('.cau');if(c){boTo(c);saiKhiDoi(c)}});
+than.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.tagName==='INPUT'){var c=ev.target.closest('.cau');if(c&&c.dataset.da!==undefined&&D.ban!=='lam-bai')kiem(c)}});
+function moLG(c,mo){var g=c.querySelector('.lg'),b=c.querySelector('.lgb');if(!g)return;g.hidden=!mo;b.textContent=mo?'Ẩn lời giải':'Xem lời giải';b.setAttribute('aria-expanded',mo)}
+function kiem(c){var bao=c.querySelector('.bao');
+  if(!daLam(c)||(c.dataset.loai==='tf'&&/-/.test(lay(c)))){bao.textContent='Em trả lời đủ rồi bấm Kiểm tra nhé.';return}
+  var ok=dungHet(c);to(c,D.ban==='luyen-tap');
+  bao.textContent=ok?'✓ Chính xác!':D.ban==='luyen-tap'?'✗ Chưa đúng. Đáp án: '+chuDA(c.dataset.loai,c.dataset.da):'✗ Chưa đúng, em thử lại.';
+  if(D.ban==='luyen-tap'){c.dataset.xong=ok?'dung':'sai';moLG(c,true)}
+  saiKhiDoi(c)}
+/* ===== Bài giảng ===== */
+function baiGiang(){
+  var het=nut('Hiện tất cả lời giải',function(){var mo=het.getAttribute('aria-pressed')!=='true';het.setAttribute('aria-pressed',mo);het.textContent=mo?'Ẩn tất cả lời giải':'Hiện tất cả lời giải';CAU.forEach(function(c){moLG(c,mo)})});
+  than.prepend(bangSo(function(c){c.scrollIntoView({behavior:'smooth'})}));
+}
+function bangSo(f){var d=tao('nav','bangso'),truoc='';d.setAttribute('aria-label','Danh sách câu');var p=0;
+  CAU.forEach(function(c){if(c.dataset.loai!==truoc){truoc=c.dataset.loai;p++;d.append(tao('i','',['','I','II','III','IV','V','VI'][p]))}
+    var b=nut(c.querySelector('.so').textContent.replace('Câu ',''),function(){f(c)},d);b.dataset.c=c.dataset.n;b.setAttribute('aria-label','Phần '+p+' câu '+b.textContent)});
+  return d}
+function nutSo(c){return than.querySelector('.bangso [data-c="'+c.dataset.n+'"]')}
+/* ===== Luyện tập ===== */
+function luyenTap(){
+  var st=doc()||{i:0,v:{},x:{}},bs=bangSo(function(c){den(CAU.indexOf(c))}),dem=tao('span');
+  than.prepend(bs);cc.append(dem);
+  nut('Làm lại',function(){try{localStorage.removeItem(KHOA)}catch(e){}location.reload()});
+  document.querySelectorAll('.phan').forEach(function(h){h.hidden=true});
+  var d=tao('div','dieu');nut('← Câu trước',function(){den(i-1)},d,'nutto');nut('Câu sau →',function(){den(i+1)},d,'nutto');than.append(d);
+  CAU.forEach(function(c){dat(c,st.v[c.dataset.n]);if(st.x[c.dataset.n]){c.dataset.xong=st.x[c.dataset.n];to(c,true);moLG(c,true);var n=c.querySelector('input');if(n)n.readOnly=true}});
+  var i=Math.min(st.i||0,CAU.length-1);
+  function cap(){var x=0,y=0;CAU.forEach(function(c){var b=nutSo(c),k=c.dataset.xong;b.classList.toggle('dung',k==='dung');b.classList.toggle('sai',k==='sai');b.classList.toggle('nay',CAU[i]===c);if(k){y++;x+=k==='dung'}});dem.textContent='Đúng '+x+'/'+y+' · đã làm '+y+'/'+CAU.length}
+  function luu(){st={i:i,v:{},x:{}};CAU.forEach(function(c){st.v[c.dataset.n]=lay(c);if(c.dataset.xong)st.x[c.dataset.n]=c.dataset.xong});ghi(st)}
+  function den(k){if(k<0||k>=CAU.length)return;i=k;CAU.forEach(function(c,j){c.hidden=j!==i});d.children[0].disabled=i===0;d.children[1].disabled=i===CAU.length-1;cap();luu()}
+  saiKhiDoi=function(c){if(c.dataset.xong){var n=c.querySelector('input');if(n)n.readOnly=true}cap();luu()};
+  den(i)}
+/* ===== Làm bài ===== */
+function lamBai(){
+  var st=doc()||{},dh=tao('span','dongho'),gio;cc.append(dh);
+  var bs=bangSo(function(c){c.scrollIntoView({behavior:'smooth'})}),kq=tao('div','the'),dau=tao('form','the'),nop;
+  kq.hidden=true;
+  dau.innerHTML='<h2>Thông tin thí sinh</h2><label>Họ và tên<input name="ten" required maxlength="80" autocomplete="name"></label><label>Lớp<input name="lop" required maxlength="20"></label><p></p><button class="nutto">Bắt đầu làm bài</button>';
+  dau.querySelector('p').textContent='Thời gian '+D.phut+' phút, tính từ lúc bấm Bắt đầu. Hết giờ bài tự nộp. Tải lại trang không mất bài.'+(D.gas?' Họ tên, lớp và bài làm được gửi về bảng điểm của giáo viên.':'');
+  than.prepend(dau,kq,bs);
+  nop=nut('Nộp bài',function(){var t=CAU.filter(function(c){return !daLam(c)}).length;
+    if(!nop.dataset.hoi){nop.dataset.hoi=1;nop.textContent=(t?'Còn '+t+' câu trống. ':'')+'Bấm lần nữa để nộp';setTimeout(function(){delete nop.dataset.hoi;nop.textContent='Nộp bài'},5000);return}
+    ketThuc()},than,'nutto');
+  function hien(m){[].forEach.call(than.children,function(x){if(x!==dau&&x!==kq)x.hidden=!m});dau.hidden=m}
+  function tick(){var c=Math.ceil((st.het-Date.now())/1000);if(c<=0){dh.textContent='HẾT GIỜ';ketThuc();return}
+    dh.textContent=('0'+Math.floor(c/60)).slice(-2)+':'+('0'+c%60).slice(-2)}
+  function chay(){hien(true);CAU.forEach(function(c){dat(c,(st.v||{})[c.dataset.n])});CAU.forEach(dau1);gio=setInterval(tick,500);tick()}
+  function dau1(c){nutSo(c).classList.toggle('day',daLam(c))}
+  function gom(){var v={};CAU.forEach(function(c){v[c.dataset.n]=lay(c)});return v}
+  saiKhiDoi=function(c){dau1(c);st.v=gom();ghi(st)};
+  dau.addEventListener('submit',function(ev){ev.preventDefault();st={ten:dau.ten.value.trim(),lop:dau.lop.value.trim(),het:Date.now()+D.phut*6e4,bat:Date.now(),luot:Date.now().toString(36)+Math.random().toString(36).slice(2,9),v:{}};if(!st.ten||!st.lop)return;ghi(st);chay()});
+  function khoaBai(){khoa=true;clearInterval(gio);dh.textContent='ĐÃ NỘP';nop.hidden=true;CAU.forEach(function(c){c.querySelectorAll('input,textarea').forEach(function(x){x.readOnly=true})})}
+  function ketThuc(){if(st.nop)return;st.v=gom();st.nop=Date.now();ghi(st);khoaBai();cham()}
+  function ra(o){st.kq=o;ghi(st);kq.hidden=false;kq.textContent='';
+    kq.append(tao('h2','','Kết quả của '+st.ten+' ('+st.lop+')'));
+    var f=function(x){return (Math.round(x*100)/100).toLocaleString('vi-VN')};
+    kq.append(tao('p','diem',f(o.diem)+' / '+f(o.tong)+' điểm'));
+    if(o.tong>0&&o.tong!==10)kq.append(tao('p','','Quy về thang 10: '+f(o.diem/o.tong*10)));
+    if(D.coTuLuan)kq.append(tao('p','','Chưa gồm phần tự luận, thầy cô chấm riêng.'));
+    CAU.forEach(function(c){var r=(o.cau||{})[c.dataset.n],b=nutSo(c);if(r===undefined)return;b.classList.remove('day');b.classList.add(r==='dung'?'dung':'sai');
+      if(c.dataset.da!==undefined)to(c,true);else if(c.dataset.loai==='mc'){var p=c.querySelector('.p.chon');if(p)p.classList.add(r==='dung'?'dung':'sai')}});
+    kq.scrollIntoView()}
+  function cho(x,lai){kq.hidden=false;kq.textContent='';kq.append(tao('p','',x));if(lai)nut('Gửi lại',cham,kq,'nutto')}
+  var dang=false;
+  function cham(){
+    if(!D.gas){var o={diem:0,tong:0,cau:{}},m={mc:.25,tf:1,sa:.5,tl:0};CAU.forEach(function(c){var l=c.dataset.loai,s=diemCau(l,st.v[c.dataset.n]||'',c.dataset.da);o.diem+=s;o.tong+=m[l];if(l!=='tl')o.cau[c.dataset.n]=s===m[l]?'dung':'sai'});ra(o);return}
+    if(dang)return;dang=true;cho('Đang gửi bài…');
+    /* text/plain để trình duyệt không hỏi trước (preflight), Apps Script không trả lời loại yêu cầu đó */
+    fetch(D.gas,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({ma:D.ma,ten:st.ten,lop:st.lop,luot:st.luot,giay:Math.round((st.nop-st.bat)/1000),v:st.v})})
+    .then(function(r){return r.json()}).then(function(o){dang=false;if(o.loi)cho('Máy chủ báo: '+o.loi+'. Em báo thầy cô, bài vẫn được giữ trên máy này.',true);else ra(o)})
+    .catch(function(){dang=false;cho('Chưa gửi được, có thể do mạng. Em giữ nguyên trang này, bài sẽ tự gửi lại khi có mạng.',true)})}
+  window.addEventListener('online',function(){if(st.nop&&!st.kq)cham()});
+  if(st.nop){chay();khoaBai();if(st.kq)ra(st.kq);else cham()}else if(st.het)chay();else hien(false)}
+/* ===== Trình chiếu ===== */
+function trinhChieu(){
+  var i=0,co=1.5,dem=tao('span'),net={},cv=tao('canvas'),but=false,g;cv.id='ve';than.append(cv);
+  var t=nut('◀',function(){den(i-1)});t.setAttribute('aria-label','Câu trước');cc.append(dem);
+  var s=nut('▶',function(){den(i+1)});s.setAttribute('aria-label','Câu sau');
+  nut('A−',function(){cỡ(-.15)});nut('A+',function(){cỡ(.15)});
+  var b=nut('Bút',function(){but=!but;b.setAttribute('aria-pressed',but);cv.classList.toggle('bat',but)});b.setAttribute('aria-pressed',false);
+  nut('Xóa nét',function(){net[i]=[];ve()});
+  var dhb=nut('Bấm giờ',function(){if(g){clearInterval(g);g=null;dhb.textContent='Bấm giờ';return}var h=Date.now()+12e4;g=setInterval(function f(){var c=Math.max(0,Math.ceil((h-Date.now())/1000));dhb.textContent=Math.floor(c/60)+':'+('0'+c%60).slice(-2);if(!c){clearInterval(g);g=null;dhb.textContent='Hết giờ'}},250)});
+  nut('Toàn màn hình',function(){if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen()});
+  function cỡ(d){co=Math.min(3,Math.max(.8,co+d));document.body.style.setProperty('--co',co);setTimeout(ve,60)}
+  function den(k){if(k<0||k>=CAU.length)return;CAU[i].classList.remove('nay');i=k;CAU[i].classList.add('nay');than.scrollTop=0;dem.textContent=(i+1)+'/'+CAU.length;ve()}
+  function ve(){var w=than.clientWidth,h=Math.max(than.clientHeight,CAU[i].offsetHeight+20),r=window.devicePixelRatio||1;cv.style.width=w+'px';cv.style.height=h+'px';cv.width=w*r;cv.height=h*r;var x=cv.getContext('2d');x.scale(r,r);x.strokeStyle='#C62828';x.lineWidth=3;x.lineCap=x.lineJoin='round';(net[i]||[]).forEach(function(n){x.beginPath();n.forEach(function(p,j){j?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])});x.stroke()})}
+  var dangVe=null;
+  cv.addEventListener('pointerdown',function(e){if(!but)return;cv.setPointerCapture(e.pointerId);dangVe=[[e.offsetX,e.offsetY]];(net[i]=net[i]||[]).push(dangVe)});
+  cv.addEventListener('pointermove',function(e){if(dangVe){dangVe.push([e.offsetX,e.offsetY]);ve()}});
+  ['pointerup','pointercancel'].forEach(function(n){cv.addEventListener(n,function(){dangVe=null})});
+  document.addEventListener('keydown',function(e){if(/INPUT|TEXTAREA/.test(e.target.tagName))return;if(e.key==='ArrowRight'||e.key==='PageDown')den(i+1);if(e.key==='ArrowLeft'||e.key==='PageUp')den(i-1)});
+  window.addEventListener('resize',ve);than.addEventListener('click',function(){setTimeout(ve,30)});den(0)}
+({'bai-giang':baiGiang,'luyen-tap':luyenTap,'lam-bai':lamBai,'trinh-chieu':trinhChieu})[D.ban]();
+})();
+
+</script>
+<script src="../anh/e37ca56eb510.js"></script><script src="../anh/a63f92e08ba0.js"></script><script src="../anh/82fe89d3a84a.js"></script><script>document.querySelectorAll('img[data-anh]').forEach(function(i){i.src=window.__anh[i.dataset.anh]||''})</script></body>
+</html>
